@@ -149,7 +149,7 @@
   .pts{font-weight:700;color:var(--gold)}
 
   /* ===== 阵容名单 ===== */
-  .squad-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
+  .squad-wrap{display:flex;flex-direction:column;gap:24px}
   .sq-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;align-items:center;gap:14px;transition:.2s}
   .sq-card:hover{border-color:var(--accent);transform:translateY(-3px)}
   .sq-avatar{width:66px;height:66px;border-radius:12px;overflow:hidden;flex:0 0 66px;background:var(--navy-3)}
@@ -157,7 +157,12 @@
   .sq-info{flex:1;min-width:0}
   .sq-name{font-size:17px;font-weight:700;display:flex;align-items:baseline;gap:8px}
   .sq-num{font-family:"Barlow Condensed",sans-serif;font-size:16px;font-weight:700;color:var(--gold)}
-  .sq-role{display:inline-block;margin-top:6px;font-size:12px;padding:3px 10px;border-radius:12px;border:1px solid var(--line);color:var(--muted)}
+  .sq-roles{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+  .sq-role{display:inline-block;font-size:12px;padding:3px 10px;border-radius:12px;border:1px solid var(--line);color:var(--muted)}
+  .pos-group{margin-bottom:0}
+  .pos-title{font-size:18px;font-weight:700;color:var(--gold);margin-bottom:14px;display:flex;align-items:center;gap:10px}
+  .pos-title::before{content:"";width:4px;height:16px;background:var(--gold);border-radius:2px}
+  .sq-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
   .sq-role.captain{color:var(--gold);border-color:var(--gold)}
   .sq-role.gk{color:var(--accent);border-color:var(--accent)}
   .sq-role.coach{color:#5ec98a;border-color:#2f7d54}
@@ -238,6 +243,10 @@
     nav.menu.open{display:flex}
     .burger{display:block}
     section{padding:48px 0}
+    .sq-grid{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (max-width:480px){
+    .sq-grid{grid-template-columns:1fr}
   }
 </style>
 </head>
@@ -329,7 +338,7 @@
       <h2>球队 <span>阵容</span></h2>
       <a class="sec-more" href="#stats">球员数据 →</a>
     </div>
-    <div class="squad-grid" id="squadList"></div>
+    <div class="squad-wrap" id="squadList"></div>
   </div>
 </section>
 
@@ -569,23 +578,23 @@
   /* ===== 球队阵容（2026 赛季名单） ===== */
   const DEF_AV = "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/P8E4bG9b7oZL2ixZS0rcgThZnQe";
   const squad = [
-    {num:"—", name:"何冠霖", role:"coach", roleText:"教练", avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BPsgbwlHFoVfwrxkuewcZ4ZJnCb"},
-    {num:"2", name:"寇鑫朴", role:"player", roleText:"队员", avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OrIebOD7yotVaxxuJCecbMO2n7f"},
-    {num:"4", name:"王淞", role:"player", roleText:"队员", avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/AQxebVXR7oOcNWxukRnc0EwMnyd"},
-    {num:"6", name:"满全智", role:"player", roleText:"队员", avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/X11PbuOHso3zIUxQBrOcK6Klnze"},
-    {num:"7", name:"孙艺博", role:"player", roleText:"队员", avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/TAUIbirevonHSHxTV4BcIuYEnZe"},
-    {num:"8", name:"张骏骐", role:"player", roleText:"队员", avatar:DEF_AV},
-    {num:"9", name:"杨楚熙", role:"player", roleText:"队员", avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Edufb2VSNoZCHrxYtTecgdqin1g"},
-    {num:"10", name:"佟雨航", role:"player", roleText:"队员", avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FzRsb3lJCoQuILx2Lrzcon7vnUd"},
-    {num:"11", name:"张翀", role:"captain", roleText:"队长", avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PsfEb8eFLoN9ITx4cOOc62Eynob"},
-    {num:"14", name:"钟博丞", role:"player", roleText:"队员", avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OqVhbAARXoJlAyxKuwPcsHrunKe"},
-    {num:"17", name:"韩尚锦", role:"player", roleText:"队员", avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NFfKbGGvDojgB2xpWFHcNaWfnzd"},
-    {num:"19", name:"陈嘉璇", role:"player", roleText:"队员", avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/DiBzbiHjHoYNx7xpbF8cVIbSnaf"},
-    {num:"24", name:"张骏骁", role:"player", roleText:"队员", avatar:DEF_AV},
-    {num:"27", name:"周正幻", role:"player", roleText:"队员", avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CifFbiqOSoxfelxkGMCc68MdnGb"},
-    {num:"29", name:"张越然", role:"gk", roleText:"门将", avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JoorbxsoNonEkExe3xLcmmKhnTg"},
-    {num:"42", name:"高志铭", role:"gk", roleText:"门将", avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/L2O5bGcZiociO3xaERwcuoAcn1f"},
-    {num:"47", name:"刘晋析", role:"leader", roleText:"领队", avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ElXZbT2u7ohUuRxRQ5Fc4fVende"}
+    {num:"—", name:"何冠霖", pos:"coach", tags:["教练"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BPsgbwlHFoVfwrxkuewcZ4ZJnCb"},
+    {num:"29", name:"张越然", pos:"gk", tags:["门将"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JoorbxsoNonEkExe3xLcmmKhnTg"},
+    {num:"42", name:"高志铭", pos:"gk", tags:["门将"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/L2O5bGcZiociO3xaERwcuoAcn1f"},
+    {num:"2", name:"寇鑫朴", pos:"df", tags:["后卫"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OrIebOD7yotVaxxuJCecbMO2n7f"},
+    {num:"4", name:"王淞", pos:"df", tags:["后卫"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/AQxebVXR7oOcNWxukRnc0EwMnyd"},
+    {num:"14", name:"钟博丞", pos:"df", tags:["后卫"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OqVhbAARXoJlAyxKuwPcsHrunKe"},
+    {num:"17", name:"韩尚锦", pos:"df", tags:["后卫"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NFfKbGGvDojgB2xpWFHcNaWfnzd"},
+    {num:"6", name:"满全智", pos:"mf", tags:["中场"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/X11PbuOHso3zIUxQBrOcK6Klnze"},
+    {num:"19", name:"陈嘉璇", pos:"mf", tags:["中场"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/DiBzbiHjHoYNx7xpbF8cVIbSnaf"},
+    {num:"10", name:"佟雨航", pos:"mf", tags:["中场"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FzRsb3lJCoQuILx2Lrzcon7vnUd"},
+    {num:"47", name:"刘晋析", pos:"mf", tags:["领队","中场"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ElXZbT2u7ohUuRxRQ5Fc4fVende"},
+    {num:"7", name:"孙艺博", pos:"fw", tags:["前锋"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/TAUIbirevonHSHxTV4BcIuYEnZe"},
+    {num:"9", name:"杨楚熙", pos:"fw", tags:["前锋"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Edufb2VSNoZCHrxYtTecgdqin1g"},
+    {num:"11", name:"张翀", pos:"fw", tags:["队长","前锋"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PsfEb8eFLoN9ITx4cOOc62Eynob"},
+    {num:"8", name:"张骏骐", pos:"sub", tags:["替补"], avatar:DEF_AV},
+    {num:"24", name:"张骏骁", pos:"sub", tags:["替补"], avatar:DEF_AV},
+    {num:"27", name:"周正幻", pos:"sub", tags:["替补"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CifFbiqOSoxfelxkGMCc68MdnGb"}
   ];
 
   const statusMap = {win:"badge-win", draw:"badge-draw", lose:"badge-lose", next:""};
@@ -700,15 +709,36 @@
   }
 
   /* 渲染阵容名单 */
+  const POS_GROUPS = [
+    {key:"coach", label:"教练"},
+    {key:"gk", label:"门将"},
+    {key:"df", label:"后卫"},
+    {key:"mf", label:"中场"},
+    {key:"fw", label:"前锋"},
+    {key:"sub", label:"替补"}
+  ];
+  function roleClass(tag){
+    if(tag==="队长") return "captain";
+    if(tag==="门将") return "gk";
+    if(tag==="教练") return "coach";
+    if(tag==="领队") return "leader";
+    return "";
+  }
   function renderSquad(){
-    document.getElementById("squadList").innerHTML = squad.map(p=>`
-      <div class="sq-card">
-        <div class="sq-avatar"><img src="${p.avatar}" alt="${p.name}" loading="lazy"></div>
-        <div class="sq-info">
-          <div class="sq-name">${p.name}<span class="sq-num">#${p.num}</span></div>
-          <span class="sq-role ${p.role}">${p.roleText}</span>
-        </div>
-      </div>`).join("");
+    const wrap=document.getElementById("squadList");
+    wrap.innerHTML = POS_GROUPS.map(g=>{
+      const members=squad.filter(p=>p.pos===g.key);
+      if(!members.length) return "";
+      const cards=members.map(p=>`
+        <div class="sq-card">
+          <div class="sq-avatar"><img src="${p.avatar}" alt="${p.name}" loading="lazy"></div>
+          <div class="sq-info">
+            <div class="sq-name">${p.name}<span class="sq-num">#${p.num}</span></div>
+            <div class="sq-roles">${p.tags.map(t=>`<span class="sq-role ${roleClass(t)}">${t}</span>`).join("")}</div>
+          </div>
+        </div>`).join("");
+      return `<div class="pos-group"><div class="pos-title">${g.label}</div><div class="sq-grid">${cards}</div></div>`;
+    }).join("");
   }
 
   /* 渲染赛事战绩分组 */
