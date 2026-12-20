@@ -1,0 +1,1337 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>
+/* 兜底：http 访问自动跳转 https（本地 file:// 打开不受影响） */
+if(location.protocol==='http:'){
+  location.replace('https://'+location.host+location.pathname+location.search+location.hash);
+}
+</script>
+<title>哈尔滨专业大饼批发 FC | 官方网站</title>
+<link rel="icon" type="image/png" href="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Gt0Obvz8tobQ2KxQU2ecqy6bnDf">
+<link rel="apple-touch-icon" href="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Gt0Obvz8tobQ2KxQU2ecqy6bnDf">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&family=Barlow+Condensed:wght@600;700&display=swap">
+<style>
+  :root{
+    --navy:#101010;
+    --navy-2:#1a1a1a;
+    --navy-3:#262626;
+    --accent:#f5c518;
+    --accent-2:#c99a12;
+    --gold:#ffd21e;
+    --text:#f5f5f5;
+    --muted:#a8a8a8;
+    --line:rgba(255,255,255,.12);
+    --card:#1d1d1d;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Noto Sans SC",system-ui,-apple-system,sans-serif;
+    background:var(--navy);color:var(--text);line-height:1.6;
+  }
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+  h1,h2,h3{font-family:"Barlow Condensed","Noto Sans SC",sans-serif;letter-spacing:.5px}
+  a{color:inherit;text-decoration:none}
+
+  /* ===== 顶部导航 ===== */
+  header.topbar{
+    position:sticky;top:0;z-index:50;
+    background:rgba(16,16,16,.92);backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{display:flex;align-items:center;gap:12px}
+  .crest{
+    width:42px;height:42px;
+    display:flex;align-items:center;justify-content:center;
+    overflow:hidden;flex:0 0 auto;
+  }
+  .crest img{width:100%;height:100%;object-fit:contain}
+  .brand-name{font-weight:700;font-size:18px}
+  .brand-sponsor{height:30px;max-width:110px;width:auto;object-fit:contain;flex:0 0 auto;filter:drop-shadow(0 2px 6px rgba(0,0,0,.35))}
+  .brand-name small{display:block;font-size:11px;color:var(--muted);letter-spacing:2px}
+  nav.menu{display:flex;gap:20px;flex-wrap:nowrap}
+  nav.menu a{font-size:15px;color:var(--muted);transition:.2s;white-space:nowrap;cursor:pointer}
+  nav.menu a:hover{color:var(--text)}
+  .burger{display:none;background:none;border:0;color:var(--text);font-size:26px;cursor:pointer}
+
+  /* ===== 首屏横幅 ===== */
+  .hero{position:relative;min-height:78vh;display:flex;align-items:center;overflow:hidden}
+  .hero-bg{position:absolute;inset:0;background:url("https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OeI0bnwE2opx2Tx3lbUcl1NDnzc") center/cover no-repeat;opacity:.5}
+  .hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,16,16,.95) 20%,rgba(16,16,16,.35) 70%,rgba(16,16,16,.15))}
+  .hero-inner{position:relative;z-index:2;padding:80px 0;max-width:620px}
+  .hero-tag{display:inline-block;padding:6px 14px;border:1px solid var(--accent);color:var(--accent);border-radius:20px;font-size:13px;margin-bottom:22px}
+  .hero h1{font-size:clamp(38px,6vw,64px);line-height:1.05;font-weight:700;text-transform:uppercase}
+  .hero p{margin:18px 0 30px;color:var(--muted);font-size:17px}
+  .btn-row{display:flex;gap:14px;flex-wrap:wrap}
+  .btn-row-2{margin-top:14px}
+  .btn{padding:13px 26px;border-radius:4px;font-weight:700;font-size:15px;cursor:pointer;border:1px solid transparent;transition:.2s}
+  .btn-primary{background:var(--accent);color:#101010}
+  .btn-primary:hover{background:var(--gold)}
+  .btn-ghost{border-color:var(--line);color:var(--text)}
+  .btn-ghost:hover{border-color:var(--accent)}
+
+  /* ===== 区块通用 ===== */
+  section{padding:70px 0}
+  .sec-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:30px;flex-wrap:wrap;gap:10px}
+  .sec-head h2{font-size:32px;text-transform:uppercase}
+  .sec-head h2 span{color:var(--accent)}
+  .sec-more{color:var(--muted);font-size:14px}
+  .sec-more:hover{color:var(--text)}
+  .cup-sec-head{justify-content:flex-start;gap:18px;align-items:center}
+  .cup-logo{height:64px;width:auto;object-fit:contain;flex:0 0 auto;filter:drop-shadow(0 2px 8px rgba(0,0,0,.4))}
+  @media (max-width:600px){.cup-logo{height:48px}}
+
+  /* ===== 赛程赛果 ===== */
+  .fixtures{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+  .fx-card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px;transition:.2s;cursor:pointer}
+  .fx-card:hover{border-color:var(--accent);transform:translateY(-3px)}
+  .fx-date{font-size:13px;color:var(--muted);margin-bottom:14px;display:flex;justify-content:space-between}
+  .fx-teams{display:flex;align-items:center;justify-content:space-between;gap:10px}
+  .team{display:flex;flex-direction:column;align-items:center;gap:8px;flex:1;font-size:15px}
+  .team .tm-name{text-align:center}
+  .score{font-family:"Barlow Condensed",sans-serif;font-size:30px;font-weight:700;color:var(--gold)}
+  .fx-meta{margin-top:14px;padding-top:14px;border-top:1px solid var(--line);display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+  .badge-win{color:#5ec98a}
+  .badge-draw{color:var(--muted)}
+  .badge-lose{color:#e07a7a}
+  .badge-live{color:#f5a623;font-weight:600}
+
+  /* ===== 球员数据榜 ===== */
+  .stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:18px}
+  .stat-card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+  .stat-card .st-head{padding:16px 20px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+  .stat-card .st-head h3{font-size:20px}
+
+  /* ===== 赛事战绩分组 ===== */
+  .comp-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+  .comp-card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px}
+  .comp-title{font-size:19px;font-weight:700;color:var(--gold);padding-bottom:12px;margin-bottom:6px;border-bottom:1px solid var(--line);letter-spacing:.5px}
+  .table-row{display:grid;grid-template-columns:40px 1fr 60px 60px;gap:8px;padding:14px 20px;align-items:center;border-bottom:1px solid rgba(255,255,255,.06)}
+  .table-row:last-child{border-bottom:0}
+  .table-row .rank{font-family:"Barlow Condensed",sans-serif;font-size:20px;color:var(--muted)}
+  .table-row.top .rank{color:var(--gold)}
+  .p-name{font-weight:500}
+  .p-pos{font-size:12px;color:var(--muted)}
+  .num{text-align:center;font-family:"Barlow Condensed",sans-serif;font-size:20px;font-weight:700}
+  .num small{display:block;font-size:11px;color:var(--muted);font-weight:400}
+
+  /* ===== 赛事大框 ===== */
+  .tour-card{background:var(--card);border:1px solid var(--line);border-radius:16px;margin-top:16px;overflow:hidden}
+  .tour-head{display:flex;align-items:center;gap:20px;padding:24px 26px;cursor:pointer}
+  .tour-info{flex:1;min-width:0}
+  .tour-name{font-size:21px;font-weight:700;color:var(--gold);margin-bottom:8px}
+  .tour-meta{font-size:14px;color:var(--muted)}
+  .tour-podium{display:grid;grid-template-columns:repeat(4,minmax(88px,1fr));gap:12px}
+  .podium{background:var(--navy-3);border:1px solid var(--line);border-radius:10px;padding:12px 14px;text-align:center}
+  .podium label{display:block;font-size:12px;color:var(--muted);margin-bottom:6px}
+  .podium span{font-size:15px;font-weight:700;color:var(--text)}
+  .podium.p1 span{color:var(--gold)}
+  .tour-arrow{color:var(--muted);transition:.2s;font-size:16px;flex-shrink:0}
+  .tour-card.open .tour-arrow{transform:rotate(180deg)}
+  .tour-body{padding:0 26px 24px;display:grid;gap:14px}
+  .fx-note{margin-top:12px;font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:10px}
+
+  /* ===== 赛事规则 / 奖项 ===== */
+  .rules-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+  .rule-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+  .rule-cat{font-size:17px;font-weight:700;color:var(--gold);margin-bottom:12px}
+  .rule-card ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+  .rule-card li{font-size:14px;line-height:1.75;color:var(--muted);padding-left:16px;position:relative}
+  .rule-card li::before{content:"";position:absolute;left:0;top:11px;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+  .prize-reward{font-size:16px;font-weight:700;color:var(--text);margin-bottom:6px}
+  .prize-note{font-size:13px;color:var(--muted);line-height:1.7}
+  .extra-card{max-width:760px}
+  .extra-card h3{font-size:19px}
+  .tour-info-block{margin-bottom:6px}
+
+  /* ===== 图集 ===== */
+  .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+  .g-item{position:relative;border-radius:10px;overflow:hidden;aspect-ratio:16/10}
+  .g-item img{width:100%;height:100%;object-fit:cover;transition:.35s}
+  .g-item:hover img{transform:scale(1.06)}
+  .g-item .cap{position:absolute;left:0;right:0;bottom:0;padding:30px 16px 12px;background:linear-gradient(transparent,rgba(0,0,0,.8));font-size:14px}
+  .g-item{cursor:zoom-in}
+
+  /* ===== 灯箱放大 ===== */
+  #lightbox{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;padding:36px;cursor:zoom-out}
+  #lightbox.open{display:flex}
+  #lightbox img{max-width:100%;max-height:100%;object-fit:contain;border-radius:8px;box-shadow:0 10px 40px rgba(0,0,0,.5)}
+  .lb-close{position:absolute;top:18px;right:26px;color:#fff;font-size:34px;cursor:pointer;line-height:1;z-index:2;user-select:none}
+  .lb-caption{position:absolute;bottom:22px;left:0;right:0;text-align:center;color:#eee;font-size:15px;letter-spacing:.5px}
+
+  /* ===== 视频 ===== */
+  .videos{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:18px}
+  .v-card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+  .v-thumb{position:relative;aspect-ratio:16/9;cursor:pointer}
+  .v-thumb img{width:100%;height:100%;object-fit:cover}
+  .v-thumb video{width:100%;height:100%;object-fit:cover;background:#000;display:block}
+  .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+  .play-circle{width:60px;height:60px;border-radius:50%;background:rgba(16,16,16,.6);border:1px solid rgba(255,255,255,.5);display:flex;align-items:center;justify-content:center;transition:.2s}
+  .v-thumb:hover .play-circle{background:var(--accent-2)}
+  .play-tri{width:0;height:0;border-left:16px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px}
+  .v-dur{position:absolute;right:12px;bottom:12px;background:rgba(0,0,0,.7);padding:3px 9px;border-radius:4px;font-size:12px}
+  .v-info{padding:16px}
+  .v-info h3{font-size:17px;margin-bottom:6px}
+  .v-info p{font-size:13px;color:var(--muted)}
+
+  /* ===== 积分榜（附加） ===== */
+  .table-wrap{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow-x:auto}
+  table{width:100%;border-collapse:collapse;min-width:560px}
+  thead th{font-size:13px;color:var(--muted);font-weight:500;padding:14px 16px;text-align:right;border-bottom:1px solid var(--line)}
+  thead th:first-child,thead th:nth-child(2){text-align:left}
+  tbody td{padding:14px 16px;text-align:right;border-bottom:1px solid rgba(255,255,255,.06)}
+  tbody td:first-child,tbody td:nth-child(2){text-align:left}
+  tbody tr:hover{background:rgba(255,255,255,.03)}
+  .pos{font-family:"Barlow Condensed",sans-serif;font-size:18px;color:var(--muted)}
+  .club{font-weight:500}
+  .pts{font-weight:700;color:var(--gold)}
+
+  /* ===== 阵容名单 ===== */
+  .squad-wrap{display:flex;flex-direction:column;gap:24px}
+  .sq-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;align-items:center;gap:14px;transition:.2s}
+  .sq-card:hover{border-color:var(--accent);transform:translateY(-3px)}
+  .sq-avatar{width:66px;height:66px;border-radius:12px;overflow:hidden;flex:0 0 66px;background:var(--navy-3)}
+  .sq-avatar img{width:100%;height:100%;object-fit:cover;display:block}
+  .sq-info{flex:1;min-width:0}
+  .sq-name{font-size:17px;font-weight:700;display:flex;align-items:baseline;gap:8px}
+  .sq-num{font-family:"Barlow Condensed",sans-serif;font-size:16px;font-weight:700;color:var(--gold)}
+  .sq-roles{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+  .sq-role{display:inline-block;font-size:12px;padding:3px 10px;border-radius:12px;border:1px solid var(--line);color:var(--muted)}
+  .pos-group{margin-bottom:0}
+  .pos-title{font-size:18px;font-weight:700;color:var(--gold);margin-bottom:14px;display:flex;align-items:center;gap:10px}
+  .pos-title::before{content:"";width:4px;height:16px;background:var(--gold);border-radius:2px}
+  .sq-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .sq-role.captain{color:var(--gold);border-color:var(--gold)}
+  .sq-role.gk{color:var(--accent);border-color:var(--accent)}
+  .sq-role.coach{color:#5ec98a;border-color:#2f7d54}
+  .sq-role.leader{color:#c9a1e8;border-color:#6b4a86}
+  .sq-role.photo{color:#5ec9d8;border-color:#2f7d86}
+  .empty-tip{padding:30px 20px;text-align:center;color:var(--muted);font-size:14px}
+
+  /* ===== 公告栏 ===== */
+  .ann-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+  .an-item{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:10px;padding:18px 20px;transition:.2s;cursor:pointer}
+  .an-item:hover{border-color:var(--accent)}
+  .ann-detail{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:30px 28px;margin-top:16px}
+  .ad-title{font-size:26px;line-height:1.35;margin:14px 0 18px;color:var(--text)}
+  .ad-body{font-size:16px;line-height:1.9;color:var(--muted)}
+  #adVideoWrap{margin-top:18px}
+  #adVideoWrap .v-card{max-width:620px;margin:0 auto}
+  .about-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:30px 28px;margin-top:16px;max-width:680px}
+  .about-card h3{font-size:22px;color:var(--gold);margin-bottom:14px}
+  .about-card p{font-size:16px;line-height:1.9;color:var(--muted);margin-bottom:12px}
+  .about-card strong{color:var(--text)}
+  .cup-schedule{list-style:none;margin:0 0 12px;display:flex;flex-direction:column;gap:10px}
+  .cup-schedule li{font-size:16px;line-height:1.8;color:var(--muted);padding-left:18px;position:relative}
+  .cup-schedule li::before{content:"";position:absolute;left:0;top:12px;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+  .cup-schedule strong{color:var(--text)}
+  .signup-head{display:flex;justify-content:space-between;align-items:center;cursor:pointer}
+  .signup-head h3{margin-bottom:0}
+  .signup-arrow{color:var(--muted);font-size:18px;transition:.2s}
+  .signup-body{margin-top:14px}
+  .about-contact{margin-top:18px;text-align:center}
+  .about-qr{width:240px;max-width:100%;height:auto;border-radius:12px;margin-top:14px}
+  .community-qr{margin-top:18px}
+  .community-qr img{margin:0 auto}
+  .an-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}
+  .an-tag{font-size:12px;color:var(--gold);border:1px solid var(--gold);border-radius:12px;padding:2px 10px}
+  .an-date{font-size:13px;color:var(--muted);font-family:"Barlow Condensed",sans-serif}
+  .an-title{font-size:17px;font-weight:700;margin-bottom:6px}
+  .an-body{font-size:14px;color:var(--muted);line-height:1.7}
+  .sub-head{font-size:18px;margin:28px 0 16px;color:var(--text);display:flex;align-items:center;gap:10px}
+  .sub-head::before{content:"";width:4px;height:16px;background:var(--gold);border-radius:2px}
+  .sec-more-row{margin-top:16px;text-align:right}
+  .sec-more-row a{color:var(--muted);font-size:14px;cursor:pointer}
+  .sec-more-row a:hover{color:var(--text)}
+  .back-btn{display:inline-flex;align-items:center;gap:6px;background:var(--card);border:1px solid var(--line);color:var(--text);padding:10px 18px;border-radius:8px;font-size:14px;cursor:pointer;margin-bottom:24px}
+  .back-btn:hover{border-color:var(--accent);color:var(--accent)}
+
+  /* ===== 比赛详情弹窗 ===== */
+  #matchModal{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.8);display:none;align-items:center;justify-content:center;padding:24px}
+  #matchModal.open{display:flex}
+  .mm-box{background:var(--navy-2);border:1px solid var(--line);border-radius:14px;max-width:520px;width:100%;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.5)}
+  .mm-head{padding:22px 24px;border-bottom:1px solid var(--line);position:relative}
+  .mm-close{position:absolute;top:16px;right:18px;color:var(--muted);font-size:28px;cursor:pointer;line-height:1}
+  .mm-round{font-size:13px;color:var(--gold);letter-spacing:1px;margin-bottom:10px}
+  .mm-teams{display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .mm-team{display:flex;flex-direction:column;align-items:center;gap:6px;flex:1;text-align:center}
+  .mm-team .nm{font-size:16px;font-weight:700}
+  .mm-score{font-family:"Barlow Condensed",sans-serif;font-size:34px;font-weight:700;color:var(--gold)}
+  .mm-meta{padding:14px 24px;display:flex;justify-content:space-between;font-size:13px;color:var(--muted);border-bottom:1px solid var(--line)}
+  .mm-body{padding:20px 24px}
+  .mm-body h3{font-size:15px;margin-bottom:12px}
+  .mm-empty{text-align:center;color:var(--muted);font-size:14px;padding:24px 10px;line-height:1.8}
+  .mm-event{display:grid;grid-template-columns:56px 1fr auto;gap:10px;align-items:center;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.06)}
+  .mm-event:last-child{border-bottom:0}
+  .ev-time{font-family:"Barlow Condensed",sans-serif;font-size:18px;font-weight:700;color:var(--gold)}
+  .ev-scorer{font-weight:600}
+  .ev-assist{font-size:12px;color:var(--muted)}
+  .ev-flag{font-size:12px;color:var(--accent)}
+
+  /* ===== 赞助商 ===== */
+  .sponsor-band{padding:36px 0}
+  .sponsor-label{text-align:center;font-size:13px;letter-spacing:3px;color:var(--muted);margin-bottom:18px}
+  .sponsor-card{max-width:620px;margin:0 auto;background:transparent;border:0;padding:0;box-shadow:none}
+  .sponsor-card img{width:100%;height:auto;display:block;object-fit:contain;filter:drop-shadow(0 4px 12px rgba(0,0,0,.35))}
+  .sponsor-name{text-align:center;margin-top:14px;color:var(--muted);font-size:13px;letter-spacing:1px}
+  .sponsor-thanks{text-align:center;margin-top:16px;color:var(--gold);font-size:14px;letter-spacing:1px;line-height:1.7}
+
+  /* ===== 页脚 ===== */
+  footer{background:#0a0a0a;padding:40px 0;border-top:1px solid var(--line)}
+  .foot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
+  .foot .muted{color:var(--muted);font-size:13px}
+  .foot-links{display:flex;gap:20px}
+  .foot-links a{color:var(--muted);font-size:14px}
+  .foot-links a:hover{color:var(--text)}
+  .kangshi-band{max-width:620px;margin:28px auto 0;text-align:center}
+  .kangshi-band img{width:100%;height:auto;display:block;border-radius:10px}
+
+  /* ===== 响应式 ===== */
+  @media (max-width:760px){
+    nav.menu{display:none;position:absolute;top:64px;left:0;right:0;background:var(--navy-2);flex-direction:column;padding:18px 24px;gap:18px;border-bottom:1px solid var(--line)}
+    nav.menu.open{display:flex}
+    .burger{display:block}
+    section{padding:48px 0}
+    .sq-grid{grid-template-columns:repeat(2,1fr)}
+    .tour-head{flex-direction:column;align-items:flex-start;gap:16px}
+    .tour-podium{grid-template-columns:repeat(2,1fr);width:100%}
+  }
+  @media (max-width:480px){
+    .sq-grid{grid-template-columns:1fr}
+    .crest{width:36px;height:36px}
+    .brand-name{font-size:15px}
+    .brand-sponsor{height:24px;max-width:88px}
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== 顶部导航 ===== -->
+<header class="topbar">
+  <div class="wrap nav">
+    <a class="brand" href="#top">
+      <div class="crest"><img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ZR7dbNOHeo3WBBx28XqcolQPnFe" alt="队徽"></div>
+      <div class="brand-name">哈尔滨专业大饼批发 FC<small>DBFC · OFFICIAL</small></div>
+      <img class="brand-sponsor" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/O0EDbjLLbopxMixoyyIcryUWnPd" alt="辣不二 地道川菜 1954">
+    </a>
+    <button class="burger" id="burger" aria-label="菜单">☰</button>
+    <nav class="menu" id="menu">
+      <a href="#news">公告</a>
+      <a href="#fixtures">赛程</a>
+      <a onclick="showCupAll()">大饼杯</a>
+      <a href="#squad">阵容</a>
+      <a href="#stats">球员数据</a>
+      <a href="#gallery">图集</a>
+      <a href="#videos">视频</a>
+      <a href="#table">战绩</a>
+      <a onclick="showCommunityAll()">球迷交流</a>
+      <a onclick="showAboutAll()">关于我们</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ===== 主页视图 ===== -->
+<div id="homeView">
+
+<!-- ===== 首屏 ===== -->
+<div class="hero" id="top">
+  <div class="hero-bg"></div>
+  <div class="wrap hero-inner">
+    <span class="hero-tag">2026 赛季 · 冬季休赛期</span>
+    <h1>我爱吃饼<br>我爱吐饼</h1>
+    <p>哈尔滨专业大饼批发 FC 官方网站：查看最新赛程赛果、球队阵容、比赛图集与精彩集锦，和我们一起战斗到底。</p>
+    <div class="btn-row">
+      <a class="btn btn-primary" href="#fixtures">查看赛程</a>
+      <a class="btn btn-ghost" href="#stats">数据榜</a>
+    </div>
+    <div class="btn-row btn-row-2">
+      <a class="btn btn-ghost" onclick="showCupAll()">大饼冠军杯</a>
+      <a class="btn btn-ghost" onclick="showContactAll()">约赛</a>
+    </div>
+  </div>
+</div>
+
+<!-- ===== 官方赞助商 ===== -->
+<section class="sponsor-band">
+  <div class="wrap">
+    <div class="sponsor-label">官方赞助商 · OFFICIAL SPONSOR</div>
+    <div class="sponsor-card">
+      <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/O0EDbjLLbopxMixoyyIcryUWnPd" alt="辣不二 地道川菜 1954">
+      <div class="sponsor-name">辣不二 · 地道川菜 Since 1954</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 公告栏 ===== -->
+<section id="news">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>球队 <span>公告</span></h2>
+      <a class="sec-more" id="newsMoreBtn" style="display:none" onclick="showNewsAll()">全部公告 →</a>
+    </div>
+    <div class="ann-list" id="annList"></div>
+  </div>
+</section>
+
+<!-- ===== 赛程赛果 ===== -->
+<section id="fixtures">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>赛程 <span>赛果</span></h2>
+      <a class="sec-more" href="#table">战绩概览 →</a>
+    </div>
+
+    <h3 class="sub-head">未来赛程</h3>
+    <div class="fixtures" id="upcomingList"></div>
+    <div class="sec-more-row"><a id="upMoreBtn" style="display:none" onclick="showUpcomingAll()">更多未来赛程 →</a></div>
+
+    <h3 class="sub-head">往期赛程</h3>
+    <div class="fixtures" id="pastList"></div>
+    <div class="sec-more-row"><a id="pastMoreBtn" style="display:none" onclick="showPastAll()">更多往期 →</a></div>
+  </div>
+</section>
+
+<!-- ===== 阵容名单 ===== -->
+<section id="squad" style="background:var(--navy-2)">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>球队 <span>阵容</span></h2>
+      <a class="sec-more" href="#stats">球员数据 →</a>
+    </div>
+    <div class="squad-wrap" id="squadList"></div>
+  </div>
+</section>
+
+<!-- ===== 球员数据榜 ===== -->
+<section id="stats" style="background:var(--navy-2)">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>球员 <span>数据榜</span></h2>
+      <a class="sec-more" href="#gallery">更多画面 →</a>
+    </div>
+    <div class="stats">
+      <div class="stat-card">
+        <div class="st-head"><h3>射手榜</h3><span style="color:var(--muted);font-size:13px">赛季进球</span></div>
+        <div id="goalsList"></div>
+      </div>
+      <div class="stat-card">
+        <div class="st-head"><h3>助攻榜</h3><span style="color:var(--muted);font-size:13px">赛季助攻</span></div>
+        <div id="assistsList"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 图集 ===== -->
+<section id="gallery">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>比赛 <span>图集</span></h2>
+      <a class="sec-more" onclick="showGalleryAll()">更多精彩照片 →</a>
+    </div>
+    <div class="gallery" id="galleryList"></div>
+  </div>
+</section>
+
+<!-- ===== 视频 ===== -->
+<section id="videos" style="background:var(--navy-2)">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>精彩 <span>集锦</span></h2>
+      <a class="sec-more" onclick="showVideoAll()">更多精彩集锦 →</a>
+    </div>
+    <div class="videos" id="videosList"></div>
+  </div>
+</section>
+
+<!-- ===== 赛事战绩（按赛事分组） ===== -->
+<section id="table">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>赛事 <span>战绩</span></h2>
+    </div>
+    <div class="comp-list" id="compList"></div>
+  </div>
+</section>
+
+<!-- ===== 大饼冠军杯专栏入口（首页板块） ===== -->
+<section id="cup">
+  <div class="wrap">
+    <div class="sec-head cup-sec-head">
+      <img class="cup-logo" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/M6DoboqbVoUWeux67xyc49lTnKc" alt="大饼冠军杯 Logo">
+      <h2>大饼 <span>冠军杯</span></h2>
+      <a class="sec-more" style="margin-left:auto" onclick="showCupAll()">进入专栏 →</a>
+    </div>
+    <p style="color:var(--muted);font-size:15px;line-height:1.9;margin:-12px 0 20px">由哈尔滨专业大饼批发足球俱乐部举办，召集哈尔滨各初高中球队及业余球队参加。每年设秋季、春季、超级冠军杯三届，采用小组赛 + 淘汰赛制。首届 2026 年秋季赛已由大饼 FC 夺冠。</p>
+    <div id="cupHomeList"></div>
+  </div>
+</section>
+
+<!-- ===== 康食集团鸣谢（仅主页最底部） ===== -->
+<div class="wrap">
+  <div class="kangshi-band">
+    <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OYRtbNcvvoSmbpx9csdc5rvrnFf" alt="康食集团 KANGSHI GROUP 及旗下怡翠、辣不二、百留记">
+    <div class="sponsor-thanks">特别鸣谢康食集团及其旗下企业对我球队的支持</div>
+  </div>
+</div>
+</div><!-- ===== /主页视图 ===== -->
+
+<!-- ===== 全部公告栏目 ===== -->
+<section id="newsAll" style="display:none">
+  <div class="wrap">
+    <button class="back-btn" onclick="goHome()">← 返回主页</button>
+    <div class="sec-head">
+      <h2>全部 <span>公告</span></h2>
+    </div>
+    <div class="ann-list" id="annAllList"></div>
+  </div>
+</section>
+
+<!-- ===== 公告放大详情 ===== -->
+<section id="annDetail" style="display:none">
+  <div class="wrap">
+    <button class="back-btn" onclick="backFromAnn()">← 返回</button>
+    <article class="ann-detail">
+      <div class="an-top">
+        <span class="an-tag" id="adTag"></span>
+        <span class="an-date" id="adDate"></span>
+      </div>
+      <h2 class="ad-title" id="adTitle"></h2>
+      <div class="ad-body" id="adBody"></div>
+      <div id="adVideoWrap" style="display:none"></div>
+    </article>
+  </div>
+</section>
+
+<!-- ===== 全部往期赛程栏目 ===== -->
+<section id="pastAll" style="display:none">
+  <div class="wrap">
+    <button class="back-btn" onclick="goHome()">← 返回主页</button>
+    <div class="sec-head">
+      <h2>往期 <span>赛程</span></h2>
+    </div>
+    <div class="fixtures" id="pastAllList"></div>
+  </div>
+</section>
+
+<!-- ===== 全部未来赛程栏目 ===== -->
+<section id="upcomingAll" style="display:none">
+  <div class="wrap">
+    <button class="back-btn" onclick="goHome()">← 返回主页</button>
+    <div class="sec-head">
+      <h2>未来 <span>赛程</span></h2>
+    </div>
+    <div class="fixtures" id="upcomingAllList"></div>
+  </div>
+</section>
+
+<!-- ===== 全部照片栏目 ===== -->
+<section id="galleryAll" style="display:none">
+  <div class="wrap">
+    <button class="back-btn" onclick="goHome()">← 返回主页</button>
+    <div class="sec-head">
+      <h2>全部 <span>照片</span></h2>
+    </div>
+    <div class="gallery" id="galleryAllList"></div>
+  </div>
+</section>
+
+<!-- ===== 全部集锦栏目 ===== -->
+<section id="videoAll" style="display:none">
+  <div class="wrap">
+    <button class="back-btn" onclick="goHome()">← 返回主页</button>
+    <div class="sec-head">
+      <h2>全部 <span>集锦</span></h2>
+    </div>
+    <div class="videos" id="videoAllList"></div>
+  </div>
+</section>
+
+<!-- ===== 关于我们栏目 ===== -->
+<section id="aboutAll" style="display:none">
+  <div class="wrap">
+    <button class="back-btn" onclick="goHome()">← 返回主页</button>
+    <div class="sec-head">
+      <h2>关于 <span>我们</span></h2>
+    </div>
+    <div class="about-card">
+      <h3>哈尔滨专业大饼批发 FC（DBFC）</h3>
+      <p>球队成立于 2026 年 7 月 9 日，由来自哈尔滨不同学校的初中球员组成，热爱足球，热衷于文明约赛、友好交流学习。</p>
+      <p>欢迎哈尔滨各初高中球队与我俱乐部约赛交流。</p>
+      <div class="about-contact">
+        <p>约赛与合作请私信俱乐部抖音：<strong>DBFC2024</strong></p>
+        <img class="about-qr" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Rej6bQ3a7o5mExxCIzIcAJxtn4c" alt="哈尔滨专业大饼批发 FC 抖音二维码">
+        <p style="margin-top:18px">球迷交流请加入腾讯频道：<strong>HRBDBFC2024</strong></p>
+        <img class="about-qr" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/IBIWbw21toNl0oxWLxgcorkxncf" alt="哈尔滨大饼 FC 球迷论坛 腾讯频道二维码">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 约赛联系栏目 ===== -->
+<section id="contactAll" style="display:none">
+  <div class="wrap">
+    <button class="back-btn" onclick="goHome()">← 返回主页</button>
+    <div class="sec-head">
+      <h2>约赛 <span>联系</span></h2>
+    </div>
+    <div class="about-card">
+      <h3>球队约赛</h3>
+      <p>我俱乐部始终热衷于文明约赛、友好交流，以球会友、切磋进步。</p>
+      <p>如有赛事邀请或友谊赛约战，欢迎私信俱乐部抖音联系：<strong>DBFC2024</strong></p>
+      <div class="about-contact">
+        <img class="about-qr" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Rej6bQ3a7o5mExxCIzIcAJxtn4c" alt="哈尔滨专业大饼批发 FC 抖音二维码">
+        <p style="margin-top:18px">球迷交流请加入腾讯频道：<strong>HRBDBFC2024</strong></p>
+        <img class="about-qr" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/IBIWbw21toNl0oxWLxgcorkxncf" alt="哈尔滨大饼 FC 球迷论坛 腾讯频道二维码">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 球迷交流（腾讯频道）栏目 ===== -->
+<section id="communityAll" style="display:none">
+  <div class="wrap">
+    <button class="back-btn" onclick="goHome()">← 返回主页</button>
+    <div class="sec-head">
+      <h2>球迷 <span>交流</span></h2>
+    </div>
+    <div class="about-card">
+      <h3>哈尔滨大饼 FC 球迷论坛</h3>
+      <p>欢迎加入哈尔滨大饼 FC 球迷论坛，和球迷一起聊球、看赛、约交流。赛后复盘、球队动态、球员表现、约赛交流，都欢迎来频道里聊。</p>
+      <div class="about-contact">
+        <div class="community-qr">
+          <img class="about-qr" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/IBIWbw21toNl0oxWLxgcorkxncf" alt="哈尔滨大饼 FC 球迷论坛 腾讯频道二维码">
+        </div>
+        <p style="margin-top:16px">频道号：<strong>HRBDBFC2024</strong></p>
+        <p style="margin-top:6px;color:var(--muted);font-size:14px">请使用微信或 QQ 扫码加入</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 哈尔滨市大饼冠军杯专栏 ===== -->
+<section id="cupAll" style="display:none">
+  <div class="wrap">
+    <button class="back-btn" onclick="goHome()">← 返回主页</button>
+    <div class="sec-head cup-sec-head">
+      <img class="cup-logo" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/M6DoboqbVoUWeux67xyc49lTnKc" alt="大饼冠军杯 Logo">
+      <h2>哈尔滨市 <span>大饼冠军杯</span></h2>
+    </div>
+
+    <div class="about-card">
+      <h3>哈尔滨市大饼冠军杯</h3>
+      <p>本赛事由哈尔滨专业大饼批发足球俱乐部举办，召集哈尔滨各初高中球队及业余球队参加。</p>
+      <p>赛制采用<strong>小组赛 + 淘汰赛</strong>相结合：先分组循环、小组晋级，再进入淘汰赛阶段逐场决出冠军，与欧冠、世界杯的"小组出线 + 淘汰晋级"模式一致。</p>
+      <p>本届赛事虽由我俱乐部举办，但组委会绝对保证<strong>公平公正</strong>，绝不偏袒任何一方。</p>
+      <p>每年共举行三届赛事：</p>
+      <ul class="cup-schedule">
+        <li><strong>秋季大饼冠军杯</strong>：每年 9—11 月举办，4 支球队参赛。</li>
+        <li><strong>春季大饼冠军杯</strong>：每年 2—3 月举办，4 支球队参赛。</li>
+        <li><strong>大饼超级冠军杯</strong>：每年 7—9 月举办，冠军、亚军、季军、殿军均设有奖金。</li>
+      </ul>
+      <p>首届赛事于 <strong>2026 年秋季</strong>举办。</p>
+    </div>
+
+    <div class="about-card cup-signup">
+      <div class="signup-head" onclick="toggleSignup()">
+        <h3>报名方式</h3>
+        <span class="signup-arrow">⌄</span>
+      </div>
+      <div class="signup-body" id="signupBody" style="display:none">
+        <p>参赛球队请私信俱乐部抖音报名，组委会将按私信顺序登记参赛名额。</p>
+        <div class="about-contact">
+          <p>俱乐部抖音：<strong>DBFC2024</strong></p>
+          <img class="about-qr" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Rej6bQ3a7o5mExxCIzIcAJxtn4c" alt="哈尔滨专业大饼批发 FC 抖音二维码">
+          <p style="margin-top:6px;color:var(--muted);font-size:14px">扫码或搜索抖音号，私信报名参赛</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="sub-head">进行中</div>
+    <div id="cupLive"></div>
+
+    <div class="sub-head">未来赛事</div>
+    <div id="cupUpcoming"></div>
+
+    <div class="sub-head">往期赛事</div>
+    <div id="cupPast"></div>
+
+    <div class="sub-head">夺冠图集</div>
+    <div class="gallery" id="cupGallery"></div>
+  </div>
+</section>
+
+<!-- ===== 单届赛事详情栏目 ===== -->
+<section id="cupDetail" style="display:none">
+  <div class="wrap">
+    <button class="back-btn" onclick="backFromCupDetail()">← 返回赛事</button>
+    <div class="sec-head">
+      <h2 id="cdName">赛事</h2>
+    </div>
+
+    <div class="tour-podium" id="cdPodium"></div>
+
+    <div class="tour-info-block" id="cdOverview"></div>
+
+    <div class="sub-head">赛程对阵</div>
+    <div class="fixtures" id="cdMatches"></div>
+
+    <div id="cdRules"></div>
+    <div id="cdPrizes"></div>
+    <div id="cdExtras"></div>
+
+    <div class="sub-head">射手榜</div>
+    <div class="stats">
+      <div class="stat-card">
+        <div class="st-head"><h3>冠军杯射手榜</h3><span style="color:var(--muted);font-size:13px">杯赛进球</span></div>
+        <div id="cdScorers"></div>
+      </div>
+    </div>
+
+    <div class="sub-head">助攻榜</div>
+    <div class="stats">
+      <div class="stat-card">
+        <div class="st-head"><h3>冠军杯助攻榜</h3><span style="color:var(--muted);font-size:13px">杯赛助攻</span></div>
+        <div id="cdAssisters"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 页脚（全局，栏目页共用） ===== -->
+<footer>
+  <div class="wrap foot">
+    <div class="muted">© 2026 哈尔滨专业大饼批发 FC · 大饼冠军杯赛程与战绩持续更新。</div>
+    <div class="foot-links">
+      <a href="#fixtures">赛程</a>
+      <a href="#stats">数据</a>
+      <a href="#gallery">图集</a>
+      <a href="#videos">视频</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== 照片放大灯箱 ===== -->
+<div id="lightbox">
+  <span class="lb-close" id="lbClose">×</span>
+  <img id="lbImg" src="" alt="">
+  <div class="lb-caption" id="lbCaption"></div>
+</div>
+
+<!-- ===== 比赛详情弹窗 ===== -->
+<div id="matchModal">
+  <div class="mm-box" id="mmBox"></div>
+</div>
+
+<script>
+  /* ===== 大饼冠军杯赛程赛果（最新在最上）；events 为进球/助攻明细，未来收集数据后补充 ===== */
+  const fixtures = [
+    {date:"11/29", home:"大饼 FC", away:"白鹰俱乐部", score:"13 - 30", status:"lose", venue:"友谊赛", round:"友谊赛", events:[]},
+    {date:"11/15", home:"大饼 FC", away:"皇家阿勒锦", score:"4 - 2", status:"win", venue:"大饼冠军杯 · 总决赛", round:"总决赛", events:[]},
+    {date:"11/01", home:"大饼 FC", away:"皇家海康智博", score:"20 - 4", status:"win", venue:"大饼冠军杯", round:"第三轮", events:[]},
+    {date:"10/25", home:"大饼 FC", away:"皇城海豹", score:"3 - 0", status:"win", venue:"大饼冠军杯", round:"第二轮", events:[]},
+    {date:"10/18", home:"大饼 FC", away:"皇家阿勒锦", score:"0 - 1", status:"lose", venue:"大饼冠军杯", round:"第一轮", events:[]},
+    {date:"10/01", home:"大饼 FC", away:"哈尔滨冰魂", score:"6 - 5", status:"win", venue:"友谊赛", round:"友谊赛", events:[]},
+    {date:"09/25", home:"大饼 FC", away:"皇家海康智博", score:"36 - 3", status:"win", venue:"友谊赛", round:"友谊赛", events:[]}
+  ];
+
+  /* ===== 大饼冠军杯届次（赛事大框）：matches 为当届全部比赛；日期待逐场补充 ===== */
+  const tournaments = [
+    {
+      name:"2026 秋季首届 · 哈尔滨市大饼冠军杯",
+      season:"2026 年秋季",
+      status:"past", /* past 已完赛 / live 进行中 / next 未开始 */
+      champion:"大饼 FC",
+      runnerup:"皇家阿勒锦",
+      third:"皇家海康智博",
+      fourth:"皇城海豹",
+      matches:[
+        {round:"第一轮", home:"大饼 FC", away:"皇家阿勒锦", score:"0 - 1", date:"10/18", note:""},
+        {round:"第一轮", home:"皇城海豹", away:"皇家海康智博", score:"0 - 3", date:"11/7", note:"皇城海豹违规 · 延期"},
+        {round:"第二轮", home:"大饼 FC", away:"皇城海豹", score:"3 - 0", date:"10/25", note:"皇城海豹违规"},
+        {round:"第二轮", home:"皇家海康智博", away:"皇家阿勒锦", score:"2 - 10", date:"10/25", note:""},
+        {round:"第三轮", home:"皇家阿勒锦", away:"皇城海豹", score:"3 - 0", date:"11/1", note:"皇城海豹违规"},
+        {round:"第三轮", home:"大饼 FC", away:"皇家海康智博", score:"20 - 4", date:"11/1", note:""},
+        {round:"三四名排名赛", home:"皇家海康智博", away:"皇城海豹", score:"3 - 0", date:"", note:"比赛取消 · 皇城海豹违规"},
+        {round:"一二名排名赛", home:"大饼 FC", away:"皇家阿勒锦", score:"4 - 2", date:"11/15", note:""}
+      ],
+      scorers:[],   /* {name, pos, num} 杯赛进球 */
+      assisters:[]  /* {name, pos, num} 杯赛助攻 */
+    },
+    {
+      name:"2027 哈尔滨市大饼超级冠军杯",
+      season:"2027 年 7 月—9 月",
+      status:"next", /* past 已完赛 / live 进行中 / next 未开始 */
+      champion:"", runnerup:"", third:"", fourth:"",
+      matches:[],
+      scorers:[], assisters:[],
+      overview:[
+        "参赛队伍：共 6 支哈尔滨本地球队，以初高中球队为主，参赛队员年龄最大不超过 18 岁。",
+        "比赛形式：八人制足球（1 名门将 + 7 名场上队员）。",
+        "赛事时间：2027 年 7 月—9 月，具体赛程以组委会公布的对阵表为准。"
+      ],
+      format:"小组赛六队单循环，每队与其他五队各交手一次，共 15 场；胜一场积 3 分、平一场积 1 分、负一场积 0 分。积分相同时依次比较净胜球、总进球数，仍相同则比较相互对阵成绩，由组委会最终裁定；小组前四名晋级淘汰赛，第五、六名结束本届赛事。淘汰赛晋级四队抽签决定对阵，不按小组名次直接对阵；各轮次采用主客场两回合制，先打首回合再互换主场打次回合。半决赛两回合总比分胜者晋级决赛、负者进入季军赛；决赛胜者为冠军、负者为亚军；季军赛胜者为季军、负者为殿军；两回合总比分战平以点球大战决胜。",
+      rules:[
+        {cat:"人员", items:["每队最多上场 8 人（1 名门将 + 7 名场上队员），场上最少 5 人，不足 5 人判该队负。","允许无限次机动换人，须在死球时进行；被换下球员完全离场后，替补队员方可进场。"]},
+        {cat:"比赛时长", items:["上下半场各 20 分钟，中场休息 5 分钟，默认不停表。","双方体力差异较大时，可协商改为每半场 15 分钟。"]},
+        {cat:"出界处理", items:["边线脚踢界外球，4 秒内开出，防守队员距球至少 2 米，界外球直接破门无效。","进攻方碰球出底线由门将脚发球门球恢复比赛；防守方碰球出底线判角球，角球可直接射门得分。"]},
+        {cat:"越位", items:["本届比赛取消越位、不判越位，以减少争议。"]},
+        {cat:"门将规则", items:["禁区内可用手接球，禁区外禁止手球；抱球后须在 6 秒内发球，故意拖延将被判违例。","可手抛球、地面传球或大脚开球；队友刻意回传球时门将不得用手接，违例判禁区内间接任意球（不能直接射门得分）。"]},
+        {cat:"犯规与铲球", items:["允许铲球：先碰到球、不蹬人、不亮鞋底、从侧后方合理滑铲、不冲撞对手、干净断球，不犯规。","亮鞋底、蹬踏、先踢到人、从身后直接铲人、双脚飞铲、铲球后故意绊人一律吹罚；造成危险动作可直接罚令出场。","推人、拉人、抬脚过高、阻挡、故意手球均判犯规；普通犯规判间接任意球，须经其他队员触碰后进门方为有效。","禁区内故意犯规或故意手球判点球，点球点距球门 8—9 米，其余队员站禁区外；任意球人墙距球至少 2 米。"]},
+        {cat:"进球判定", items:["球整体越过球门线即进球有效；角球、直接任意球可直接破门。"]},
+        {cat:"其他约定", items:["娱乐局一般不使用红黄牌；恶意犯规、暴力动作直接罚令出场，本场不得再上场。","球击中门框弹回场内，比赛继续；出现争议由两队队长协商解决；比赛开始前全体队员共同确认一遍规则。"]}
+      ],
+      prizes:[
+        {place:"冠军", reward:"400 元", note:"金牌 15 枚 · 金色奖杯 1 座（高约 50 厘米）"},
+        {place:"亚军", reward:"200 元", note:"银牌 15 枚 · 银色奖杯 1 座（高约 20 厘米）"},
+        {place:"季军", reward:"100 元", note:"—"},
+        {place:"殿军", reward:"50 元", note:"—"},
+        {place:"第五、六名", reward:"不设名次奖金", note:"—"},
+        {place:"最佳射手", reward:"最佳射手奖", note:"统计本届全部小组赛与淘汰赛个人进球数，进球最多者获评"}
+      ],
+      extras:[
+        {title:"报名费用", items:["每队报名费 150 元。"]},
+        {title:"拍摄设备安排", items:["各参赛球队自行准备相机，记录本队比赛。","主办球队大饼 FC 在涉及本队的比赛中提供：运动相机两台，对角架设于两侧角球区以覆盖全场；云台相机一台，置于球场中线边线外，跟随足球移动使画面重心始终跟随足球。","裁判可佩戴挂脖支架，于胸前固定拍摄设备，记录比赛第一视角。"]},
+        {title:"安全与免责", items:["本赛事为业余自发组织的娱乐活动，参赛队员根据自身身体状况自愿参加，赛前自行做好热身与防护。","比赛中如发生受伤，应立即停止比赛并由现场人员协助处理；轻微伤情由队医或就近就医，严重伤情第一时间拨打急救电话。","赛事组织方尽力提供公平、安全的比赛环境，但不对比赛过程中因正常身体对抗、意外或个人原因造成的人身伤害及财产损失承担法律责任。","比赛争议以当值现场执裁为准；对判罚有异议的，由两队队长在死球时友好协商解决，服从最终协商结果，不得罢赛或发生冲突。","严禁任何形式的恶意犯规、暴力行为、辱骂及场外冲突；违者当场罚下并取消该队本届比赛资格，相关后果由当事方自行承担。"]}
+      ]
+    }
+  ];
+
+  /* ===== 球队公告（最新在最上） ===== */
+  const BASE = "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/";
+  const announcements = [
+    {date:"12/16", tag:"首发名单", title:"2026 赛季最新 11 人制首发阵容名单", type:"video", body:"2026 赛季最新 11 人制首发阵容名单一览",
+     video:{poster:BASE+"JqsFbKfBGoKDxixNOXLcSUk5nTb", src:BASE+"Nm5WbgFZmofk0qx18g3ctHrnnCf", dur:"00:34"}},
+    {date:"12/16", tag:"球队动态", title:"阵容头像陆续上线", body:"球队阵容页面已开始上传队员头像，暂未补充照片的队员先以占位图显示，后续会逐步完善，敬请期待。"}
+  ];
+
+  /* ===== 比赛图集（新照片加在数组最前；主页最多 6 张，其余进总栏目） ===== */
+  const photos = [
+    {src:BASE+"OeI0bnwE2opx2Tx3lbUcl1NDnzc", alt:"全队合影", cap:"全队合影 · 2026 赛季"},
+    {src:BASE+"TIM7b0sn0o9jGRxiavxcdOxznug", alt:"大饼冠军杯夺冠", cap:"2026 秋季大饼冠军杯夺冠！"},
+    {src:BASE+"FXSdbzybho2RMOxpJK6cpcLcnph", alt:"赛前合影", cap:"vs 哈尔滨冰魂 · 赛前合影"},
+    {src:BASE+"Exx5bsjonoA63lxhHmucgqcNnNb", alt:"大饼牛逼", cap:"大饼牛逼！"}
+  ];
+
+  /* ===== 精彩集锦（新视频加在数组最前；主页最多 4 个，其余进总栏目） ===== */
+  const videos = [
+    {poster:BASE+"JqsFbKfBGoKDxixNOXLcSUk5nTb", src:BASE+"Nm5WbgFZmofk0qx18g3ctHrnnCf", dur:"00:34", title:"2026 赛季最新 11 人制首发阵容名单", desc:"2026 赛季最新 11 人制首发阵容名单一览"},
+    {poster:BASE+"TqYPbL7zdovh0hx5ESDcbRttnTg", src:BASE+"Si24bEYwjoTyboxUQRcc82Sinyf", dur:"00:13", title:"孙艺博点球击中左侧门柱", desc:"主罚点球，皮球击中左侧门柱弹出"},
+    {poster:BASE+"GaONbOqM0oFQNtx5LQFctsdSnKe", src:BASE+"FlUlbkHYyoJ8XPxKAYccg7J8nLg", dur:"00:17", title:"张翀点球稍稍高出横梁", desc:"主罚点球，皮球稍稍高出横梁"},
+    {poster:BASE+"V6O1bNnRooKVymxyjoqcuojynhg", src:BASE+"HlUobOzxSoupyCx5GkBc3FXFnvh", dur:"02:30", title:"同款首发出场动画幕后", desc:"首发阵容出场动画幕后记录"}
+  ];
+
+  const goals = [];
+  const assists = [];
+
+  /* ===== 球队阵容（2026 赛季名单） ===== */
+  const DEF_AV = "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/P8E4bG9b7oZL2ixZS0rcgThZnQe";
+  const squad = [
+    {num:"—", name:"何冠霖", pos:"coach", tags:["教练"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BPsgbwlHFoVfwrxkuewcZ4ZJnCb"},
+    {num:"29", name:"张越然", pos:"gk", tags:["门将"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JoorbxsoNonEkExe3xLcmmKhnTg"},
+    {num:"42", name:"高志铭", pos:"gk", tags:["门将"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/L2O5bGcZiociO3xaERwcuoAcn1f"},
+    {num:"2", name:"寇鑫朴", pos:"df", tags:["后卫"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OrIebOD7yotVaxxuJCecbMO2n7f"},
+    {num:"4", name:"王淞", pos:"df", tags:["后卫"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/AQxebVXR7oOcNWxukRnc0EwMnyd"},
+    {num:"14", name:"钟博丞", pos:"df", tags:["后卫"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OqVhbAARXoJlAyxKuwPcsHrunKe"},
+    {num:"17", name:"韩尚锦", pos:"df", tags:["后卫"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NFfKbGGvDojgB2xpWFHcNaWfnzd"},
+    {num:"6", name:"满全智", pos:"mf", tags:["中场"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/X11PbuOHso3zIUxQBrOcK6Klnze"},
+    {num:"19", name:"陈嘉璇", pos:"mf", tags:["中场"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/DiBzbiHjHoYNx7xpbF8cVIbSnaf"},
+    {num:"10", name:"佟雨航", pos:"mf", tags:["中场"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FzRsb3lJCoQuILx2Lrzcon7vnUd"},
+    {num:"47", name:"刘晋析", pos:"mf", tags:["领队","中场"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ElXZbT2u7ohUuRxRQ5Fc4fVende"},
+    {num:"7", name:"孙艺博", pos:"fw", tags:["前锋"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/TAUIbirevonHSHxTV4BcIuYEnZe"},
+    {num:"9", name:"杨楚熙", pos:"fw", tags:["前锋"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Edufb2VSNoZCHrxYtTecgdqin1g"},
+    {num:"11", name:"张翀", pos:"fw", tags:["队长","前锋"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PsfEb8eFLoN9ITx4cOOc62Eynob"},
+    {num:"8", name:"张骏骐", pos:"sub", tags:["替补"], avatar:DEF_AV},
+    {num:"24", name:"张骏骁", pos:"sub", tags:["替补"], avatar:DEF_AV},
+    {num:"27", name:"周正幻", pos:"sub", tags:["替补"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CifFbiqOSoxfelxkGMCc68MdnGb"},
+    {num:"—", name:"陈禹豪", pos:"photo", tags:["摄影"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XqeKbavSmoABL6x8WjBcwcOQn5D"}
+  ];
+
+  const statusMap = {win:"badge-win", draw:"badge-draw", lose:"badge-lose", next:"", live:"badge-live"};
+  const statusText = {win:"胜", draw:"平", lose:"负", next:"未赛", live:"进行中"};
+
+  /* ===== 各赛事战绩（友谊赛不单独列栏） ===== */
+  const competitions = [
+    {title:"2026 秋季首届 · 哈尔滨市大饼冠军杯", matches:4, win:3, lose:1, gf:27, ga:7}
+  ];
+
+  /* 赛程分类：next 为未来未赛，其余为往期 */
+  const isFuture = f => f.status === "next";
+  const futureGames = fixtures.filter(isFuture);
+  const pastGames = fixtures.filter(f => !isFuture(f));
+
+  /* 卡片模板（origIdx 对应 fixtures 原始下标，供弹窗定位） */
+  function fxCardHTML(f, origIdx){
+    const score = f.status==="next" ? "VS" : f.score;
+    return `
+      <div class="fx-card" onclick="openMatch(${origIdx})" title="查看比赛详情">
+        <div class="fx-date"><span>${f.round}</span><span>${f.date}</span></div>
+        <div class="fx-teams">
+          <div class="team"><div class="tm-name">${f.home}</div></div>
+          <div class="score">${score}</div>
+          <div class="team"><div class="tm-name">${f.away}</div></div>
+        </div>
+        <div class="fx-meta">
+          <span>${f.venue}</span>
+          <span class="${statusMap[f.status]}">${statusText[f.status]}</span>
+        </div>
+      </div>`;
+  }
+
+  /* 未来赛程：主页最多 1 场；全栏目展示全部；无比赛留空态 */
+  function renderUpcoming(){
+    const empty=`<div class="empty-tip">近期暂无比赛</div>`;
+    if(!futureGames.length){
+      document.getElementById("upcomingList").innerHTML=empty;
+      document.getElementById("upcomingAllList").innerHTML=empty;
+    }else{
+      document.getElementById("upcomingList").innerHTML=futureGames.slice(0,1).map(f=>fxCardHTML(f, fixtures.indexOf(f))).join("");
+      document.getElementById("upcomingAllList").innerHTML=futureGames.map(f=>fxCardHTML(f, fixtures.indexOf(f))).join("");
+    }
+    document.getElementById("upMoreBtn").style.display = "";
+  }
+
+  /* 往期赛程：桌面最多 6 场，小屏最多 3 场；全栏目展示全部 */
+  function pastLimit(){ return window.innerWidth<=760 ? 3 : 6; }
+  function renderPast(){
+    const N=pastLimit();
+    document.getElementById("pastList").innerHTML = pastGames.slice(0,N).map(f=>fxCardHTML(f, fixtures.indexOf(f))).join("");
+    document.getElementById("pastMoreBtn").style.display = "";
+    document.getElementById("pastAllList").innerHTML = pastGames.map(f=>fxCardHTML(f, fixtures.indexOf(f))).join("");
+  }
+
+  /* 公告：主页最多 2 条，全栏目展示全部 */
+  function anItemHTML(a,i){
+    return `
+      <div class="an-item" onclick="openAnn(${i})">
+        <div class="an-top">
+          <span class="an-tag">${a.tag}</span>
+          <span class="an-date">${a.date}</span>
+        </div>
+        <div class="an-title">${a.title}</div>
+        <div class="an-body">${a.body}</div>
+      </div>`;
+  }
+  function renderAnnouncements(){
+    document.getElementById("annList").innerHTML = announcements.slice(0,2).map((a,i)=>anItemHTML(a,i)).join("");
+    document.getElementById("annAllList").innerHTML = announcements.map((a,i)=>anItemHTML(a,i)).join("") || `<div class="empty-tip">暂无公告</div>`;
+    document.getElementById("newsMoreBtn").style.display = "";
+  }
+
+  /* 图集：主页最多 6 张，总栏目放全部；新照片在数组最前 */
+  function gItemHTML(p){
+    return `<div class="g-item"><img src="${p.src}" alt="${p.alt}" loading="lazy"><div class="cap">${p.cap}</div></div>`;
+  }
+  function renderGallery(){
+    document.getElementById("galleryList").innerHTML = photos.slice(0,4).map(gItemHTML).join("") || `<div class="empty-tip">暂无照片</div>`;
+    document.getElementById("galleryAllList").innerHTML = photos.map(gItemHTML).join("") || `<div class="empty-tip">暂无照片</div>`;
+    bindLightbox();
+  }
+
+  /* 集锦：主页最多 4 个，总栏目放全部；新视频在数组最前 */
+  function vCardHTML(v){
+    return `<div class="v-card">
+      <div class="v-thumb">
+        <video controls preload="metadata" poster="${v.poster}" src="${v.src}"></video>
+        <span class="v-dur">${v.dur}</span>
+      </div>
+      <div class="v-info"><h3>${v.title}</h3><p>${v.desc}</p></div>
+    </div>`;
+  }
+  function renderVideos(){
+    document.getElementById("videosList").innerHTML = videos.slice(0,3).map(vCardHTML).join("") || `<div class="empty-tip">暂无集锦</div>`;
+    document.getElementById("videoAllList").innerHTML = videos.map(vCardHTML).join("") || `<div class="empty-tip">暂无集锦</div>`;
+  }
+
+  /* 渲染数据榜 */
+  function renderStats(el, data, label){
+    if(!data.length){
+      document.getElementById(el).innerHTML = `<div class="empty-tip">${label}数据待更新</div>`;
+      return;
+    }
+    document.getElementById(el).innerHTML = data.map((p,i)=>`
+      <div class="table-row ${i===0?'top':''}">
+        <div class="rank">${i+1}</div>
+        <div><div class="p-name">${p.name}</div><div class="p-pos">${p.pos}</div></div>
+        <div class="num">${p.num}<small>${label}</small></div>
+        <div class="num">—</div>
+      </div>`).join("");
+  }
+
+  /* 渲染阵容名单 */
+  const POS_GROUPS = [
+    {key:"coach", label:"教练"},
+    {key:"photo", label:"摄影"},
+    {key:"gk", label:"门将"},
+    {key:"df", label:"后卫"},
+    {key:"mf", label:"中场"},
+    {key:"fw", label:"前锋"},
+    {key:"sub", label:"替补"}
+  ];
+  function roleClass(tag){
+    if(tag==="队长") return "captain";
+    if(tag==="门将") return "gk";
+    if(tag==="教练") return "coach";
+    if(tag==="领队") return "leader";
+    if(tag==="摄影") return "photo";
+    return "";
+  }
+  function renderSquad(){
+    const wrap=document.getElementById("squadList");
+    wrap.innerHTML = POS_GROUPS.map(g=>{
+      const members=squad.filter(p=>p.pos===g.key);
+      if(!members.length) return "";
+      const cards=members.map(p=>`
+        <div class="sq-card">
+          <div class="sq-avatar"><img src="${p.avatar}" alt="${p.name}" loading="lazy"></div>
+          <div class="sq-info">
+            <div class="sq-name">${p.name}<span class="sq-num">#${p.num}</span></div>
+            <div class="sq-roles">${p.tags.map(t=>`<span class="sq-role ${roleClass(t)}">${t}</span>`).join("")}</div>
+          </div>
+        </div>`).join("");
+      return `<div class="pos-group"><div class="pos-title">${g.label}</div><div class="sq-grid">${cards}</div></div>`;
+    }).join("");
+  }
+
+  /* 渲染赛事战绩分组 */
+  function renderComp(){
+    document.getElementById("compList").innerHTML = competitions.map(c=>`
+      <div class="comp-card">
+        <div class="comp-title">${c.title}</div>
+        <div class="table-row"><div class="rank">—</div><div><div class="p-name">总场次</div></div><div class="num">${c.matches}<small>场</small></div><div class="num">—</div></div>
+        <div class="table-row"><div class="rank">—</div><div><div class="p-name">胜 / 负</div></div><div class="num">${c.win} / ${c.lose}<small>场</small></div><div class="num">—</div></div>
+        <div class="table-row"><div class="rank">—</div><div><div class="p-name">进球 / 失球</div></div><div class="num">${c.gf} / ${c.ga}<small>球</small></div><div class="num">—</div></div>
+      </div>`).join("");
+  }
+
+  /* ===== 大饼冠军杯专栏：赛事大框（届次 + 名次 + 展开赛程）/ 射手榜 / 夺冠图集 ===== */
+  const tourStatusLabel = {past:"已完赛", live:"进行中", next:"未开始"};
+
+  function tMatchHTML(m){
+    const dt = m.date || (m.note && m.note.includes("比赛取消") ? "已取消" : "日期待定");
+    const note = m.note ? `<div class="fx-note">${m.note}</div>` : "";
+    return `
+      <div class="fx-card">
+        <div class="fx-date"><span>${m.round}</span><span>${dt}</span></div>
+        <div class="fx-teams">
+          <div class="team"><div class="tm-name">${m.home}</div></div>
+          <div class="score">${m.score}</div>
+          <div class="team"><div class="tm-name">${m.away}</div></div>
+        </div>
+        ${note}
+      </div>`;
+  }
+
+  function tourCardHTML(t, idx, clickFn){
+    const meta = t.matches.length ? `共 ${t.matches.length} 场 · ${tourStatusLabel[t.status]}` : `赛程待公布 · ${tourStatusLabel[t.status]}`;
+    const p = (v)=> v || "待定";
+    const click = clickFn || `enterTournament(${idx})`;
+    return `
+      <div class="tour-card" onclick="${click}">
+        <div class="tour-head">
+          <div class="tour-info">
+            <div class="tour-name">${t.name}</div>
+            <div class="tour-meta">${meta}</div>
+          </div>
+          <div class="tour-podium">
+            <div class="podium p1"><label>冠军</label><span>${p(t.champion)}</span></div>
+            <div class="podium p2"><label>亚军</label><span>${p(t.runnerup)}</span></div>
+            <div class="podium p3"><label>季军</label><span>${p(t.third)}</span></div>
+            <div class="podium p4"><label>殿军</label><span>${p(t.fourth)}</span></div>
+          </div>
+          <span class="tour-arrow">›</span>
+        </div>
+      </div>`;
+  }
+
+  /* ===== 单届赛事详情栏目 ===== */
+  let currentTourIdx = 0;
+  function enterTournament(idx){
+    currentTourIdx = idx;
+    renderTourDetail(idx);
+    showSection("cupDetail");
+  }
+  function backFromCupDetail(){ showSection("cup"); }
+  function renderTourDetail(idx){
+    const t = tournaments[idx];
+    if(!t) return;
+    document.getElementById("cdName").textContent = t.name;
+
+    const p = (v)=> v || "待定";
+    const hasPodium = !!t.champion;
+    document.getElementById("cdPodium").innerHTML = hasPodium
+      ? `<div class="podium p1"><label>冠军</label><span>${t.champion}</span></div>
+         <div class="podium p2"><label>亚军</label><span>${t.runnerup}</span></div>
+         <div class="podium p3"><label>季军</label><span>${t.third}</span></div>
+         <div class="podium p4"><label>殿军</label><span>${t.fourth}</span></div>`
+      : `<div class="empty-tip">名次待定 · 赛事尚未开始</div>`;
+
+    /* 赛事概况 + 赛制 */
+    const ov = document.getElementById("cdOverview");
+    if(t.overview && t.overview.length){
+      ov.innerHTML = `<div class="about-card">
+        <h3>赛事概况</h3>
+        ${t.overview.map(line=>`<p>${line}</p>`).join("")}
+        ${t.format?`<p><strong>赛制：</strong>${t.format}</p>`:""}
+      </div>`;
+    } else { ov.innerHTML = ""; }
+
+    /* 赛程对阵 */
+    const matchEmpty = t.status === "next" ? "赛程待公布" : "暂无赛程";
+    document.getElementById("cdMatches").innerHTML = t.matches.map(tMatchHTML).join("") || `<div class="empty-tip">${matchEmpty}</div>`;
+
+    /* 完整比赛规则 */
+    const rl = document.getElementById("cdRules");
+    if(t.rules && t.rules.length){
+      rl.innerHTML = `<div class="sub-head">竞赛规则</div>
+        <div class="rules-grid">
+          ${t.rules.map(r=>`<div class="rule-card">
+            <div class="rule-cat">${r.cat}</div>
+            <ul>${r.items.map(it=>`<li>${it}</li>`).join("")}</ul>
+          </div>`).join("")}
+        </div>`;
+    } else { rl.innerHTML = ""; }
+
+    /* 奖金奖项 */
+    const pr = document.getElementById("cdPrizes");
+    if(t.prizes && t.prizes.length){
+      pr.innerHTML = `<div class="sub-head">奖项设置</div>
+        <div class="rules-grid">
+          ${t.prizes.map(x=>`<div class="rule-card prize-card">
+            <div class="rule-cat">${x.place}</div>
+            <div class="prize-reward">${x.reward}</div>
+            <div class="prize-note">${x.note}</div>
+          </div>`).join("")}
+        </div>`;
+    } else { pr.innerHTML = ""; }
+
+    /* 报名 / 设备 / 免责 */
+    const ex = document.getElementById("cdExtras");
+    if(t.extras && t.extras.length){
+      ex.innerHTML = t.extras.map(x=>`<div class="about-card extra-card">
+        <h3>${x.title}</h3>
+        ${x.items.map(it=>`<p>${it}</p>`).join("")}
+      </div>`).join("");
+    } else { ex.innerHTML = ""; }
+
+    renderStats("cdScorers", t.scorers, "进球");
+    renderStats("cdAssisters", t.assisters, "助攻");
+  }
+
+  function renderCup(){
+    const groups=[
+      {key:"live", id:"cupLive", empty:"暂无进行中赛事"},
+      {key:"next", id:"cupUpcoming", empty:"暂无未来赛事"},
+      {key:"past", id:"cupPast", empty:"暂无往期赛事"}
+    ];
+    groups.forEach(g=>{
+      const list=tournaments.filter(t=>t.status===g.key);
+      document.getElementById(g.id).innerHTML = list.map(t=>tourCardHTML(t, tournaments.indexOf(t))).join("") || `<div class="empty-tip">${g.empty}</div>`;
+    });
+
+    const cupPhotos = photos.filter(p=>p.alt.includes("夺冠")||p.cap.includes("夺冠")||p.alt.includes("冠军杯")||p.cap.includes("冠军杯"));
+    document.getElementById("cupGallery").innerHTML = cupPhotos.map(gItemHTML).join("") || `<div class="empty-tip">暂无图集</div>`;
+
+    /* 首页板块：展示最近一届，点击进入专栏 */
+    const homeList = document.getElementById("cupHomeList");
+    if(homeList){
+      homeList.innerHTML = tournaments.slice(0,1).map(t=>tourCardHTML(t, tournaments.indexOf(t), "showCupAll()")).join("") || `<div class="empty-tip">暂无赛事</div>`;
+    }
+
+    bindLightbox();
+  }
+
+  renderUpcoming();
+  renderPast();
+  renderAnnouncements();
+  renderGallery();
+  renderVideos();
+  renderSquad();
+  renderComp();
+  renderCup();
+  renderStats("goalsList", goals, "进球");
+  renderStats("assistsList", assists, "助攻");
+
+  /* ===== 栏目切换：主页 / 公告 / 往期 / 未来 / 图集 / 集锦 / 公告详情 ===== */
+  let current="home", homeScroll=0, newsScroll=0, pastScroll=0, upScroll=0, galScroll=0, vidScroll=0, aboutScroll=0, contactScroll=0, communityScroll=0, cupScroll=0, annBackTo="home";
+  function storeScroll(){
+    if(current==="home") homeScroll=window.scrollY;
+    else if(current==="news") newsScroll=window.scrollY;
+    else if(current==="past") pastScroll=window.scrollY;
+    else if(current==="upcoming") upScroll=window.scrollY;
+    else if(current==="gallery") galScroll=window.scrollY;
+    else if(current==="video") vidScroll=window.scrollY;
+    else if(current==="about") aboutScroll=window.scrollY;
+    else if(current==="contact") contactScroll=window.scrollY;
+    else if(current==="community") communityScroll=window.scrollY;
+    else if(current==="cup") cupScroll=window.scrollY;
+    else if(current==="cupDetail") cupScroll=window.scrollY;
+  }
+  function restoreScroll(){
+    if(current==="home") window.scrollTo(0,homeScroll);
+    else if(current==="news") window.scrollTo(0,newsScroll);
+    else if(current==="past") window.scrollTo(0,pastScroll);
+    else if(current==="upcoming") window.scrollTo(0,upScroll);
+    else if(current==="gallery") window.scrollTo(0,galScroll);
+    else if(current==="video") window.scrollTo(0,vidScroll);
+    else if(current==="about") window.scrollTo(0,aboutScroll);
+    else if(current==="contact") window.scrollTo(0,contactScroll);
+    else if(current==="community") window.scrollTo(0,communityScroll);
+    else if(current==="cup") window.scrollTo(0,cupScroll);
+    else if(current==="cupDetail") window.scrollTo(0,0);
+    else window.scrollTo(0,0);
+  }
+  /* ===== 栏目路由：URL 与栏目对应 ===== */
+  const ROUTES = {home:"/", news:"/news", past:"/past", upcoming:"/upcoming", gallery:"/gallery", video:"/video", about:"/about", contact:"/contact", community:"/community", cup:"/db-champion-cup"};
+  const ROUTE_BY_HASH = Object.fromEntries(Object.entries(ROUTES).map(([k,v])=>[v,k]));
+  function routeFromHash(){
+    const h=(location.hash||"").replace(/^#/,"")||"/";
+    if(h.indexOf("/db-champion-cup/")===0){
+      currentTourIdx = parseInt(h.split("/")[2],10)||0;
+      return "cupDetail";
+    }
+    return ROUTE_BY_HASH[h]||"home";
+  }
+  function showSection(which, silent){
+    storeScroll();
+    current=which;
+    document.getElementById("homeView").style.display = which==="home" ? "" : "none";
+    document.getElementById("newsAll").style.display = which==="news" ? "" : "none";
+    document.getElementById("pastAll").style.display = which==="past" ? "" : "none";
+    document.getElementById("upcomingAll").style.display = which==="upcoming" ? "" : "none";
+    document.getElementById("galleryAll").style.display = which==="gallery" ? "" : "none";
+    document.getElementById("videoAll").style.display = which==="video" ? "" : "none";
+    document.getElementById("aboutAll").style.display = which==="about" ? "" : "none";
+    document.getElementById("contactAll").style.display = which==="contact" ? "" : "none";
+    document.getElementById("communityAll").style.display = which==="community" ? "" : "none";
+    document.getElementById("cupAll").style.display = which==="cup" ? "" : "none";
+    document.getElementById("cupDetail").style.display = which==="cupDetail" ? "" : "none";
+    if(which==="cupDetail") renderTourDetail(currentTourIdx);
+    document.getElementById("annDetail").style.display = which==="annDetail" ? "" : "none";
+    restoreScroll();
+    if(!silent){
+      let hash;
+      if(which==="cupDetail"){ hash="#/db-champion-cup/"+currentTourIdx; }
+      else if(ROUTES[which]!==undefined){ hash="#"+ROUTES[which]; }
+      if(hash && location.hash!==hash){ history.pushState(null,"",hash); }
+    }
+  }
+  function openAnn(i){
+    annBackTo = document.getElementById("newsAll").style.display==="" ? "news" : "home";
+    const a=announcements[i];
+    document.getElementById("adTag").textContent=a.tag;
+    document.getElementById("adDate").textContent=a.date;
+    document.getElementById("adTitle").textContent=a.title;
+    document.getElementById("adBody").innerHTML=a.body;
+    const wrap=document.getElementById("adVideoWrap");
+    if(a.type==="video" && a.video){
+      wrap.innerHTML=vCardHTML(a.video);
+      wrap.style.display="";
+    } else {
+      wrap.innerHTML="";
+      wrap.style.display="none";
+    }
+    showSection("annDetail");
+  }
+  function backFromAnn(){ showSection(annBackTo); }
+  function showNewsAll(){ showSection("news"); }
+  function showPastAll(){ showSection("past"); }
+  function showUpcomingAll(){ showSection("upcoming"); }
+  function showGalleryAll(){ showSection("gallery"); }
+  function showVideoAll(){ showSection("video"); }
+  function showAboutAll(){ showSection("about"); }
+  function showContactAll(){ showSection("contact"); }
+  function showCommunityAll(){ showSection("community"); }
+  function showCupAll(){ showSection("cup"); }
+  function toggleSignup(){
+    const b=document.getElementById("signupBody");
+    const arrow=document.querySelector(".signup-arrow");
+    const open=b.style.display!=="none";
+    b.style.display=open?"none":"block";
+    if(arrow) arrow.textContent=open?"⌄":"⌃";
+  }
+  function goHome(){ showSection("home"); }
+  window.addEventListener("resize", renderPast);
+
+  /* 浏览器后退/前进跟随网址；打开时按网址进入对应栏目 */
+  window.addEventListener("popstate", ()=>showSection(routeFromHash(), true));
+  showSection(routeFromHash(), true);
+
+  /* 移动端菜单 */
+  const burger=document.getElementById("burger"), menu=document.getElementById("menu");
+  burger.addEventListener("click",()=>menu.classList.toggle("open"));
+  menu.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{
+    if(a.hasAttribute("onclick")){ menu.classList.remove("open"); return; }
+    goHome(); menu.classList.remove("open");
+  }));
+
+  /* 照片放大灯箱 */
+  const lightbox=document.getElementById("lightbox"),
+        lbImg=document.getElementById("lbImg"),
+        lbCaption=document.getElementById("lbCaption"),
+        lbClose=document.getElementById("lbClose");
+  function bindLightbox(){
+    document.querySelectorAll(".g-item img").forEach(img=>{
+      img.addEventListener("click",()=>{
+        lbImg.src=img.src;
+        lbImg.alt=img.alt||"";
+        const cap=img.closest(".g-item").querySelector(".cap");
+        lbCaption.textContent=cap?cap.textContent:"";
+        lightbox.classList.add("open");
+        document.body.style.overflow="hidden";
+      });
+    });
+  }
+  function closeLightbox(){
+    lightbox.classList.remove("open");
+    document.body.style.overflow="";
+  }
+  lbClose.addEventListener("click",closeLightbox);
+  lightbox.addEventListener("click",e=>{ if(e.target===lightbox) closeLightbox(); });
+
+  /* ===== 比赛详情弹窗 ===== */
+  const matchModal=document.getElementById("matchModal"),
+        mmBox=document.getElementById("mmBox");
+  function openMatch(i){
+    const f=fixtures[i];
+    const evs=f.events||[];
+    let body;
+    if(!evs.length){
+      body=`<div class="mm-empty">暂无比赛数据<br>进球、助攻等详情将在未来收集数据后补充。</div>`;
+    }else{
+      body=`<h3>进球记录</h3>`+evs.map(e=>`
+        <div class="mm-event">
+          <div class="ev-time">${e.time}</div>
+          <div><div class="ev-scorer">${e.scorer}</div><div class="ev-assist">${e.assist?"助攻："+e.assist:"—"}</div></div>
+          <div class="ev-flag">${e.team==="home"?"大饼 FC":"对方"}</div>
+        </div>`).join("");
+    }
+    mmBox.innerHTML=`
+      <div class="mm-head">
+        <span class="mm-close" onclick="closeMatch()">×</span>
+        <div class="mm-round">${f.venue}</div>
+        <div class="mm-teams">
+          <div class="mm-team"><div class="nm">${f.home}</div></div>
+          <div class="mm-score">${f.score}</div>
+          <div class="mm-team"><div class="nm">${f.away}</div></div>
+        </div>
+      </div>
+      <div class="mm-meta"><span>比赛日期 ${f.date}</span><span class="${statusMap[f.status]}">${statusText[f.status]}</span></div>
+      <div class="mm-body">${body}</div>`;
+    matchModal.classList.add("open");
+    document.body.style.overflow="hidden";
+  }
+  function closeMatch(){
+    matchModal.classList.remove("open");
+    document.body.style.overflow="";
+  }
+  matchModal.addEventListener("click",e=>{ if(e.target===matchModal) closeMatch(); });
+  document.addEventListener("keydown",e=>{ if(e.key==="Escape"){ closeLightbox(); closeMatch(); } });
+</script>
+</body>
+</html>
+<!-- （注：内容由AI生成） -->
