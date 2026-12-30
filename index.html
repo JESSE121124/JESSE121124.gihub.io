@@ -1,0 +1,1374 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>
+/* 兜底：http 访问自动跳转 https（本地 file:// 打开不受影响） */
+if(location.protocol==='http:'){
+  location.replace('https://'+location.host+location.pathname+location.search+location.hash);
+}
+</script>
+<title>哈尔滨专业大饼批发 FC | 官方网站</title>
+<link rel="icon" type="image/png" href="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Gt0Obvz8tobQ2KxQU2ecqy6bnDf">
+<link rel="apple-touch-icon" href="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Gt0Obvz8tobQ2KxQU2ecqy6bnDf">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&family=Barlow+Condensed:wght@600;700&display=swap">
+<style>
+  :root{
+    --navy:#101010;
+    --navy-2:#1a1a1a;
+    --navy-3:#262626;
+    --accent:#f5c518;
+    --accent-2:#c99a12;
+    --gold:#ffd21e;
+    --text:#f5f5f5;
+    --muted:#a8a8a8;
+    --line:rgba(255,255,255,.12);
+    --card:#1d1d1d;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Noto Sans SC",system-ui,-apple-system,sans-serif;
+    background:var(--navy);color:var(--text);line-height:1.6;
+  }
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+  h1,h2,h3{font-family:"Barlow Condensed","Noto Sans SC",sans-serif;letter-spacing:.5px}
+  a{color:inherit;text-decoration:none}
+
+  /* ===== 顶部导航 ===== */
+  header.topbar{
+    position:sticky;top:0;z-index:50;
+    background:rgba(16,16,16,.92);backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{display:flex;align-items:center;gap:12px}
+  .crest{
+    width:42px;height:42px;
+    display:flex;align-items:center;justify-content:center;
+    overflow:hidden;flex:0 0 auto;
+  }
+  .crest img{width:100%;height:100%;object-fit:contain}
+  .brand-name{font-weight:700;font-size:18px}
+  .brand-sponsor{height:30px;max-width:110px;width:auto;object-fit:contain;flex:0 0 auto;filter:drop-shadow(0 2px 6px rgba(0,0,0,.35))}
+  .brand-name small{display:block;font-size:11px;color:var(--muted);letter-spacing:2px}
+  nav.menu{display:flex;gap:20px;flex-wrap:nowrap}
+  nav.menu a{font-size:15px;color:var(--muted);transition:.2s;white-space:nowrap;cursor:pointer}
+  nav.menu a:hover{color:var(--text)}
+  .burger{display:none;background:none;border:0;color:var(--text);font-size:26px;cursor:pointer}
+
+  /* ===== 首屏横幅 ===== */
+  .hero{position:relative;min-height:78vh;display:flex;align-items:center;overflow:hidden}
+  .hero-bg{position:absolute;inset:0;background:url("https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OeI0bnwE2opx2Tx3lbUcl1NDnzc") center/cover no-repeat;opacity:.5}
+  .hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,16,16,.95) 20%,rgba(16,16,16,.35) 70%,rgba(16,16,16,.15))}
+  .hero-inner{position:relative;z-index:2;padding:80px 0;max-width:620px}
+  .hero-tag{display:inline-block;padding:6px 14px;border:1px solid var(--accent);color:var(--accent);border-radius:20px;font-size:13px;margin-bottom:22px}
+  .hero h1{font-size:clamp(38px,6vw,64px);line-height:1.05;font-weight:700;text-transform:uppercase}
+  .hero p{margin:18px 0 30px;color:var(--muted);font-size:17px}
+  .btn-row{display:flex;gap:14px;flex-wrap:wrap}
+  .btn-row-2{margin-top:14px}
+  .btn{padding:13px 26px;border-radius:4px;font-weight:700;font-size:15px;cursor:pointer;border:1px solid transparent;transition:.2s}
+  .btn-primary{background:var(--accent);color:#101010}
+  .btn-primary:hover{background:var(--gold)}
+  .btn-ghost{border-color:var(--line);color:var(--text)}
+  .btn-ghost:hover{border-color:var(--accent)}
+
+  /* ===== 区块通用 ===== */
+  section{padding:70px 0}
+  .sec-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:30px;flex-wrap:wrap;gap:10px}
+  .sec-head h2{font-size:32px;text-transform:uppercase}
+  .sec-head h2 span{color:var(--accent)}
+  .sec-more{color:var(--muted);font-size:14px}
+  .sec-more:hover{color:var(--text)}
+  .cup-sec-head{justify-content:flex-start;gap:18px;align-items:center}
+  .cup-logo{height:64px;width:auto;object-fit:contain;flex:0 0 auto;filter:drop-shadow(0 2px 8px rgba(0,0,0,.4))}
+  @media (max-width:600px){.cup-logo{height:48px}}
+
+  /* ===== 赛程赛果 ===== */
+  .fixtures{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+  .fx-card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px;transition:.2s;cursor:pointer}
+  .fx-card:hover{border-color:var(--accent);transform:translateY(-3px)}
+  .fx-date{font-size:13px;color:var(--muted);margin-bottom:14px;display:flex;justify-content:space-between}
+  .fx-teams{display:flex;align-items:center;justify-content:space-between;gap:10px}
+  .team{display:flex;flex-direction:column;align-items:center;gap:8px;flex:1;font-size:15px}
+  .team .tm-name{text-align:center}
+  .score{font-family:"Barlow Condensed",sans-serif;font-size:30px;font-weight:700;color:var(--gold)}
+  .fx-meta{margin-top:14px;padding-top:14px;border-top:1px solid var(--line);display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+  .badge-win{color:#5ec98a}
+  .badge-draw{color:var(--muted)}
+  .badge-lose{color:#e07a7a}
+  .badge-live{color:#f5a623;font-weight:600}
+
+  /* ===== 球员数据榜 ===== */
+  .stats{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:18px}
+  .stat-card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+  .stat-card .st-head{padding:16px 20px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+  .stat-card .st-head h3{font-size:20px}
+
+  /* ===== 赛事战绩分组 ===== */
+  .comp-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+  .comp-card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px}
+  .comp-title{font-size:19px;font-weight:700;color:var(--gold);padding-bottom:12px;margin-bottom:6px;border-bottom:1px solid var(--line);letter-spacing:.5px}
+  .table-row{display:grid;grid-template-columns:40px 1fr 60px 60px;gap:8px;padding:14px 20px;align-items:center;border-bottom:1px solid rgba(255,255,255,.06)}
+  .table-row:last-child{border-bottom:0}
+  .table-row .rank{font-family:"Barlow Condensed",sans-serif;font-size:20px;color:var(--muted)}
+  .table-row.top .rank{color:var(--gold)}
+  .p-name{font-weight:500}
+  .p-pos{font-size:12px;color:var(--muted)}
+  .num{text-align:center;font-family:"Barlow Condensed",sans-serif;font-size:20px;font-weight:700}
+  .num small{display:block;font-size:11px;color:var(--muted);font-weight:400}
+
+  /* ===== 赛事大框 ===== */
+  .tour-card{background:var(--card);border:1px solid var(--line);border-radius:16px;margin-top:16px;overflow:hidden}
+  .tour-head{display:flex;align-items:center;gap:20px;padding:24px 26px;cursor:pointer}
+  .tour-info{flex:1;min-width:0}
+  .tour-name{font-size:21px;font-weight:700;color:var(--gold);margin-bottom:8px}
+  .tour-meta{font-size:14px;color:var(--muted)}
+  .tour-podium{display:grid;grid-template-columns:repeat(4,minmax(88px,1fr));gap:12px}
+  .podium{background:var(--navy-3);border:1px solid var(--line);border-radius:10px;padding:12px 14px;text-align:center}
+  .podium label{display:block;font-size:12px;color:var(--muted);margin-bottom:6px}
+  .podium span{font-size:15px;font-weight:700;color:var(--text)}
+  .podium.p1 span{color:var(--gold)}
+  .tour-arrow{color:var(--muted);transition:.2s;font-size:16px;flex-shrink:0}
+  .tour-card.open .tour-arrow{transform:rotate(180deg)}
+  .tour-body{padding:0 26px 24px;display:grid;gap:14px}
+  .fx-note{margin-top:12px;font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:10px}
+
+  /* ===== 赛事规则 / 奖项 ===== */
+  .rules-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+  .rule-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+  .rule-cat{font-size:17px;font-weight:700;color:var(--gold);margin-bottom:12px}
+  .rule-card ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+  .rule-card li{font-size:14px;line-height:1.75;color:var(--muted);padding-left:16px;position:relative}
+  .rule-card li::before{content:"";position:absolute;left:0;top:11px;width:6px;height:6px;border-radius:50%;background:var(--accent)}
+  .prize-reward{font-size:16px;font-weight:700;color:var(--text);margin-bottom:6px}
+  .prize-note{font-size:13px;color:var(--muted);line-height:1.7}
+  .extra-card{max-width:760px}
+  .extra-card h3{font-size:19px}
+  .tour-info-block{margin-bottom:6px}
+
+  /* ===== 图集 ===== */
+  .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+  .g-item{position:relative;border-radius:10px;overflow:hidden;aspect-ratio:16/10}
+  .g-item img{width:100%;height:100%;object-fit:cover;transition:.35s}
+  .g-item:hover img{transform:scale(1.06)}
+  .g-item .cap{position:absolute;left:0;right:0;bottom:0;padding:30px 16px 12px;background:linear-gradient(transparent,rgba(0,0,0,.8));font-size:14px}
+  .g-item{cursor:zoom-in}
+
+  /* ===== 灯箱放大 ===== */
+  #lightbox{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;padding:36px;cursor:zoom-out}
+  #lightbox.open{display:flex}
+  #lightbox img{max-width:100%;max-height:100%;object-fit:contain;border-radius:8px;box-shadow:0 10px 40px rgba(0,0,0,.5)}
+  .lb-close{position:absolute;top:18px;right:26px;color:#fff;font-size:34px;cursor:pointer;line-height:1;z-index:2;user-select:none}
+  .lb-caption{position:absolute;bottom:22px;left:0;right:0;text-align:center;color:#eee;font-size:15px;letter-spacing:.5px}
+
+  /* ===== 视频 ===== */
+  .videos{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:18px}
+  .v-card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+  .v-thumb{position:relative;aspect-ratio:16/9;cursor:pointer}
+  .v-thumb img{width:100%;height:100%;object-fit:cover}
+  .v-thumb video{width:100%;height:100%;object-fit:cover;background:#000;display:block}
+  .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+  .play-circle{width:60px;height:60px;border-radius:50%;background:rgba(16,16,16,.6);border:1px solid rgba(255,255,255,.5);display:flex;align-items:center;justify-content:center;transition:.2s}
+  .v-thumb:hover .play-circle{background:var(--accent-2)}
+  .play-tri{width:0;height:0;border-left:16px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px}
+  .v-dur{position:absolute;right:12px;bottom:12px;background:rgba(0,0,0,.7);padding:3px 9px;border-radius:4px;font-size:12px}
+  .v-info{padding:16px}
+  .v-info h3{font-size:17px;margin-bottom:6px}
+  .v-info p{font-size:13px;color:var(--muted)}
+
+  /* ===== 积分榜（附加） ===== */
+  .table-wrap{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow-x:auto}
+  table{width:100%;border-collapse:collapse;min-width:560px}
+  thead th{font-size:13px;color:var(--muted);font-weight:500;padding:14px 16px;text-align:right;border-bottom:1px solid var(--line)}
+  thead th:first-child,thead th:nth-child(2){text-align:left}
+  tbody td{padding:14px 16px;text-align:right;border-bottom:1px solid rgba(255,255,255,.06)}
+  tbody td:first-child,tbody td:nth-child(2){text-align:left}
+  tbody tr:hover{background:rgba(255,255,255,.03)}
+  .pos{font-family:"Barlow Condensed",sans-serif;font-size:18px;color:var(--muted)}
+  .club{font-weight:500}
+  .pts{font-weight:700;color:var(--gold)}
+
+  /* ===== 阵容名单 ===== */
+  .squad-wrap{display:flex;flex-direction:column;gap:24px}
+  .sq-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;align-items:center;gap:14px;transition:.2s}
+  .sq-card:hover{border-color:var(--accent);transform:translateY(-3px)}
+  .sq-avatar{width:66px;height:66px;border-radius:12px;overflow:hidden;flex:0 0 66px;background:var(--navy-3)}
+  .sq-avatar img{width:100%;height:100%;object-fit:cover;display:block}
+  .sq-info{flex:1;min-width:0}
+  .sq-name{font-size:17px;font-weight:700;display:flex;align-items:baseline;gap:8px}
+  .sq-num{font-family:"Barlow Condensed",sans-serif;font-size:16px;font-weight:700;color:var(--gold)}
+  .sq-roles{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+  .sq-role{display:inline-block;font-size:12px;padding:3px 10px;border-radius:12px;border:1px solid var(--line);color:var(--muted)}
+  .pos-group{margin-bottom:0}
+  .pos-title{font-size:18px;font-weight:700;color:var(--gold);margin-bottom:14px;display:flex;align-items:center;gap:10px}
+  .pos-title::before{content:"";width:4px;height:16px;background:var(--gold);border-radius:2px}
+  .sq-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .sq-role.captain{color:var(--gold);border-color:var(--gold)}
+  .sq-role.gk{color:var(--accent);border-color:var(--accent)}
+  .sq-role.coach{color:#5ec98a;border-color:#2f7d54}
+  .sq-role.leader{color:#c9a1e8;border-color:#6b4a86}
+  .sq-role.photo{color:#5ec9d8;border-color:#2f7d86}
+  .empty-tip{padding:30px 20px;text-align:center;color:var(--muted);font-size:14px}
+
+  /* ===== 公告栏 ===== */
+  .ann-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+  .an-item{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:10px;padding:18px 20px;transition:.2s;cursor:pointer}
+  .an-item:hover{border-color:var(--accent)}
+  .ann-detail{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:30px 28px;margin-top:16px}
+  .ad-title{font-size:26px;line-height:1.35;margin:14px 0 18px;color:var(--text)}
+  .ad-body{font-size:16px;line-height:1.9;color:var(--muted)}
+  #adVideoWrap{margin-top:18px}
+  #adVideoWrap .v-card{max-width:620px;margin:0 auto}
+  .about-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:30px 28px;margin-top:16px;max-width:680px}
+  .about-card h3{font-size:22px;color:var(--gold);margin-bottom:14px}
+  .about-card p{font-size:16px;line-height:1.9;color:var(--muted);margin-bottom:12px}
+  .about-card strong{color:var(--text)}
+  .cup-schedule{list-style:none;margin:0 0 12px;display:flex;flex-direction:column;gap:10px}
+  .cup-schedule li{font-size:16px;line-height:1.8;color:var(--muted);padding-left:18px;position:relative}
+  .cup-schedule li::before{content:"";position:absolute;left:0;top:12px;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+  .cup-schedule strong{color:var(--text)}
+  .signup-head{display:flex;justify-content:space-between;align-items:center;cursor:pointer}
+  .signup-head h3{margin-bottom:0}
+  .signup-arrow{color:var(--muted);font-size:18px;transition:.2s}
+  .signup-body{margin-top:14px}
+  .about-contact{margin-top:18px;text-align:center}
+  .about-qr{width:240px;max-width:100%;height:auto;border-radius:12px;margin-top:14px}
+  .community-qr{margin-top:18px}
+  .community-qr img{margin:0 auto}
+  .an-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}
+  .an-tag{font-size:12px;color:var(--gold);border:1px solid var(--gold);border-radius:12px;padding:2px 10px}
+  .an-date{font-size:13px;color:var(--muted);font-family:"Barlow Condensed",sans-serif}
+  .an-title{font-size:17px;font-weight:700;margin-bottom:6px}
+  .an-body{font-size:14px;color:var(--muted);line-height:1.7}
+  .an-thumb{margin-top:12px;width:100%;height:150px;object-fit:cover;border-radius:10px;display:block}
+  .ad-poster{display:block;max-width:420px;width:100%;height:auto;border-radius:14px;margin:0 auto}
+  #adLinkWrap{margin-top:22px;text-align:center}
+  .ad-link-btn{display:inline-block}
+  .sub-head{font-size:18px;margin:28px 0 16px;color:var(--text);display:flex;align-items:center;gap:10px}
+  .sub-head::before{content:"";width:4px;height:16px;background:var(--gold);border-radius:2px}
+  .sec-more-row{margin-top:16px;text-align:right}
+  .sec-more-row a{color:var(--muted);font-size:14px;cursor:pointer}
+  .sec-more-row a:hover{color:var(--text)}
+  .back-btn{display:inline-flex;align-items:center;gap:6px;background:var(--card);border:1px solid var(--line);color:var(--text);padding:10px 18px;border-radius:8px;font-size:14px;cursor:pointer;margin-bottom:24px}
+  .back-btn:hover{border-color:var(--accent);color:var(--accent)}
+
+  /* ===== 比赛详情弹窗 ===== */
+  #matchModal{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.8);display:none;align-items:center;justify-content:center;padding:24px}
+  #matchModal.open{display:flex}
+  .mm-box{background:var(--navy-2);border:1px solid var(--line);border-radius:14px;max-width:520px;width:100%;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.5)}
+  .mm-head{padding:22px 24px;border-bottom:1px solid var(--line);position:relative}
+  .mm-close{position:absolute;top:16px;right:18px;color:var(--muted);font-size:28px;cursor:pointer;line-height:1}
+  .mm-round{font-size:13px;color:var(--gold);letter-spacing:1px;margin-bottom:10px}
+  .mm-teams{display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .mm-team{display:flex;flex-direction:column;align-items:center;gap:6px;flex:1;text-align:center}
+  .mm-team .nm{font-size:16px;font-weight:700}
+  .mm-score{font-family:"Barlow Condensed",sans-serif;font-size:34px;font-weight:700;color:var(--gold)}
+  .mm-meta{padding:14px 24px;display:flex;justify-content:space-between;font-size:13px;color:var(--muted);border-bottom:1px solid var(--line)}
+  .mm-body{padding:20px 24px}
+  .mm-body h3{font-size:15px;margin-bottom:12px}
+  .mm-empty{text-align:center;color:var(--muted);font-size:14px;padding:24px 10px;line-height:1.8}
+  .mm-event{display:grid;grid-template-columns:56px 1fr auto;gap:10px;align-items:center;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.06)}
+  .mm-event:last-child{border-bottom:0}
+  .ev-time{font-family:"Barlow Condensed",sans-serif;font-size:18px;font-weight:700;color:var(--gold)}
+  .ev-scorer{font-weight:600}
+  .ev-assist{font-size:12px;color:var(--muted)}
+  .ev-flag{font-size:12px;color:var(--accent)}
+
+  /* ===== 赞助商 ===== */
+  .sponsor-band{padding:36px 0}
+  .sponsor-label{text-align:center;font-size:13px;letter-spacing:3px;color:var(--muted);margin-bottom:18px}
+  .sponsor-card{max-width:620px;margin:0 auto;background:transparent;border:0;padding:0;box-shadow:none}
+  .sponsor-card img{width:100%;height:auto;display:block;object-fit:contain;filter:drop-shadow(0 4px 12px rgba(0,0,0,.35))}
+  .sponsor-name{text-align:center;margin-top:14px;color:var(--muted);font-size:13px;letter-spacing:1px}
+  .sponsor-thanks{text-align:center;margin-top:16px;color:var(--gold);font-size:14px;letter-spacing:1px;line-height:1.7}
+
+  /* ===== 页脚 ===== */
+  footer{background:#0a0a0a;padding:40px 0;border-top:1px solid var(--line)}
+  .foot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
+  .foot .muted{color:var(--muted);font-size:13px}
+  .foot-links{display:flex;gap:20px}
+  .foot-links a{color:var(--muted);font-size:14px}
+  .foot-links a:hover{color:var(--text)}
+  .kangshi-band{max-width:620px;margin:28px auto 0;text-align:center}
+  .kangshi-band img{width:100%;height:auto;display:block;border-radius:10px}
+
+  /* ===== 响应式 ===== */
+  @media (max-width:760px){
+    nav.menu{display:none;position:absolute;top:64px;left:0;right:0;background:var(--navy-2);flex-direction:column;padding:18px 24px;gap:18px;border-bottom:1px solid var(--line)}
+    nav.menu.open{display:flex}
+    .burger{display:block}
+    section{padding:48px 0}
+    .sq-grid{grid-template-columns:repeat(2,1fr)}
+    .tour-head{flex-direction:column;align-items:flex-start;gap:16px}
+    .tour-podium{grid-template-columns:repeat(2,1fr);width:100%}
+  }
+  @media (max-width:480px){
+    .sq-grid{grid-template-columns:1fr}
+    .crest{width:36px;height:36px}
+    .brand-name{font-size:15px}
+    .brand-sponsor{height:24px;max-width:88px}
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== 顶部导航 ===== -->
+<header class="topbar">
+  <div class="wrap nav">
+    <a class="brand" href="#top">
+      <div class="crest"><img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ZR7dbNOHeo3WBBx28XqcolQPnFe" alt="队徽"></div>
+      <div class="brand-name">哈尔滨专业大饼批发 FC<small>DBFC · OFFICIAL</small></div>
+      <img class="brand-sponsor" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/O0EDbjLLbopxMixoyyIcryUWnPd" alt="辣不二 地道川菜 1954">
+    </a>
+    <button class="burger" id="burger" aria-label="菜单">☰</button>
+    <nav class="menu" id="menu">
+      <a href="#news">公告</a>
+      <a href="#fixtures">赛程</a>
+      <a onclick="showCupAll()">大饼杯</a>
+      <a href="#squad">阵容</a>
+      <a href="#stats">球员数据</a>
+      <a href="#gallery">图集</a>
+      <a href="#videos">视频</a>
+      <a href="#table">战绩</a>
+      <a onclick="showCommunityAll()">球迷交流</a>
+      <a onclick="showAboutAll()">关于我们</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ===== 主页视图 ===== -->
+<div id="homeView">
+
+<!-- ===== 首屏 ===== -->
+<div class="hero" id="top">
+  <div class="hero-bg"></div>
+  <div class="wrap hero-inner">
+    <span class="hero-tag">2026 赛季 · 冬季休赛期</span>
+    <h1>我爱吃饼<br>我爱吐饼</h1>
+    <p>哈尔滨专业大饼批发 FC 官方网站：查看最新赛程赛果、球队阵容、比赛图集与精彩集锦，和我们一起战斗到底。</p>
+    <div class="btn-row">
+      <a class="btn btn-primary" href="#fixtures">查看赛程</a>
+      <a class="btn btn-ghost" href="#stats">数据榜</a>
+    </div>
+    <div class="btn-row btn-row-2">
+      <a class="btn btn-ghost" onclick="showCupAll()">大饼冠军杯</a>
+      <a class="btn btn-ghost" onclick="showContactAll()">约赛</a>
+    </div>
+  </div>
+</div>
+
+<!-- ===== 官方赞助商 ===== -->
+<section class="sponsor-band">
+  <div class="wrap">
+    <div class="sponsor-label">官方赞助商 · OFFICIAL SPONSOR</div>
+    <div class="sponsor-card">
+      <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/O0EDbjLLbopxMixoyyIcryUWnPd" alt="辣不二 地道川菜 1954">
+      <div class="sponsor-name">辣不二 · 地道川菜 Since 1954</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 公告栏 ===== -->
+<section id="news">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>球队 <span>公告</span></h2>
+      <a class="sec-more" id="newsMoreBtn" style="display:none" onclick="showNewsAll()">全部公告 →</a>
+    </div>
+    <div class="ann-list" id="annList"></div>
+  </div>
+</section>
+
+<!-- ===== 赛程赛果 ===== -->
+<section id="fixtures">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>赛程 <span>赛果</span></h2>
+      <a class="sec-more" href="#table">战绩概览 →</a>
+    </div>
+
+    <h3 class="sub-head">未来赛程</h3>
+    <div class="fixtures" id="upcomingList"></div>
+    <div class="sec-more-row"><a id="upMoreBtn" style="display:none" onclick="showUpcomingAll()">更多未来赛程 →</a></div>
+
+    <h3 class="sub-head">往期赛程</h3>
+    <div class="fixtures" id="pastList"></div>
+    <div class="sec-more-row"><a id="pastMoreBtn" style="display:none" onclick="showPastAll()">更多往期 →</a></div>
+  </div>
+</section>
+
+<!-- ===== 阵容名单 ===== -->
+<section id="squad" style="background:var(--navy-2)">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>球队 <span>阵容</span></h2>
+      <a class="sec-more" href="#stats">球员数据 →</a>
+    </div>
+    <div class="squad-wrap" id="squadList"></div>
+  </div>
+</section>
+
+<!-- ===== 球员数据榜 ===== -->
+<section id="stats" style="background:var(--navy-2)">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>球员 <span>数据榜</span></h2>
+      <a class="sec-more" href="#gallery">更多画面 →</a>
+    </div>
+    <div class="stats">
+      <div class="stat-card">
+        <div class="st-head"><h3>射手榜</h3><span style="color:var(--muted);font-size:13px">赛季进球</span></div>
+        <div id="goalsList"></div>
+      </div>
+      <div class="stat-card">
+        <div class="st-head"><h3>助攻榜</h3><span style="color:var(--muted);font-size:13px">赛季助攻</span></div>
+        <div id="assistsList"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 图集 ===== -->
+<section id="gallery">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>比赛 <span>图集</span></h2>
+      <a class="sec-more" onclick="showGalleryAll()">更多精彩照片 →</a>
+    </div>
+    <div class="gallery" id="galleryList"></div>
+  </div>
+</section>
+
+<!-- ===== 视频 ===== -->
+<section id="videos" style="background:var(--navy-2)">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>精彩 <span>集锦</span></h2>
+      <a class="sec-more" onclick="showVideoAll()">更多精彩集锦 →</a>
+    </div>
+    <div class="videos" id="videosList"></div>
+  </div>
+</section>
+
+<!-- ===== 赛事战绩（按赛事分组） ===== -->
+<section id="table">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>赛事 <span>战绩</span></h2>
+    </div>
+    <div class="comp-list" id="compList"></div>
+  </div>
+</section>
+
+<!-- ===== 大饼冠军杯专栏入口（首页板块） ===== -->
+<section id="cup">
+  <div class="wrap">
+    <div class="sec-head cup-sec-head">
+      <img class="cup-logo" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/M6DoboqbVoUWeux67xyc49lTnKc" alt="大饼冠军杯 Logo">
+      <h2>大饼 <span>冠军杯</span></h2>
+      <a class="sec-more" style="margin-left:auto" onclick="showCupAll()">进入专栏 →</a>
+    </div>
+    <p style="color:var(--muted);font-size:15px;line-height:1.9;margin:-12px 0 20px">由哈尔滨专业大饼批发足球俱乐部举办，召集哈尔滨各初高中球队及业余球队参加。每年设秋季、春季、超级冠军杯三届，采用小组赛 + 淘汰赛制。首届 2026 年秋季赛已由大饼 FC 夺冠。</p>
+    <div id="cupHomeList"></div>
+  </div>
+</section>
+
+<!-- ===== 康食集团鸣谢（仅主页最底部） ===== -->
+<div class="wrap">
+  <div class="kangshi-band">
+    <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OYRtbNcvvoSmbpx9csdc5rvrnFf" alt="康食集团 KANGSHI GROUP 及旗下怡翠、辣不二、百留记">
+    <div class="sponsor-thanks">特别鸣谢康食集团及其旗下企业对我球队的支持</div>
+  </div>
+</div>
+</div><!-- ===== /主页视图 ===== -->
+
+<!-- ===== 全部公告栏目 ===== -->
+<section id="newsAll" style="display:none">
+  <div class="wrap">
+    <button class="back-btn" onclick="goHome()">← 返回主页</button>
+    <div class="sec-head">
+      <h2>全部 <span>公告</span></h2>
+    </div>
+    <div class="ann-list" id="annAllList"></div>
+  </div>
+</section>
+
+<!-- ===== 公告放大详情 ===== -->
+<section id="annDetail" style="display:none">
+  <div class="wrap">
+    <button class="back-btn" onclick="backFromAnn()">← 返回</button>
+    <article class="ann-detail">
+      <div class="an-top">
+        <span class="an-tag" id="adTag"></span>
+        <span class="an-date" id="adDate"></span>
+      </div>
+      <h2 class="ad-title" id="adTitle"></h2>
+      <div class="ad-body" id="adBody"></div>
+      <div id="adVideoWrap" style="display:none"></div>
+      <div id="adLinkWrap" style="display:none"></div>
+    </article>
+  </div>
+</section>
+
+<!-- ===== 全部往期赛程栏目 ===== -->
+<section id="pastAll" style="display:none">
+  <div class="wrap">
+    <button class="back-btn" onclick="goHome()">← 返回主页</button>
+    <div class="sec-head">
+      <h2>往期 <span>赛程</span></h2>
+    </div>
+    <div class="fixtures" id="pastAllList"></div>
+  </div>
+</section>
+
+<!-- ===== 全部未来赛程栏目 ===== -->
+<section id="upcomingAll" style="display:none">
+  <div class="wrap">
+    <button class="back-btn" onclick="goHome()">← 返回主页</button>
+    <div class="sec-head">
+      <h2>未来 <span>赛程</span></h2>
+    </div>
+    <div class="fixtures" id="upcomingAllList"></div>
+  </div>
+</section>
+
+<!-- ===== 全部照片栏目 ===== -->
+<section id="galleryAll" style="display:none">
+  <div class="wrap">
+    <button class="back-btn" onclick="goHome()">← 返回主页</button>
+    <div class="sec-head">
+      <h2>全部 <span>照片</span></h2>
+    </div>
+    <div class="gallery" id="galleryAllList"></div>
+  </div>
+</section>
+
+<!-- ===== 全部集锦栏目 ===== -->
+<section id="videoAll" style="display:none">
+  <div class="wrap">
+    <button class="back-btn" onclick="goHome()">← 返回主页</button>
+    <div class="sec-head">
+      <h2>全部 <span>集锦</span></h2>
+    </div>
+    <div class="videos" id="videoAllList"></div>
+  </div>
+</section>
+
+<!-- ===== 关于我们栏目 ===== -->
+<section id="aboutAll" style="display:none">
+  <div class="wrap">
+    <button class="back-btn" onclick="goHome()">← 返回主页</button>
+    <div class="sec-head">
+      <h2>关于 <span>我们</span></h2>
+    </div>
+    <div class="about-card">
+      <h3>哈尔滨专业大饼批发 FC（DBFC）</h3>
+      <p>球队成立于 2026 年 7 月 9 日，由来自哈尔滨不同学校的初中球员组成，热爱足球，热衷于文明约赛、友好交流学习。</p>
+      <p>欢迎哈尔滨各初高中球队与我俱乐部约赛交流。</p>
+      <div class="about-contact">
+        <p>约赛与合作请私信俱乐部抖音：<strong>DBFC2024</strong></p>
+        <img class="about-qr" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Rej6bQ3a7o5mExxCIzIcAJxtn4c" alt="哈尔滨专业大饼批发 FC 抖音二维码">
+        <p style="margin-top:18px">球迷交流请加入腾讯频道：<strong>HRBDBFC2024</strong></p>
+        <img class="about-qr" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/IBIWbw21toNl0oxWLxgcorkxncf" alt="哈尔滨大饼 FC 球迷论坛 腾讯频道二维码">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 约赛联系栏目 ===== -->
+<section id="contactAll" style="display:none">
+  <div class="wrap">
+    <button class="back-btn" onclick="goHome()">← 返回主页</button>
+    <div class="sec-head">
+      <h2>约赛 <span>联系</span></h2>
+    </div>
+    <div class="about-card">
+      <h3>球队约赛</h3>
+      <p>我俱乐部始终热衷于文明约赛、友好交流，以球会友、切磋进步。</p>
+      <p>如有赛事邀请或友谊赛约战，欢迎私信俱乐部抖音联系：<strong>DBFC2024</strong></p>
+      <div class="about-contact">
+        <img class="about-qr" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Rej6bQ3a7o5mExxCIzIcAJxtn4c" alt="哈尔滨专业大饼批发 FC 抖音二维码">
+        <p style="margin-top:18px">球迷交流请加入腾讯频道：<strong>HRBDBFC2024</strong></p>
+        <img class="about-qr" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/IBIWbw21toNl0oxWLxgcorkxncf" alt="哈尔滨大饼 FC 球迷论坛 腾讯频道二维码">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 球迷交流（腾讯频道）栏目 ===== -->
+<section id="communityAll" style="display:none">
+  <div class="wrap">
+    <button class="back-btn" onclick="goHome()">← 返回主页</button>
+    <div class="sec-head">
+      <h2>球迷 <span>交流</span></h2>
+    </div>
+    <div class="about-card">
+      <h3>哈尔滨大饼 FC 球迷论坛</h3>
+      <p>欢迎加入哈尔滨大饼 FC 球迷论坛，和球迷一起聊球、看赛、约交流。赛后复盘、球队动态、球员表现、约赛交流，都欢迎来频道里聊。</p>
+      <div class="about-contact">
+        <div class="community-qr">
+          <img class="about-qr" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/IBIWbw21toNl0oxWLxgcorkxncf" alt="哈尔滨大饼 FC 球迷论坛 腾讯频道二维码">
+        </div>
+        <p style="margin-top:16px">频道号：<strong>HRBDBFC2024</strong></p>
+        <p style="margin-top:6px;color:var(--muted);font-size:14px">请使用微信或 QQ 扫码加入</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 哈尔滨市大饼冠军杯专栏 ===== -->
+<section id="cupAll" style="display:none">
+  <div class="wrap">
+    <button class="back-btn" onclick="goHome()">← 返回主页</button>
+    <div class="sec-head cup-sec-head">
+      <img class="cup-logo" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/M6DoboqbVoUWeux67xyc49lTnKc" alt="大饼冠军杯 Logo">
+      <h2>哈尔滨市 <span>大饼冠军杯</span></h2>
+    </div>
+
+    <div class="about-card">
+      <h3>哈尔滨市大饼冠军杯</h3>
+      <p>本赛事由哈尔滨专业大饼批发足球俱乐部举办，召集哈尔滨各初高中球队及业余球队参加。</p>
+      <p>赛制采用<strong>小组赛 + 淘汰赛</strong>相结合：先分组循环、小组晋级，再进入淘汰赛阶段逐场决出冠军，与欧冠、世界杯的"小组出线 + 淘汰晋级"模式一致。</p>
+      <p>本届赛事虽由我俱乐部举办，但组委会绝对保证<strong>公平公正</strong>，绝不偏袒任何一方。</p>
+      <p>每年共举行三届赛事：</p>
+      <ul class="cup-schedule">
+        <li><strong>秋季大饼冠军杯</strong>：每年 9—11 月举办，4 支球队参赛。</li>
+        <li><strong>春季大饼冠军杯</strong>：每年 2—3 月举办，4 支球队参赛。</li>
+        <li><strong>大饼超级冠军杯</strong>：每年 7—9 月举办，冠军、亚军、季军、殿军均设有奖金。</li>
+      </ul>
+      <p>首届赛事于 <strong>2026 年秋季</strong>举办。</p>
+    </div>
+
+    <div class="about-card cup-signup">
+      <div class="signup-head" onclick="toggleSignup()">
+        <h3>报名方式</h3>
+        <span class="signup-arrow">⌄</span>
+      </div>
+      <div class="signup-body" id="signupBody" style="display:none">
+        <p>参赛球队请私信俱乐部抖音报名，组委会将按私信顺序登记参赛名额。</p>
+        <div class="about-contact">
+          <p>俱乐部抖音：<strong>DBFC2024</strong></p>
+          <img class="about-qr" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Rej6bQ3a7o5mExxCIzIcAJxtn4c" alt="哈尔滨专业大饼批发 FC 抖音二维码">
+          <p style="margin-top:6px;color:var(--muted);font-size:14px">扫码或搜索抖音号，私信报名参赛</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="sub-head">进行中</div>
+    <div id="cupLive"></div>
+
+    <div class="sub-head">未来赛事</div>
+    <div id="cupUpcoming"></div>
+
+    <div class="sub-head">往期赛事</div>
+    <div id="cupPast"></div>
+
+    <div class="sub-head">夺冠图集</div>
+    <div class="gallery" id="cupGallery"></div>
+  </div>
+</section>
+
+<!-- ===== 单届赛事详情栏目 ===== -->
+<section id="cupDetail" style="display:none">
+  <div class="wrap">
+    <button class="back-btn" onclick="backFromCupDetail()">← 返回赛事</button>
+    <div class="sec-head">
+      <h2 id="cdName">赛事</h2>
+    </div>
+
+    <div class="tour-podium" id="cdPodium"></div>
+
+    <div class="tour-info-block" id="cdOverview"></div>
+
+    <div class="sub-head">赛程对阵</div>
+    <div class="fixtures" id="cdMatches"></div>
+
+    <div id="cdRules"></div>
+    <div id="cdPrizes"></div>
+    <div id="cdExtras"></div>
+
+    <div class="sub-head">射手榜</div>
+    <div class="stats">
+      <div class="stat-card">
+        <div class="st-head"><h3>冠军杯射手榜</h3><span style="color:var(--muted);font-size:13px">杯赛进球</span></div>
+        <div id="cdScorers"></div>
+      </div>
+    </div>
+
+    <div class="sub-head">助攻榜</div>
+    <div class="stats">
+      <div class="stat-card">
+        <div class="st-head"><h3>冠军杯助攻榜</h3><span style="color:var(--muted);font-size:13px">杯赛助攻</span></div>
+        <div id="cdAssisters"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 页脚（全局，栏目页共用） ===== -->
+<footer>
+  <div class="wrap foot">
+    <div class="muted">© 2026 哈尔滨专业大饼批发 FC · 大饼冠军杯赛程与战绩持续更新。</div>
+    <div class="foot-links">
+      <a href="#fixtures">赛程</a>
+      <a href="#stats">数据</a>
+      <a href="#gallery">图集</a>
+      <a href="#videos">视频</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== 照片放大灯箱 ===== -->
+<div id="lightbox">
+  <span class="lb-close" id="lbClose">×</span>
+  <img id="lbImg" src="" alt="">
+  <div class="lb-caption" id="lbCaption"></div>
+</div>
+
+<!-- ===== 比赛详情弹窗 ===== -->
+<div id="matchModal">
+  <div class="mm-box" id="mmBox"></div>
+</div>
+
+<script>
+  /* ===== 大饼冠军杯赛程赛果（最新在最上）；events 为进球/助攻明细，未来收集数据后补充 ===== */
+  const fixtures = [
+    {date:"11/29", home:"大饼 FC", away:"白鹰俱乐部", score:"13 - 30", status:"lose", venue:"友谊赛", round:"友谊赛", events:[]},
+    {date:"11/15", home:"大饼 FC", away:"皇家阿勒锦", score:"4 - 2", status:"win", venue:"大饼冠军杯 · 总决赛", round:"总决赛", events:[]},
+    {date:"11/01", home:"大饼 FC", away:"皇家海康智博", score:"20 - 4", status:"win", venue:"大饼冠军杯", round:"第三轮", events:[]},
+    {date:"10/25", home:"大饼 FC", away:"皇城海豹", score:"3 - 0", status:"win", venue:"大饼冠军杯", round:"第二轮", events:[]},
+    {date:"10/18", home:"大饼 FC", away:"皇家阿勒锦", score:"0 - 1", status:"lose", venue:"大饼冠军杯", round:"第一轮", events:[]},
+    {date:"10/01", home:"大饼 FC", away:"哈尔滨冰魂", score:"6 - 5", status:"win", venue:"友谊赛", round:"友谊赛", events:[]},
+    {date:"09/25", home:"大饼 FC", away:"皇家海康智博", score:"36 - 3", status:"win", venue:"友谊赛", round:"友谊赛", events:[]}
+  ];
+
+  /* ===== 大饼冠军杯届次（赛事大框）：matches 为当届全部比赛；日期待逐场补充 ===== */
+  const tournaments = [
+    {
+      name:"2026 秋季首届 · 哈尔滨市大饼冠军杯",
+      season:"2026 年秋季",
+      status:"past", /* past 已完赛 / live 进行中 / next 未开始 */
+      champion:"大饼 FC",
+      runnerup:"皇家阿勒锦",
+      third:"皇家海康智博",
+      fourth:"皇城海豹",
+      matches:[
+        {round:"第一轮", home:"大饼 FC", away:"皇家阿勒锦", score:"0 - 1", date:"10/18", note:""},
+        {round:"第一轮", home:"皇城海豹", away:"皇家海康智博", score:"0 - 3", date:"11/7", note:"皇城海豹违规 · 延期"},
+        {round:"第二轮", home:"大饼 FC", away:"皇城海豹", score:"3 - 0", date:"10/25", note:"皇城海豹违规"},
+        {round:"第二轮", home:"皇家海康智博", away:"皇家阿勒锦", score:"2 - 10", date:"10/25", note:""},
+        {round:"第三轮", home:"皇家阿勒锦", away:"皇城海豹", score:"3 - 0", date:"11/1", note:"皇城海豹违规"},
+        {round:"第三轮", home:"大饼 FC", away:"皇家海康智博", score:"20 - 4", date:"11/1", note:""},
+        {round:"三四名排名赛", home:"皇家海康智博", away:"皇城海豹", score:"3 - 0", date:"", note:"比赛取消 · 皇城海豹违规"},
+        {round:"一二名排名赛", home:"大饼 FC", away:"皇家阿勒锦", score:"4 - 2", date:"11/15", note:""}
+      ],
+      scorers:[],   /* {name, pos, num} 杯赛进球 */
+      assisters:[]  /* {name, pos, num} 杯赛助攻 */
+    },
+    {
+      name:"2027 哈尔滨市大饼超级冠军杯",
+      season:"2027 年 7 月—9 月",
+      status:"next", /* past 已完赛 / live 进行中 / next 未开始 */
+      champion:"", runnerup:"", third:"", fourth:"",
+      matches:[],
+      scorers:[], assisters:[],
+      overview:[
+        "参赛队伍：共 8 支哈尔滨本地球队，以初高中球队为主，参赛队员年龄最大不超过 18 岁。",
+        "比赛形式：八人制足球（1 名门将 + 7 名场上队员）。",
+        "赛事时间：2027 年 7 月—9 月，具体赛程以组委会公布的对阵表为准。",
+        "各队须服从赛事组委会（赛委会）的赛程安排与赛事管理。"
+      ],
+      format:"八支球队抽签分为 A、B 两组，每组 4 队；组内单循环，每队与组内其他 3 队各交手一次，每组 6 场，两组共 12 场小组赛。胜一场积 3 分、平一场积 1 分、负一场积 0 分；积分相同时依次比较净胜球、总进球数，仍相同则比较相互对阵成绩，由组委会最终裁定。每组前两名直接晋级淘汰赛，每组第三名、第四名进入保级附加赛。保级附加赛：两组第三、四名共 4 队抽签进行单场对决，共 2 场，两场胜者晋级淘汰赛，两场负者淘汰，不排名、不设名次奖金。淘汰赛全部单场决胜，共 6 队：两个小组第一、两个小组第二及两支保级附加赛胜者。首轮两个小组第一轮空，两个小组第二与两支保级胜者共 4 队抽签踢 2 场，胜者 2 队；半决赛首轮 2 名胜者分别对阵两个小组第一，踢 2 场；决赛两场半决赛胜者争夺冠亚军，胜方为冠军、负方为亚军；季军赛两场半决赛负者争夺季殿军，胜方为季军、负方为殿军。淘汰赛第五、六名不排名，保级附加赛失利队伍不排名；单场战平以点球大战决胜。",
+      rules:[
+        {cat:"人员", items:["每队最多上场 8 人（1 名门将 + 7 名场上队员），场上最少 5 人，不足 5 人判该队负。","允许无限次机动换人，须在死球时进行；被换下球员完全离场后，替补队员方可进场。"]},
+        {cat:"比赛时长", items:["上下半场各 20 分钟，中场休息 5 分钟，默认不停表。","双方体力差异较大时，可协商改为每半场 15 分钟。"]},
+        {cat:"出界处理", items:["边线脚踢界外球，4 秒内开出，防守队员距球至少 2 米，界外球直接破门无效。","进攻方碰球出底线由门将脚发球门球恢复比赛；防守方碰球出底线判角球，角球可直接射门得分。"]},
+        {cat:"越位", items:["本届比赛取消越位、不判越位，以减少争议。"]},
+        {cat:"门将规则", items:["禁区内可用手接球，禁区外禁止手球；抱球后须在 6 秒内发球，故意拖延将被判违例。","可手抛球、地面传球或大脚开球；队友刻意回传球时门将不得用手接，违例判禁区内间接任意球（不能直接射门得分）。"]},
+        {cat:"犯规与铲球", items:["允许铲球：先碰到球、不蹬人、不亮鞋底、从侧后方合理滑铲、不冲撞对手、干净断球，不犯规。","亮鞋底、蹬踏、先踢到人、从身后直接铲人、双脚飞铲、铲球后故意绊人一律吹罚；造成危险动作可直接罚令出场。","推人、拉人、抬脚过高、阻挡、故意手球均判犯规；普通犯规判间接任意球，须经其他队员触碰后进门方为有效。","禁区内故意犯规或故意手球判点球，点球点距球门 8—9 米，其余队员站禁区外；任意球人墙距球至少 2 米。"]},
+        {cat:"进球判定", items:["球整体越过球门线即进球有效；角球、直接任意球可直接破门。"]},
+        {cat:"其他约定", items:["娱乐局一般不使用红黄牌；恶意犯规、暴力动作直接罚令出场，本场不得再上场。","球击中门框弹回场内，比赛继续；出现争议由两队队长协商解决，尽量避免争吵。","比赛开始前，全体队员共同确认一遍规则，避免中途扯皮。"]}
+      ],
+      prizes:[
+        {place:"冠军", reward:"400 元", note:"金牌 15 枚 · 金色奖杯 1 座（高约 50 厘米）"},
+        {place:"亚军", reward:"200 元", note:"银牌 15 枚 · 银色奖杯 1 座（高约 20 厘米）"},
+        {place:"季军", reward:"130 元", note:"—"},
+        {place:"殿军", reward:"80 元", note:"—"},
+        {place:"保级失利 / 淘汰赛五、六名", reward:"不设名次奖金", note:"保级附加赛失利队伍及淘汰赛第五、六名不设名次奖金"},
+        {place:"最佳射手", reward:"最佳射手奖", note:"统计本届全部小组赛与淘汰赛个人进球数，进球最多者获评"}
+      ],
+      extras:[
+        {title:"报名费用", items:["每队报名费 150 元。"]},
+        {title:"拍摄设备安排", items:["各参赛球队自行准备相机，记录本队比赛。","主办球队大饼 FC 在涉及本队的比赛中提供：运动相机两台，对角架设于两侧角球区以覆盖全场；云台相机一台，置于球场中线边线外，跟随足球移动使画面重心始终跟随足球。","裁判可佩戴挂脖支架，于胸前固定拍摄设备，记录比赛第一视角。"]},
+        {title:"安全与免责", items:["本赛事为业余自发组织的娱乐活动，参赛队员根据自身身体状况自愿参加，赛前自行做好热身与防护。","比赛中如发生受伤，应立即停止比赛并由现场人员协助处理；轻微伤情由队医或就近就医，严重伤情第一时间拨打急救电话。各队应对本队队员的健康与安全负责。","赛事组织方尽力提供公平、安全的比赛环境，但不对比赛过程中因正常身体对抗、意外或个人原因造成的人身伤害及财产损失承担法律责任。","比赛争议以当值现场执裁为准；对判罚有异议的，由两队队长在死球时友好协商解决，服从最终协商结果，不得罢赛或发生冲突。","严禁任何形式的恶意犯规、暴力行为、辱骂及场外冲突；违者当场罚下并取消该队本届比赛资格，相关后果由当事方自行承担。","各队负责人签字即代表本队全体队员已阅读、理解并同意遵守以上全部规则与免责条款。","竞技体育难免出现受伤情况；除报复性恶意犯规造成的伤害外，参赛球员不就其他损伤向俱乐部及赛事组织方提出赔偿，相关后果由球员自行承担，与俱乐部、赛事组织方无关。"]}
+      ]
+    }
+  ];
+
+  /* ===== 球队公告（最新在最上） ===== */
+  const BASE = "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/";
+  const announcements = [
+    {date:"12/31", tag:"官方小程序", title:"官方微信小程序即将上线 · 备案审核中", body:"哈尔滨专业大饼批发 FC 官方微信小程序目前正在微信备案流程中，现已进入主管部门审核阶段。小程序正式上线后，大家将可以在微信内直接查看最新赛程赛果、球队阵容、比赛图集与精彩集锦，随时随地跟进球队动态。备案审核通过、正式发布后，我们将第一时间在官方网站与球队社交渠道同步通知；在此之前，大家仍可通过官方网站浏览完整赛程、阵容与图集内容，敬请期待。"},
+    {date:"12/28", tag:"新装备", title:"新一批球衣到货 · 一路走到现在", type:"image", body:"今天又一批新球衣到货，黑白两款整齐平铺在桌上，一件件还裹着包装。把上一批球衣到货的照片和今天拼在一起看，号码、名字换了一茬又一茬，身边一起踢球的人也越来越齐。球衣是新的，热爱没变。一件战袍一份心意，穿上它上场，认真约赛、友好交流，和我们继续战斗下去。",
+     image:{src:BASE+"BtXfbsqBkoWIbFxONjhcnmBOnKd", alt:"新一批球衣到货 · 黑白两款球衣平铺合影"}},
+    {date:"12/27", tag:"公益倡导", title:"足球不赌球 · 远离赌球", type:"image", body:"足球的快乐来自纯粹热爱与文明观赛。俱乐部倡导全体队员与球迷远离赌球、拒绝赌球，不参与任何形式的博彩竞猜，享受干净、纯粹的比赛。",
+     image:{src:BASE+"Tht8bAQvCoaBaxxjkDZcdWn0nDf", alt:"足球不赌球 · 反赌球公益宣传海报"}},
+    {date:"12/24", tag:"新装备", title:"2027 赛季球衣正式发布", type:"image", body:"2027 赛季黑色战袍正式亮相，沿用 2026 年卡尔美（Kelme）品牌，胸前辣不二·地道川菜（康食集团赞助），背面康食集团，2027 年 1 月 1 日起正式启用。",
+     image:{src:BASE+"RsbqboYDFoAeVCxWwehc6Hffnte", alt:"2027 赛季球衣发布海报（正反面，2027 年 1 月 1 日起启用）"}},
+    {date:"12/24", tag:"赛事公告", title:"2027 大饼超级冠军杯 · 赛事海报", type:"image", body:"2027 大饼超级冠军杯，八人制足球赛，共 8 支球队参赛，2027 年 7 月—9 月进行。报名方式：私信发布本赛事视频的账号报名。",
+     image:{src:BASE+"JfoubX1e7o0iFJxdnOncXgSrnI5", alt:"2027 大饼超级冠军杯海报"},
+     link:{idx:1, label:"跳转至详情页"}},
+    {date:"12/16", tag:"首发名单", title:"2026 赛季最新 11 人制首发阵容名单", type:"video", body:"2026 赛季最新 11 人制首发阵容名单一览",
+     video:{poster:BASE+"JqsFbKfBGoKDxixNOXLcSUk5nTb", src:BASE+"Nm5WbgFZmofk0qx18g3ctHrnnCf", dur:"00:34"}},
+    {date:"12/16", tag:"球队动态", title:"阵容头像陆续上线", body:"球队阵容页面已开始上传队员头像，暂未补充照片的队员先以占位图显示，后续会逐步完善，敬请期待。"}
+  ];
+
+  /* ===== 比赛图集（新照片加在数组最前；主页最多 6 张，其余进总栏目） ===== */
+  const photos = [
+    {src:BASE+"OeI0bnwE2opx2Tx3lbUcl1NDnzc", alt:"全队合影", cap:"全队合影 · 2026 赛季"},
+    {src:BASE+"TIM7b0sn0o9jGRxiavxcdOxznug", alt:"大饼冠军杯夺冠", cap:"2026 秋季大饼冠军杯夺冠！"},
+    {src:BASE+"FXSdbzybho2RMOxpJK6cpcLcnph", alt:"赛前合影", cap:"vs 哈尔滨冰魂 · 赛前合影"},
+    {src:BASE+"Exx5bsjonoA63lxhHmucgqcNnNb", alt:"大饼牛逼", cap:"大饼牛逼！"}
+  ];
+
+  /* ===== 精彩集锦（新视频加在数组最前；主页最多 4 个，其余进总栏目） ===== */
+  const videos = [
+    {poster:BASE+"JqsFbKfBGoKDxixNOXLcSUk5nTb", src:BASE+"Nm5WbgFZmofk0qx18g3ctHrnnCf", dur:"00:34", title:"2026 赛季最新 11 人制首发阵容名单", desc:"2026 赛季最新 11 人制首发阵容名单一览"},
+    {poster:BASE+"TqYPbL7zdovh0hx5ESDcbRttnTg", src:BASE+"Si24bEYwjoTyboxUQRcc82Sinyf", dur:"00:13", title:"孙艺博点球击中左侧门柱", desc:"主罚点球，皮球击中左侧门柱弹出"},
+    {poster:BASE+"GaONbOqM0oFQNtx5LQFctsdSnKe", src:BASE+"FlUlbkHYyoJ8XPxKAYccg7J8nLg", dur:"00:17", title:"张翀点球稍稍高出横梁", desc:"主罚点球，皮球稍稍高出横梁"},
+    {poster:BASE+"V6O1bNnRooKVymxyjoqcuojynhg", src:BASE+"HlUobOzxSoupyCx5GkBc3FXFnvh", dur:"02:30", title:"同款首发出场动画幕后", desc:"首发阵容出场动画幕后记录"}
+  ];
+
+  const goals = [];
+  const assists = [];
+
+  /* ===== 球队阵容（2026 赛季名单） ===== */
+  const DEF_AV = "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/P8E4bG9b7oZL2ixZS0rcgThZnQe";
+  const squad = [
+    {num:"—", name:"何冠霖", pos:"coach", tags:["教练"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BPsgbwlHFoVfwrxkuewcZ4ZJnCb"},
+    {num:"29", name:"张越然", pos:"gk", tags:["门将"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/JoorbxsoNonEkExe3xLcmmKhnTg"},
+    {num:"42", name:"高志铭", pos:"gk", tags:["门将"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/L2O5bGcZiociO3xaERwcuoAcn1f"},
+    {num:"13", name:"张峻硕", pos:"gk", tags:["门将"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/WSLSbA8Y3ozu7axy0lEc6Tw4nif"},
+    {num:"2", name:"寇鑫朴", pos:"df", tags:["后卫"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OrIebOD7yotVaxxuJCecbMO2n7f"},
+    {num:"4", name:"王淞", pos:"df", tags:["后卫"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/AQxebVXR7oOcNWxukRnc0EwMnyd"},
+    {num:"14", name:"钟博丞", pos:"df", tags:["后卫"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/OqVhbAARXoJlAyxKuwPcsHrunKe"},
+    {num:"17", name:"韩尚锦", pos:"df", tags:["后卫"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NFfKbGGvDojgB2xpWFHcNaWfnzd"},
+    {num:"6", name:"满全智", pos:"mf", tags:["中场"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/X11PbuOHso3zIUxQBrOcK6Klnze"},
+    {num:"19", name:"陈嘉璇", pos:"mf", tags:["中场"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/DiBzbiHjHoYNx7xpbF8cVIbSnaf"},
+    {num:"10", name:"佟雨航", pos:"mf", tags:["中场"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/FzRsb3lJCoQuILx2Lrzcon7vnUd"},
+    {num:"47", name:"刘晋析", pos:"mf", tags:["领队","中场"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/ElXZbT2u7ohUuRxRQ5Fc4fVende"},
+    {num:"7", name:"孙艺博", pos:"fw", tags:["前锋"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/TAUIbirevonHSHxTV4BcIuYEnZe"},
+    {num:"9", name:"杨楚熙", pos:"fw", tags:["前锋"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Edufb2VSNoZCHrxYtTecgdqin1g"},
+    {num:"11", name:"张翀", pos:"fw", tags:["队长","前锋"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PsfEb8eFLoN9ITx4cOOc62Eynob"},
+    {num:"8", name:"张骏骐", pos:"sub", tags:["替补"], avatar:DEF_AV},
+    {num:"24", name:"张骏骁", pos:"sub", tags:["替补"], avatar:DEF_AV},
+    {num:"27", name:"周正幻", pos:"sub", tags:["替补"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CifFbiqOSoxfelxkGMCc68MdnGb"},
+    {num:"—", name:"陈禹豪", pos:"photo", tags:["后勤","摄影","比赛导播"], avatar:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/XqeKbavSmoABL6x8WjBcwcOQn5D"}
+  ];
+
+  const statusMap = {win:"badge-win", draw:"badge-draw", lose:"badge-lose", next:"", live:"badge-live"};
+  const statusText = {win:"胜", draw:"平", lose:"负", next:"未赛", live:"进行中"};
+
+  /* ===== 各赛事战绩（友谊赛不单独列栏） ===== */
+  const competitions = [
+    {title:"2026 秋季首届 · 哈尔滨市大饼冠军杯", matches:4, win:3, lose:1, gf:27, ga:7}
+  ];
+
+  /* 赛程分类：next 为未来未赛，其余为往期 */
+  const isFuture = f => f.status === "next";
+  const futureGames = fixtures.filter(isFuture);
+  const pastGames = fixtures.filter(f => !isFuture(f));
+
+  /* 卡片模板（origIdx 对应 fixtures 原始下标，供弹窗定位） */
+  function fxCardHTML(f, origIdx){
+    const score = f.status==="next" ? "VS" : f.score;
+    return `
+      <div class="fx-card" onclick="openMatch(${origIdx})" title="查看比赛详情">
+        <div class="fx-date"><span>${f.round}</span><span>${f.date}</span></div>
+        <div class="fx-teams">
+          <div class="team"><div class="tm-name">${f.home}</div></div>
+          <div class="score">${score}</div>
+          <div class="team"><div class="tm-name">${f.away}</div></div>
+        </div>
+        <div class="fx-meta">
+          <span>${f.venue}</span>
+          <span class="${statusMap[f.status]}">${statusText[f.status]}</span>
+        </div>
+      </div>`;
+  }
+
+  /* 未来赛程：主页最多 1 场；全栏目展示全部；无比赛留空态 */
+  function renderUpcoming(){
+    const empty=`<div class="empty-tip">近期暂无比赛</div>`;
+    if(!futureGames.length){
+      document.getElementById("upcomingList").innerHTML=empty;
+      document.getElementById("upcomingAllList").innerHTML=empty;
+    }else{
+      document.getElementById("upcomingList").innerHTML=futureGames.slice(0,1).map(f=>fxCardHTML(f, fixtures.indexOf(f))).join("");
+      document.getElementById("upcomingAllList").innerHTML=futureGames.map(f=>fxCardHTML(f, fixtures.indexOf(f))).join("");
+    }
+    document.getElementById("upMoreBtn").style.display = "";
+  }
+
+  /* 往期赛程：桌面最多 6 场，小屏最多 3 场；全栏目展示全部 */
+  function pastLimit(){ return window.innerWidth<=760 ? 3 : 6; }
+  function renderPast(){
+    const N=pastLimit();
+    document.getElementById("pastList").innerHTML = pastGames.slice(0,N).map(f=>fxCardHTML(f, fixtures.indexOf(f))).join("");
+    document.getElementById("pastMoreBtn").style.display = "";
+    document.getElementById("pastAllList").innerHTML = pastGames.map(f=>fxCardHTML(f, fixtures.indexOf(f))).join("");
+  }
+
+  /* 公告：主页最多 2 条，全栏目展示全部 */
+  function anItemHTML(a,i){
+    const thumb = (a.type==="image" && a.image) ? `<img class="an-thumb" src="${a.image.src}" alt="${a.image.alt||a.title}" loading="lazy">` : "";
+    return `
+      <div class="an-item" onclick="openAnn(${i})">
+        <div class="an-top">
+          <span class="an-tag">${a.tag}</span>
+          <span class="an-date">${a.date}</span>
+        </div>
+        <div class="an-title">${a.title}</div>
+        <div class="an-body">${a.body}</div>
+        ${thumb}
+      </div>`;
+  }
+  function renderAnnouncements(){
+    document.getElementById("annList").innerHTML = announcements.slice(0,2).map((a,i)=>anItemHTML(a,i)).join("");
+    document.getElementById("annAllList").innerHTML = announcements.map((a,i)=>anItemHTML(a,i)).join("") || `<div class="empty-tip">暂无公告</div>`;
+    document.getElementById("newsMoreBtn").style.display = "";
+  }
+
+  /* 图集：主页最多 6 张，总栏目放全部；新照片在数组最前 */
+  function gItemHTML(p){
+    return `<div class="g-item"><img src="${p.src}" alt="${p.alt}" loading="lazy"><div class="cap">${p.cap}</div></div>`;
+  }
+  function renderGallery(){
+    document.getElementById("galleryList").innerHTML = photos.slice(0,4).map(gItemHTML).join("") || `<div class="empty-tip">暂无照片</div>`;
+    document.getElementById("galleryAllList").innerHTML = photos.map(gItemHTML).join("") || `<div class="empty-tip">暂无照片</div>`;
+    bindLightbox();
+  }
+
+  /* 集锦：主页最多 4 个，总栏目放全部；新视频在数组最前 */
+  function vCardHTML(v){
+    return `<div class="v-card">
+      <div class="v-thumb">
+        <video controls preload="metadata" poster="${v.poster}" src="${v.src}"></video>
+        <span class="v-dur">${v.dur}</span>
+      </div>
+      <div class="v-info"><h3>${v.title}</h3><p>${v.desc}</p></div>
+    </div>`;
+  }
+  function renderVideos(){
+    document.getElementById("videosList").innerHTML = videos.slice(0,3).map(vCardHTML).join("") || `<div class="empty-tip">暂无集锦</div>`;
+    document.getElementById("videoAllList").innerHTML = videos.map(vCardHTML).join("") || `<div class="empty-tip">暂无集锦</div>`;
+  }
+
+  /* 渲染数据榜 */
+  function renderStats(el, data, label){
+    if(!data.length){
+      document.getElementById(el).innerHTML = `<div class="empty-tip">${label}数据待更新</div>`;
+      return;
+    }
+    document.getElementById(el).innerHTML = data.map((p,i)=>`
+      <div class="table-row ${i===0?'top':''}">
+        <div class="rank">${i+1}</div>
+        <div><div class="p-name">${p.name}</div><div class="p-pos">${p.pos}</div></div>
+        <div class="num">${p.num}<small>${label}</small></div>
+        <div class="num">—</div>
+      </div>`).join("");
+  }
+
+  /* 渲染阵容名单 */
+  const POS_GROUPS = [
+    {key:"coach", label:"教练"},
+    {key:"photo", label:"摄影"},
+    {key:"gk", label:"门将"},
+    {key:"df", label:"后卫"},
+    {key:"mf", label:"中场"},
+    {key:"fw", label:"前锋"},
+    {key:"sub", label:"替补"}
+  ];
+  function roleClass(tag){
+    if(tag==="队长") return "captain";
+    if(tag==="门将") return "gk";
+    if(tag==="教练") return "coach";
+    if(tag==="领队") return "leader";
+    if(tag==="摄影") return "photo";
+    return "";
+  }
+  function renderSquad(){
+    const wrap=document.getElementById("squadList");
+    wrap.innerHTML = POS_GROUPS.map(g=>{
+      const members=squad.filter(p=>p.pos===g.key);
+      if(!members.length) return "";
+      const cards=members.map(p=>`
+        <div class="sq-card">
+          <div class="sq-avatar"><img src="${p.avatar}" alt="${p.name}" loading="lazy"></div>
+          <div class="sq-info">
+            <div class="sq-name">${p.name}<span class="sq-num">#${p.num}</span></div>
+            <div class="sq-roles">${p.tags.map(t=>`<span class="sq-role ${roleClass(t)}">${t}</span>`).join("")}</div>
+          </div>
+        </div>`).join("");
+      return `<div class="pos-group"><div class="pos-title">${g.label}</div><div class="sq-grid">${cards}</div></div>`;
+    }).join("");
+  }
+
+  /* 渲染赛事战绩分组 */
+  function renderComp(){
+    document.getElementById("compList").innerHTML = competitions.map(c=>`
+      <div class="comp-card">
+        <div class="comp-title">${c.title}</div>
+        <div class="table-row"><div class="rank">—</div><div><div class="p-name">总场次</div></div><div class="num">${c.matches}<small>场</small></div><div class="num">—</div></div>
+        <div class="table-row"><div class="rank">—</div><div><div class="p-name">胜 / 负</div></div><div class="num">${c.win} / ${c.lose}<small>场</small></div><div class="num">—</div></div>
+        <div class="table-row"><div class="rank">—</div><div><div class="p-name">进球 / 失球</div></div><div class="num">${c.gf} / ${c.ga}<small>球</small></div><div class="num">—</div></div>
+      </div>`).join("");
+  }
+
+  /* ===== 大饼冠军杯专栏：赛事大框（届次 + 名次 + 展开赛程）/ 射手榜 / 夺冠图集 ===== */
+  const tourStatusLabel = {past:"已完赛", live:"进行中", next:"未开始"};
+
+  function tMatchHTML(m){
+    const dt = m.date || (m.note && m.note.includes("比赛取消") ? "已取消" : "日期待定");
+    const note = m.note ? `<div class="fx-note">${m.note}</div>` : "";
+    return `
+      <div class="fx-card">
+        <div class="fx-date"><span>${m.round}</span><span>${dt}</span></div>
+        <div class="fx-teams">
+          <div class="team"><div class="tm-name">${m.home}</div></div>
+          <div class="score">${m.score}</div>
+          <div class="team"><div class="tm-name">${m.away}</div></div>
+        </div>
+        ${note}
+      </div>`;
+  }
+
+  function tourCardHTML(t, idx, clickFn){
+    const meta = t.matches.length ? `共 ${t.matches.length} 场 · ${tourStatusLabel[t.status]}` : `赛程待公布 · ${tourStatusLabel[t.status]}`;
+    const p = (v)=> v || "待定";
+    const click = clickFn || `enterTournament(${idx})`;
+    return `
+      <div class="tour-card" onclick="${click}">
+        <div class="tour-head">
+          <div class="tour-info">
+            <div class="tour-name">${t.name}</div>
+            <div class="tour-meta">${meta}</div>
+          </div>
+          <div class="tour-podium">
+            <div class="podium p1"><label>冠军</label><span>${p(t.champion)}</span></div>
+            <div class="podium p2"><label>亚军</label><span>${p(t.runnerup)}</span></div>
+            <div class="podium p3"><label>季军</label><span>${p(t.third)}</span></div>
+            <div class="podium p4"><label>殿军</label><span>${p(t.fourth)}</span></div>
+          </div>
+          <span class="tour-arrow">›</span>
+        </div>
+      </div>`;
+  }
+
+  /* ===== 单届赛事详情栏目 ===== */
+  let currentTourIdx = 0;
+  function enterTournament(idx){
+    currentTourIdx = idx;
+    renderTourDetail(idx);
+    showSection("cupDetail");
+  }
+  function backFromCupDetail(){ showSection("cup"); }
+  function renderTourDetail(idx){
+    const t = tournaments[idx];
+    if(!t) return;
+    document.getElementById("cdName").textContent = t.name;
+
+    const p = (v)=> v || "待定";
+    const hasPodium = !!t.champion;
+    document.getElementById("cdPodium").innerHTML = hasPodium
+      ? `<div class="podium p1"><label>冠军</label><span>${t.champion}</span></div>
+         <div class="podium p2"><label>亚军</label><span>${t.runnerup}</span></div>
+         <div class="podium p3"><label>季军</label><span>${t.third}</span></div>
+         <div class="podium p4"><label>殿军</label><span>${t.fourth}</span></div>`
+      : `<div class="empty-tip">名次待定 · 赛事尚未开始</div>`;
+
+    /* 赛事概况 + 赛制 */
+    const ov = document.getElementById("cdOverview");
+    if(t.overview && t.overview.length){
+      ov.innerHTML = `<div class="about-card">
+        <h3>赛事概况</h3>
+        ${t.overview.map(line=>`<p>${line}</p>`).join("")}
+        ${t.format?`<p><strong>赛制：</strong>${t.format}</p>`:""}
+      </div>`;
+    } else { ov.innerHTML = ""; }
+
+    /* 赛程对阵 */
+    const matchEmpty = t.status === "next" ? "赛程待公布" : "暂无赛程";
+    document.getElementById("cdMatches").innerHTML = t.matches.map(tMatchHTML).join("") || `<div class="empty-tip">${matchEmpty}</div>`;
+
+    /* 完整比赛规则 */
+    const rl = document.getElementById("cdRules");
+    if(t.rules && t.rules.length){
+      rl.innerHTML = `<div class="sub-head">竞赛规则</div>
+        <div class="rules-grid">
+          ${t.rules.map(r=>`<div class="rule-card">
+            <div class="rule-cat">${r.cat}</div>
+            <ul>${r.items.map(it=>`<li>${it}</li>`).join("")}</ul>
+          </div>`).join("")}
+        </div>`;
+    } else { rl.innerHTML = ""; }
+
+    /* 奖金奖项 */
+    const pr = document.getElementById("cdPrizes");
+    if(t.prizes && t.prizes.length){
+      pr.innerHTML = `<div class="sub-head">奖项设置</div>
+        <div class="rules-grid">
+          ${t.prizes.map(x=>`<div class="rule-card prize-card">
+            <div class="rule-cat">${x.place}</div>
+            <div class="prize-reward">${x.reward}</div>
+            <div class="prize-note">${x.note}</div>
+          </div>`).join("")}
+        </div>`;
+    } else { pr.innerHTML = ""; }
+
+    /* 报名 / 设备 / 免责 */
+    const ex = document.getElementById("cdExtras");
+    if(t.extras && t.extras.length){
+      ex.innerHTML = t.extras.map(x=>`<div class="about-card extra-card">
+        <h3>${x.title}</h3>
+        ${x.items.map(it=>`<p>${it}</p>`).join("")}
+      </div>`).join("");
+    } else { ex.innerHTML = ""; }
+
+    renderStats("cdScorers", t.scorers, "进球");
+    renderStats("cdAssisters", t.assisters, "助攻");
+  }
+
+  function renderCup(){
+    const groups=[
+      {key:"live", id:"cupLive", empty:"暂无进行中赛事"},
+      {key:"next", id:"cupUpcoming", empty:"暂无未来赛事"},
+      {key:"past", id:"cupPast", empty:"暂无往期赛事"}
+    ];
+    groups.forEach(g=>{
+      const list=tournaments.filter(t=>t.status===g.key);
+      document.getElementById(g.id).innerHTML = list.map(t=>tourCardHTML(t, tournaments.indexOf(t))).join("") || `<div class="empty-tip">${g.empty}</div>`;
+    });
+
+    const cupPhotos = photos.filter(p=>p.alt.includes("夺冠")||p.cap.includes("夺冠")||p.alt.includes("冠军杯")||p.cap.includes("冠军杯"));
+    document.getElementById("cupGallery").innerHTML = cupPhotos.map(gItemHTML).join("") || `<div class="empty-tip">暂无图集</div>`;
+
+    /* 首页板块：展示最近一届，点击进入专栏 */
+    const homeList = document.getElementById("cupHomeList");
+    if(homeList){
+      homeList.innerHTML = tournaments.slice(0,1).map(t=>tourCardHTML(t, tournaments.indexOf(t), "showCupAll()")).join("") || `<div class="empty-tip">暂无赛事</div>`;
+    }
+
+    bindLightbox();
+  }
+
+  renderUpcoming();
+  renderPast();
+  renderAnnouncements();
+  renderGallery();
+  renderVideos();
+  renderSquad();
+  renderComp();
+  renderCup();
+  renderStats("goalsList", goals, "进球");
+  renderStats("assistsList", assists, "助攻");
+
+  /* ===== 栏目切换：主页 / 公告 / 往期 / 未来 / 图集 / 集锦 / 公告详情 ===== */
+  let current="home", homeScroll=0, newsScroll=0, pastScroll=0, upScroll=0, galScroll=0, vidScroll=0, aboutScroll=0, contactScroll=0, communityScroll=0, cupScroll=0, annBackTo="home";
+  function storeScroll(){
+    if(current==="home") homeScroll=window.scrollY;
+    else if(current==="news") newsScroll=window.scrollY;
+    else if(current==="past") pastScroll=window.scrollY;
+    else if(current==="upcoming") upScroll=window.scrollY;
+    else if(current==="gallery") galScroll=window.scrollY;
+    else if(current==="video") vidScroll=window.scrollY;
+    else if(current==="about") aboutScroll=window.scrollY;
+    else if(current==="contact") contactScroll=window.scrollY;
+    else if(current==="community") communityScroll=window.scrollY;
+    else if(current==="cup") cupScroll=window.scrollY;
+    else if(current==="cupDetail") cupScroll=window.scrollY;
+  }
+  function restoreScroll(){
+    if(current==="home") window.scrollTo(0,homeScroll);
+    else if(current==="news") window.scrollTo(0,newsScroll);
+    else if(current==="past") window.scrollTo(0,pastScroll);
+    else if(current==="upcoming") window.scrollTo(0,upScroll);
+    else if(current==="gallery") window.scrollTo(0,galScroll);
+    else if(current==="video") window.scrollTo(0,vidScroll);
+    else if(current==="about") window.scrollTo(0,aboutScroll);
+    else if(current==="contact") window.scrollTo(0,contactScroll);
+    else if(current==="community") window.scrollTo(0,communityScroll);
+    else if(current==="cup") window.scrollTo(0,cupScroll);
+    else if(current==="cupDetail") window.scrollTo(0,0);
+    else window.scrollTo(0,0);
+  }
+  /* ===== 栏目路由：URL 与栏目对应 ===== */
+  const ROUTES = {home:"/", news:"/news", past:"/past", upcoming:"/upcoming", gallery:"/gallery", video:"/video", about:"/about", contact:"/contact", community:"/community", cup:"/db-champion-cup"};
+  const ROUTE_BY_HASH = Object.fromEntries(Object.entries(ROUTES).map(([k,v])=>[v,k]));
+  function routeFromHash(){
+    const h=(location.hash||"").replace(/^#/,"")||"/";
+    if(h.indexOf("/db-champion-cup/")===0){
+      currentTourIdx = parseInt(h.split("/")[2],10)||0;
+      return "cupDetail";
+    }
+    return ROUTE_BY_HASH[h]||"home";
+  }
+  function showSection(which, silent){
+    storeScroll();
+    current=which;
+    document.getElementById("homeView").style.display = which==="home" ? "" : "none";
+    document.getElementById("newsAll").style.display = which==="news" ? "" : "none";
+    document.getElementById("pastAll").style.display = which==="past" ? "" : "none";
+    document.getElementById("upcomingAll").style.display = which==="upcoming" ? "" : "none";
+    document.getElementById("galleryAll").style.display = which==="gallery" ? "" : "none";
+    document.getElementById("videoAll").style.display = which==="video" ? "" : "none";
+    document.getElementById("aboutAll").style.display = which==="about" ? "" : "none";
+    document.getElementById("contactAll").style.display = which==="contact" ? "" : "none";
+    document.getElementById("communityAll").style.display = which==="community" ? "" : "none";
+    document.getElementById("cupAll").style.display = which==="cup" ? "" : "none";
+    document.getElementById("cupDetail").style.display = which==="cupDetail" ? "" : "none";
+    if(which==="cupDetail") renderTourDetail(currentTourIdx);
+    document.getElementById("annDetail").style.display = which==="annDetail" ? "" : "none";
+    restoreScroll();
+    if(!silent){
+      let hash;
+      if(which==="cupDetail"){ hash="#/db-champion-cup/"+currentTourIdx; }
+      else if(ROUTES[which]!==undefined){ hash="#"+ROUTES[which]; }
+      if(hash && location.hash!==hash){ history.pushState(null,"",hash); }
+    }
+  }
+  function openAnn(i){
+    annBackTo = document.getElementById("newsAll").style.display==="" ? "news" : "home";
+    const a=announcements[i];
+    document.getElementById("adTag").textContent=a.tag;
+    document.getElementById("adDate").textContent=a.date;
+    document.getElementById("adTitle").textContent=a.title;
+    document.getElementById("adBody").innerHTML=a.body;
+    const wrap=document.getElementById("adVideoWrap");
+    if(a.type==="video" && a.video){
+      wrap.innerHTML=vCardHTML(a.video);
+      wrap.style.display="";
+    } else if(a.type==="image" && a.image){
+      wrap.innerHTML=`<img class="ad-poster" src="${a.image.src}" alt="${a.image.alt||a.title}">`;
+      wrap.style.display="";
+    } else {
+      wrap.innerHTML="";
+      wrap.style.display="none";
+    }
+    const linkWrap=document.getElementById("adLinkWrap");
+    if(a.link){
+      linkWrap.innerHTML=`<button class="btn btn-primary ad-link-btn" onclick="enterTournament(${a.link.idx})">${a.link.label}</button>`;
+      linkWrap.style.display="";
+    } else {
+      linkWrap.innerHTML="";
+      linkWrap.style.display="none";
+    }
+    showSection("annDetail");
+  }
+  function backFromAnn(){ showSection(annBackTo); }
+  function showNewsAll(){ showSection("news"); }
+  function showPastAll(){ showSection("past"); }
+  function showUpcomingAll(){ showSection("upcoming"); }
+  function showGalleryAll(){ showSection("gallery"); }
+  function showVideoAll(){ showSection("video"); }
+  function showAboutAll(){ showSection("about"); }
+  function showContactAll(){ showSection("contact"); }
+  function showCommunityAll(){ showSection("community"); }
+  function showCupAll(){ showSection("cup"); }
+  function toggleSignup(){
+    const b=document.getElementById("signupBody");
+    const arrow=document.querySelector(".signup-arrow");
+    const open=b.style.display!=="none";
+    b.style.display=open?"none":"block";
+    if(arrow) arrow.textContent=open?"⌄":"⌃";
+  }
+  function goHome(){ showSection("home"); }
+  window.addEventListener("resize", renderPast);
+
+  /* 浏览器后退/前进跟随网址；打开时按网址进入对应栏目 */
+  window.addEventListener("popstate", ()=>showSection(routeFromHash(), true));
+  showSection(routeFromHash(), true);
+
+  /* 移动端菜单 */
+  const burger=document.getElementById("burger"), menu=document.getElementById("menu");
+  burger.addEventListener("click",()=>menu.classList.toggle("open"));
+  menu.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{
+    if(a.hasAttribute("onclick")){ menu.classList.remove("open"); return; }
+    goHome(); menu.classList.remove("open");
+  }));
+
+  /* 照片放大灯箱 */
+  const lightbox=document.getElementById("lightbox"),
+        lbImg=document.getElementById("lbImg"),
+        lbCaption=document.getElementById("lbCaption"),
+        lbClose=document.getElementById("lbClose");
+  function bindLightbox(){
+    document.querySelectorAll(".g-item img").forEach(img=>{
+      img.addEventListener("click",()=>{
+        lbImg.src=img.src;
+        lbImg.alt=img.alt||"";
+        const cap=img.closest(".g-item").querySelector(".cap");
+        lbCaption.textContent=cap?cap.textContent:"";
+        lightbox.classList.add("open");
+        document.body.style.overflow="hidden";
+      });
+    });
+  }
+  function closeLightbox(){
+    lightbox.classList.remove("open");
+    document.body.style.overflow="";
+  }
+  lbClose.addEventListener("click",closeLightbox);
+  lightbox.addEventListener("click",e=>{ if(e.target===lightbox) closeLightbox(); });
+
+  /* ===== 比赛详情弹窗 ===== */
+  const matchModal=document.getElementById("matchModal"),
+        mmBox=document.getElementById("mmBox");
+  function openMatch(i){
+    const f=fixtures[i];
+    const evs=f.events||[];
+    let body;
+    if(!evs.length){
+      body=`<div class="mm-empty">暂无比赛数据<br>进球、助攻等详情将在未来收集数据后补充。</div>`;
+    }else{
+      body=`<h3>进球记录</h3>`+evs.map(e=>`
+        <div class="mm-event">
+          <div class="ev-time">${e.time}</div>
+          <div><div class="ev-scorer">${e.scorer}</div><div class="ev-assist">${e.assist?"助攻："+e.assist:"—"}</div></div>
+          <div class="ev-flag">${e.team==="home"?"大饼 FC":"对方"}</div>
+        </div>`).join("");
+    }
+    mmBox.innerHTML=`
+      <div class="mm-head">
+        <span class="mm-close" onclick="closeMatch()">×</span>
+        <div class="mm-round">${f.venue}</div>
+        <div class="mm-teams">
+          <div class="mm-team"><div class="nm">${f.home}</div></div>
+          <div class="mm-score">${f.score}</div>
+          <div class="mm-team"><div class="nm">${f.away}</div></div>
+        </div>
+      </div>
+      <div class="mm-meta"><span>比赛日期 ${f.date}</span><span class="${statusMap[f.status]}">${statusText[f.status]}</span></div>
+      <div class="mm-body">${body}</div>`;
+    matchModal.classList.add("open");
+    document.body.style.overflow="hidden";
+  }
+  function closeMatch(){
+    matchModal.classList.remove("open");
+    document.body.style.overflow="";
+  }
+  matchModal.addEventListener("click",e=>{ if(e.target===matchModal) closeMatch(); });
+  document.addEventListener("keydown",e=>{ if(e.key==="Escape"){ closeLightbox(); closeMatch(); } });
+</script>
+<div data-html-page-server-download-watermark="true" aria-label="Doubao AI" style="position:fixed!important;right:12px!important;bottom:12px!important;z-index:2147483647!important;pointer-events:none!important;user-select:none!important;display:block!important;margin:0!important;padding:0!important;line-height:0!important;"><svg width="60" height="14" viewBox="0 0 60 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="path-1-outside-1_266_2481" maskUnits="userSpaceOnUse" x="-0.700195" y="-0.630371" width="61" height="15" fill="black">
+<rect fill="white" x="-0.700195" y="-0.630371" width="61" height="15"/>
+<path d="M57.0182 0.441895C57.3333 0.659082 57.6573 0.911491 57.9889 1.19971L58.2242 1.40479C58.4455 1.60348 58.6264 1.78543 58.7643 1.95166L58.8297 2.03076L58.2526 2.61084H59.3912V4.12256H56.0709C56.1061 4.7453 56.152 5.35798 56.2115 5.95947L56.2819 6.58057C56.3183 6.88468 56.3573 7.17719 56.3981 7.45752C56.727 6.66033 56.9985 5.79447 57.2076 4.85889L57.233 4.74951L57.3414 4.77393L58.7438 5.09619L58.8541 5.12256L58.8258 5.23389C58.3784 6.98747 57.7658 8.52884 56.985 9.85498L56.984 9.854C56.96 9.89517 56.934 9.93538 56.9098 9.97607C56.9166 10 56.9224 10.0248 56.9293 10.0483C57.0839 10.5586 57.2379 10.9335 57.3903 11.1782C57.5466 11.4291 57.6808 11.5112 57.7838 11.5112C57.7907 11.5074 57.8097 11.4914 57.8365 11.4351C57.8743 11.3554 57.9104 11.2259 57.941 11.0415V11.0396C58.0105 10.6731 58.0598 10.0574 58.0866 9.18994L58.0944 8.94092L58.274 9.11182C58.4278 9.25772 58.6086 9.39638 58.816 9.52686L59.1315 9.70068C59.2328 9.75054 59.3316 9.79235 59.4254 9.82666L59.5055 9.85693L59.4967 9.94287C59.4163 10.7509 59.3092 11.3826 59.1725 11.8315C59.0366 12.2685 58.8492 12.5921 58.6022 12.7827C58.363 12.983 58.0455 13.0776 57.6627 13.0776C56.9083 13.0772 56.3033 12.5293 55.8317 11.5181C55.3409 12.1153 54.8096 12.6423 54.233 13.0942L54.1393 13.1675L54.0729 13.0698C53.9795 12.9333 53.827 12.7491 53.6149 12.5181C53.4122 12.2967 53.2372 12.1261 53.0914 12.0054L52.9781 11.9116L53.0992 11.8267C53.8954 11.267 54.5939 10.5509 55.1998 9.68115C54.9778 8.82956 54.7999 7.85637 54.6686 6.76318C54.568 5.92225 54.4912 5.04131 54.4342 4.12256H51.6852V5.51025H54.3317L54.3297 5.62549L54.3151 6.13525C54.2973 7.68185 54.266 8.77176 54.2213 9.40186C54.1989 9.71777 54.1664 9.98357 54.1227 10.1938C54.0796 10.4009 54.0239 10.5664 53.9498 10.6782L53.9489 10.6792C53.8435 10.8332 53.7204 10.9542 53.5787 11.0356L53.5758 11.0366C53.4472 11.1062 53.2969 11.1547 53.1276 11.1831L53.1237 11.1841C52.7849 11.2301 52.3591 11.2384 51.8483 11.2114L51.7467 11.2065L51.7428 11.105C51.7344 10.9197 51.6965 10.714 51.6276 10.4888L51.6266 10.4839C51.581 10.3139 51.523 10.166 51.4547 10.0396C51.4456 10.1073 51.439 10.1761 51.4293 10.2437C51.2677 11.425 50.9663 12.4236 50.5221 13.2349L50.4479 13.3696L50.3424 13.2573C50.225 13.1309 50.0404 12.9746 49.7848 12.7886L49.7838 12.7876C49.5362 12.6009 49.3405 12.4705 49.1969 12.394L49.1012 12.3423L49.1491 12.2456C49.4985 11.5343 49.7269 10.7089 49.8326 9.771C49.9477 8.81881 50.0055 7.75333 50.0055 6.57568V2.61084H54.36C54.337 1.95497 54.3227 1.2805 54.3199 0.588379V0.476074H55.9996L55.9987 0.589355C55.9952 0.832129 55.9939 1.07405 55.9938 1.31396L56.0504 1.25928L56.8785 0.452637L56.944 0.38916L57.0182 0.441895ZM32.4472 12.6278H30.5004L29.8159 10.2732L29.5274 9.26838H26.4192L26.1216 10.2732L25.4517 12.6278H23.5058L27.1701 1.39372H28.7665L32.4472 12.6278ZM35.3897 12.6278H33.5348V1.39372H35.3897V12.6278ZM54.1647 13.0054C54.1157 12.9338 54.052 12.8512 53.9742 12.7573C54.0521 12.8515 54.1157 12.9357 54.1647 13.0073C54.2879 12.9108 54.4079 12.8091 54.527 12.7056C54.408 12.8087 54.2876 12.909 54.1647 13.0054ZM57.526 12.9595C57.571 12.9639 57.6167 12.9663 57.6627 12.9663C57.571 12.9663 57.4809 12.9567 57.3932 12.939C57.4369 12.9478 57.4813 12.955 57.526 12.9595ZM13.6611 0.397949L15.0898 0.80127L15.2051 0.834473L15.1641 0.947754C15.0032 1.38945 14.8229 1.82213 14.626 2.24658H20.252L20.2461 2.36475L20.2197 2.92334L20.2207 2.92432C20.1851 5.14363 20.1311 6.71829 20.0596 7.64404C20.0283 8.10199 19.9861 8.47969 19.9316 8.77393C19.8778 9.0645 19.8091 9.28746 19.7217 9.42725C19.6092 9.60614 19.4827 9.74555 19.3408 9.8374C19.2007 9.92788 19.0336 9.98543 18.8438 10.0142L18.8447 10.0151C18.5653 10.0619 18.1451 10.0694 17.5918 10.0425L17.4951 10.0386L17.4863 9.94092C17.4693 9.75349 17.4268 9.54543 17.3574 9.31885L17.3564 9.31494C17.3315 9.21808 17.3027 9.12955 17.2725 9.04932H14.0625V10.6421C14.0625 10.904 14.094 11.0795 14.1436 11.1812L14.1836 11.2378C14.2327 11.2924 14.3086 11.337 14.4209 11.3667H14.4189C14.583 11.4079 14.8523 11.4302 15.2334 11.4302H18.4922C18.7895 11.4302 18.9895 11.3908 19.1064 11.3247L19.1084 11.3228C19.2257 11.2603 19.3175 11.1423 19.374 10.9478L19.375 10.9429C19.4419 10.7409 19.4986 10.4067 19.543 9.93408L19.5605 9.75049L19.7148 9.8501C19.8554 9.94152 20.0503 10.033 20.3027 10.1206C20.566 10.2088 20.7975 10.2706 20.9951 10.3052L21.1006 10.3228L21.0869 10.4282C21.0065 11.0663 20.8831 11.5624 20.7158 11.9097L20.7168 11.9106C20.5551 12.2644 20.3046 12.5174 19.9668 12.6636C19.6342 12.8163 19.1757 12.8901 18.5996 12.8901H15.2061C14.5 12.8901 13.9483 12.8263 13.5576 12.6958C13.168 12.5716 12.8825 12.3433 12.7158 12.0083C12.5535 11.6897 12.4785 11.2343 12.4785 10.6567V5.68018C12.3344 5.85152 12.188 6.01505 12.041 6.16943L11.9629 6.25146L11.8828 6.17041C11.7426 6.0295 11.5575 5.85574 11.3271 5.65088C11.0974 5.44663 10.9091 5.29955 10.7646 5.20557L10.6465 5.12842L10.75 5.02979C11.3202 4.49181 11.8533 3.81879 12.3477 3.01123C12.8415 2.20435 13.2334 1.35747 13.5244 0.471191L13.5586 0.369629L13.6611 0.397949ZM19.0029 12.7642L19.2734 12.7368C19.2929 12.7341 19.3121 12.729 19.3311 12.7261C19.2285 12.7419 19.1192 12.7559 19.0029 12.7642ZM44.528 2.98682H48.0944V4.48584H44.528V6.93311H47.6803V8.41943H44.528V11.2563H48.6559V12.7554H38.7623V11.2563H42.8629V8.41943H40.0045V6.93311H42.8629V4.48584H40.9742C40.6504 5.28189 40.3084 5.96448 39.942 6.52881L39.8746 6.63232L39.7789 6.55518C39.6505 6.45195 39.4584 6.32075 39.2018 6.16064L39.1998 6.15869C38.9437 5.98999 38.7289 5.86267 38.5563 5.77588L38.4401 5.71729L38.5162 5.61084C38.9186 5.04809 39.284 4.3365 39.611 3.4751C39.9379 2.61342 40.1947 1.70583 40.3805 0.754395L40.402 0.643066L40.5123 0.665527L41.9547 0.960449L42.0651 0.983887L42.0416 1.09521C41.8976 1.74127 41.7221 2.37157 41.5231 2.98682H42.8629V0.462402H44.528V2.98682ZM9.01758 8.29834H7.07715L8.38086 8.5874L8.50879 8.61572L8.46191 8.73779C8.06679 9.75741 7.7148 10.6018 7.41211 11.271H10.2051V12.7163H0.299805V11.271H2.72363C2.68642 10.9554 2.61443 10.5615 2.50586 10.0913C2.39088 9.59348 2.26219 9.13114 2.12109 8.70557L2.08398 8.59131L2.2002 8.56201L3.21387 8.29834H1.43457V3.5376H9.01758V8.29834ZM49.2487 12.2944L49.3776 12.0171C49.3925 11.9826 49.4052 11.9466 49.4196 11.9116C49.3659 12.0421 49.3095 12.1705 49.2487 12.2944ZM14.3926 11.4761C14.4367 11.4871 14.4873 11.4961 14.5439 11.5044L14.3926 11.4761ZM5.86133 11.3823C5.90497 11.2719 5.94952 11.1563 5.99316 11.0356L6.00098 11.0132C5.95431 11.1416 5.90761 11.2652 5.86133 11.3823ZM3.62793 8.29834C3.78892 8.73034 3.93254 9.18956 4.05762 9.67432L4.22949 10.3462C4.27666 10.5517 4.3127 10.7395 4.33984 10.9077L4.35645 11.0063L4.26074 11.0337L3.41406 11.271H5.78613C5.91707 10.9332 6.05 10.5477 6.18164 10.1147C6.38567 9.46378 6.54997 8.86517 6.67383 8.32275L6.67871 8.29834H3.62793ZM59.3864 9.93115C59.3493 10.3035 59.3059 10.6372 59.2574 10.9312C59.2797 10.7962 59.3021 10.6529 59.3219 10.5015L59.3873 9.93213L59.3864 9.93115ZM19.6543 9.9458C19.692 9.97031 19.7339 9.99315 19.7783 10.0171C19.7337 9.99279 19.6922 9.96849 19.6543 9.94385V9.9458ZM51.6783 6.94189C51.666 7.89739 51.6026 8.83469 51.4899 9.75342L51.4957 9.75439C51.8026 9.79844 52.0911 9.81982 52.361 9.81982C52.429 9.81982 52.4731 9.81136 52.4996 9.80225C52.5288 9.7869 52.5584 9.76031 52.5846 9.71436C52.6045 9.67474 52.6291 9.58033 52.651 9.41357C52.6727 9.24802 52.6914 9.02478 52.7047 8.74463C52.7234 8.3434 52.7348 7.74242 52.7448 6.94189H51.6783ZM13.7793 3.83936C13.6048 4.12788 13.4272 4.40308 13.248 4.66357H17.2813V8.58936C17.622 8.62948 17.8792 8.64161 18.0557 8.62549L18.0674 8.62451L18.0791 8.62549C18.1348 8.63245 18.1653 8.62359 18.1816 8.61377L18.1885 8.60889L18.2402 8.56982C18.2592 8.55076 18.2796 8.52419 18.3027 8.48975C18.3358 8.42166 18.3727 8.27122 18.4053 8.02002C18.4381 7.76687 18.4661 7.42653 18.4883 6.99854C18.5316 6.29521 18.568 5.19728 18.5996 3.70654H13.8574C13.8313 3.75066 13.8058 3.79544 13.7793 3.83936ZM26.8889 7.66196H29.055L27.9601 3.97674L26.8889 7.66196ZM14.0625 7.65772H15.71V6.05518H14.0625V7.65772ZM3.09961 6.85303H7.27148V4.99561H3.09961V6.85303ZM55.899 2.66553L55.901 2.72217C55.892 2.38829 55.8861 2.0511 55.8834 1.71143C55.8856 2.03193 55.8909 2.35016 55.899 2.66553ZM57.6315 2.72217L57.484 2.55029C57.4603 2.5243 57.434 2.49974 57.4088 2.47314C57.4909 2.55966 57.5659 2.64213 57.6315 2.72217ZM56.0084 2.61084H57.3864C57.2723 2.48672 57.1389 2.35438 56.9869 2.21436C56.6686 1.92106 56.3598 1.65858 56.0602 1.42822L55.9938 1.37549C55.994 1.79126 55.9984 2.20368 56.0084 2.61084ZM9.89844 2.53857H0.552734V1.10693H9.89844V2.53857Z"/>
+</mask>
+<path d="M57.0182 0.441895C57.3333 0.659082 57.6573 0.911491 57.9889 1.19971L58.2242 1.40479C58.4455 1.60348 58.6264 1.78543 58.7643 1.95166L58.8297 2.03076L58.2526 2.61084H59.3912V4.12256H56.0709C56.1061 4.7453 56.152 5.35798 56.2115 5.95947L56.2819 6.58057C56.3183 6.88468 56.3573 7.17719 56.3981 7.45752C56.727 6.66033 56.9985 5.79447 57.2076 4.85889L57.233 4.74951L57.3414 4.77393L58.7438 5.09619L58.8541 5.12256L58.8258 5.23389C58.3784 6.98747 57.7658 8.52884 56.985 9.85498L56.984 9.854C56.96 9.89517 56.934 9.93538 56.9098 9.97607C56.9166 10 56.9224 10.0248 56.9293 10.0483C57.0839 10.5586 57.2379 10.9335 57.3903 11.1782C57.5466 11.4291 57.6808 11.5112 57.7838 11.5112C57.7907 11.5074 57.8097 11.4914 57.8365 11.4351C57.8743 11.3554 57.9104 11.2259 57.941 11.0415V11.0396C58.0105 10.6731 58.0598 10.0574 58.0866 9.18994L58.0944 8.94092L58.274 9.11182C58.4278 9.25772 58.6086 9.39638 58.816 9.52686L59.1315 9.70068C59.2328 9.75054 59.3316 9.79235 59.4254 9.82666L59.5055 9.85693L59.4967 9.94287C59.4163 10.7509 59.3092 11.3826 59.1725 11.8315C59.0366 12.2685 58.8492 12.5921 58.6022 12.7827C58.363 12.983 58.0455 13.0776 57.6627 13.0776C56.9083 13.0772 56.3033 12.5293 55.8317 11.5181C55.3409 12.1153 54.8096 12.6423 54.233 13.0942L54.1393 13.1675L54.0729 13.0698C53.9795 12.9333 53.827 12.7491 53.6149 12.5181C53.4122 12.2967 53.2372 12.1261 53.0914 12.0054L52.9781 11.9116L53.0992 11.8267C53.8954 11.267 54.5939 10.5509 55.1998 9.68115C54.9778 8.82956 54.7999 7.85637 54.6686 6.76318C54.568 5.92225 54.4912 5.04131 54.4342 4.12256H51.6852V5.51025H54.3317L54.3297 5.62549L54.3151 6.13525C54.2973 7.68185 54.266 8.77176 54.2213 9.40186C54.1989 9.71777 54.1664 9.98357 54.1227 10.1938C54.0796 10.4009 54.0239 10.5664 53.9498 10.6782L53.9489 10.6792C53.8435 10.8332 53.7204 10.9542 53.5787 11.0356L53.5758 11.0366C53.4472 11.1062 53.2969 11.1547 53.1276 11.1831L53.1237 11.1841C52.7849 11.2301 52.3591 11.2384 51.8483 11.2114L51.7467 11.2065L51.7428 11.105C51.7344 10.9197 51.6965 10.714 51.6276 10.4888L51.6266 10.4839C51.581 10.3139 51.523 10.166 51.4547 10.0396C51.4456 10.1073 51.439 10.1761 51.4293 10.2437C51.2677 11.425 50.9663 12.4236 50.5221 13.2349L50.4479 13.3696L50.3424 13.2573C50.225 13.1309 50.0404 12.9746 49.7848 12.7886L49.7838 12.7876C49.5362 12.6009 49.3405 12.4705 49.1969 12.394L49.1012 12.3423L49.1491 12.2456C49.4985 11.5343 49.7269 10.7089 49.8326 9.771C49.9477 8.81881 50.0055 7.75333 50.0055 6.57568V2.61084H54.36C54.337 1.95497 54.3227 1.2805 54.3199 0.588379V0.476074H55.9996L55.9987 0.589355C55.9952 0.832129 55.9939 1.07405 55.9938 1.31396L56.0504 1.25928L56.8785 0.452637L56.944 0.38916L57.0182 0.441895ZM32.4472 12.6278H30.5004L29.8159 10.2732L29.5274 9.26838H26.4192L26.1216 10.2732L25.4517 12.6278H23.5058L27.1701 1.39372H28.7665L32.4472 12.6278ZM35.3897 12.6278H33.5348V1.39372H35.3897V12.6278ZM54.1647 13.0054C54.1157 12.9338 54.052 12.8512 53.9742 12.7573C54.0521 12.8515 54.1157 12.9357 54.1647 13.0073C54.2879 12.9108 54.4079 12.8091 54.527 12.7056C54.408 12.8087 54.2876 12.909 54.1647 13.0054ZM57.526 12.9595C57.571 12.9639 57.6167 12.9663 57.6627 12.9663C57.571 12.9663 57.4809 12.9567 57.3932 12.939C57.4369 12.9478 57.4813 12.955 57.526 12.9595ZM13.6611 0.397949L15.0898 0.80127L15.2051 0.834473L15.1641 0.947754C15.0032 1.38945 14.8229 1.82213 14.626 2.24658H20.252L20.2461 2.36475L20.2197 2.92334L20.2207 2.92432C20.1851 5.14363 20.1311 6.71829 20.0596 7.64404C20.0283 8.10199 19.9861 8.47969 19.9316 8.77393C19.8778 9.0645 19.8091 9.28746 19.7217 9.42725C19.6092 9.60614 19.4827 9.74555 19.3408 9.8374C19.2007 9.92788 19.0336 9.98543 18.8438 10.0142L18.8447 10.0151C18.5653 10.0619 18.1451 10.0694 17.5918 10.0425L17.4951 10.0386L17.4863 9.94092C17.4693 9.75349 17.4268 9.54543 17.3574 9.31885L17.3564 9.31494C17.3315 9.21808 17.3027 9.12955 17.2725 9.04932H14.0625V10.6421C14.0625 10.904 14.094 11.0795 14.1436 11.1812L14.1836 11.2378C14.2327 11.2924 14.3086 11.337 14.4209 11.3667H14.4189C14.583 11.4079 14.8523 11.4302 15.2334 11.4302H18.4922C18.7895 11.4302 18.9895 11.3908 19.1064 11.3247L19.1084 11.3228C19.2257 11.2603 19.3175 11.1423 19.374 10.9478L19.375 10.9429C19.4419 10.7409 19.4986 10.4067 19.543 9.93408L19.5605 9.75049L19.7148 9.8501C19.8554 9.94152 20.0503 10.033 20.3027 10.1206C20.566 10.2088 20.7975 10.2706 20.9951 10.3052L21.1006 10.3228L21.0869 10.4282C21.0065 11.0663 20.8831 11.5624 20.7158 11.9097L20.7168 11.9106C20.5551 12.2644 20.3046 12.5174 19.9668 12.6636C19.6342 12.8163 19.1757 12.8901 18.5996 12.8901H15.2061C14.5 12.8901 13.9483 12.8263 13.5576 12.6958C13.168 12.5716 12.8825 12.3433 12.7158 12.0083C12.5535 11.6897 12.4785 11.2343 12.4785 10.6567V5.68018C12.3344 5.85152 12.188 6.01505 12.041 6.16943L11.9629 6.25146L11.8828 6.17041C11.7426 6.0295 11.5575 5.85574 11.3271 5.65088C11.0974 5.44663 10.9091 5.29955 10.7646 5.20557L10.6465 5.12842L10.75 5.02979C11.3202 4.49181 11.8533 3.81879 12.3477 3.01123C12.8415 2.20435 13.2334 1.35747 13.5244 0.471191L13.5586 0.369629L13.6611 0.397949ZM19.0029 12.7642L19.2734 12.7368C19.2929 12.7341 19.3121 12.729 19.3311 12.7261C19.2285 12.7419 19.1192 12.7559 19.0029 12.7642ZM44.528 2.98682H48.0944V4.48584H44.528V6.93311H47.6803V8.41943H44.528V11.2563H48.6559V12.7554H38.7623V11.2563H42.8629V8.41943H40.0045V6.93311H42.8629V4.48584H40.9742C40.6504 5.28189 40.3084 5.96448 39.942 6.52881L39.8746 6.63232L39.7789 6.55518C39.6505 6.45195 39.4584 6.32075 39.2018 6.16064L39.1998 6.15869C38.9437 5.98999 38.7289 5.86267 38.5563 5.77588L38.4401 5.71729L38.5162 5.61084C38.9186 5.04809 39.284 4.3365 39.611 3.4751C39.9379 2.61342 40.1947 1.70583 40.3805 0.754395L40.402 0.643066L40.5123 0.665527L41.9547 0.960449L42.0651 0.983887L42.0416 1.09521C41.8976 1.74127 41.7221 2.37157 41.5231 2.98682H42.8629V0.462402H44.528V2.98682ZM9.01758 8.29834H7.07715L8.38086 8.5874L8.50879 8.61572L8.46191 8.73779C8.06679 9.75741 7.7148 10.6018 7.41211 11.271H10.2051V12.7163H0.299805V11.271H2.72363C2.68642 10.9554 2.61443 10.5615 2.50586 10.0913C2.39088 9.59348 2.26219 9.13114 2.12109 8.70557L2.08398 8.59131L2.2002 8.56201L3.21387 8.29834H1.43457V3.5376H9.01758V8.29834ZM49.2487 12.2944L49.3776 12.0171C49.3925 11.9826 49.4052 11.9466 49.4196 11.9116C49.3659 12.0421 49.3095 12.1705 49.2487 12.2944ZM14.3926 11.4761C14.4367 11.4871 14.4873 11.4961 14.5439 11.5044L14.3926 11.4761ZM5.86133 11.3823C5.90497 11.2719 5.94952 11.1563 5.99316 11.0356L6.00098 11.0132C5.95431 11.1416 5.90761 11.2652 5.86133 11.3823ZM3.62793 8.29834C3.78892 8.73034 3.93254 9.18956 4.05762 9.67432L4.22949 10.3462C4.27666 10.5517 4.3127 10.7395 4.33984 10.9077L4.35645 11.0063L4.26074 11.0337L3.41406 11.271H5.78613C5.91707 10.9332 6.05 10.5477 6.18164 10.1147C6.38567 9.46378 6.54997 8.86517 6.67383 8.32275L6.67871 8.29834H3.62793ZM59.3864 9.93115C59.3493 10.3035 59.3059 10.6372 59.2574 10.9312C59.2797 10.7962 59.3021 10.6529 59.3219 10.5015L59.3873 9.93213L59.3864 9.93115ZM19.6543 9.9458C19.692 9.97031 19.7339 9.99315 19.7783 10.0171C19.7337 9.99279 19.6922 9.96849 19.6543 9.94385V9.9458ZM51.6783 6.94189C51.666 7.89739 51.6026 8.83469 51.4899 9.75342L51.4957 9.75439C51.8026 9.79844 52.0911 9.81982 52.361 9.81982C52.429 9.81982 52.4731 9.81136 52.4996 9.80225C52.5288 9.7869 52.5584 9.76031 52.5846 9.71436C52.6045 9.67474 52.6291 9.58033 52.651 9.41357C52.6727 9.24802 52.6914 9.02478 52.7047 8.74463C52.7234 8.3434 52.7348 7.74242 52.7448 6.94189H51.6783ZM13.7793 3.83936C13.6048 4.12788 13.4272 4.40308 13.248 4.66357H17.2813V8.58936C17.622 8.62948 17.8792 8.64161 18.0557 8.62549L18.0674 8.62451L18.0791 8.62549C18.1348 8.63245 18.1653 8.62359 18.1816 8.61377L18.1885 8.60889L18.2402 8.56982C18.2592 8.55076 18.2796 8.52419 18.3027 8.48975C18.3358 8.42166 18.3727 8.27122 18.4053 8.02002C18.4381 7.76687 18.4661 7.42653 18.4883 6.99854C18.5316 6.29521 18.568 5.19728 18.5996 3.70654H13.8574C13.8313 3.75066 13.8058 3.79544 13.7793 3.83936ZM26.8889 7.66196H29.055L27.9601 3.97674L26.8889 7.66196ZM14.0625 7.65772H15.71V6.05518H14.0625V7.65772ZM3.09961 6.85303H7.27148V4.99561H3.09961V6.85303ZM55.899 2.66553L55.901 2.72217C55.892 2.38829 55.8861 2.0511 55.8834 1.71143C55.8856 2.03193 55.8909 2.35016 55.899 2.66553ZM57.6315 2.72217L57.484 2.55029C57.4603 2.5243 57.434 2.49974 57.4088 2.47314C57.4909 2.55966 57.5659 2.64213 57.6315 2.72217ZM56.0084 2.61084H57.3864C57.2723 2.48672 57.1389 2.35438 56.9869 2.21436C56.6686 1.92106 56.3598 1.65858 56.0602 1.42822L55.9938 1.37549C55.994 1.79126 55.9984 2.20368 56.0084 2.61084ZM9.89844 2.53857H0.552734V1.10693H9.89844V2.53857Z" fill="white" fill-opacity="0.8"/>
+<path d="M14.3926 11.4761L14.4309 11.3311C14.3957 11.3218 14.3632 11.3102 14.3348 11.2977L14.2744 11.4351L14.214 11.5724C14.2572 11.5913 14.3045 11.6079 14.3542 11.6211L14.3926 11.4761ZM2.98926 4.88428V5.03428H7.38281V4.88428V4.73428H2.98926V4.88428ZM51.5729 4.01123V4.16123H54.5367V4.01123V3.86123H51.5729V4.01123ZM57.0182 0.441895L56.8444 0.686472L56.8479 0.688894L57.0182 0.441895ZM57.9889 1.19971L58.186 0.973527L58.1857 0.97328L57.9889 1.19971ZM58.2242 1.40479L58.4247 1.18154L58.4213 1.17861L58.2242 1.40479ZM58.7643 1.95166L58.9954 1.76045L58.9952 1.76017L58.7643 1.95166ZM58.8297 2.03076L59.0424 2.24236L59.2344 2.04935L59.0609 1.83955L58.8297 2.03076ZM58.2526 2.61084L58.0399 2.39925L57.5309 2.91084H58.2526V2.61084ZM59.3912 2.61084H59.6912V2.31084H59.3912V2.61084ZM59.3912 4.12256V4.42256H59.6912V4.12256H59.3912ZM56.0709 4.12256V3.82256H55.7535L55.7714 4.13949L56.0709 4.12256ZM56.2115 5.95947L55.913 5.98902L55.9135 5.99322L56.2115 5.95947ZM56.2819 6.58057L55.9838 6.61431L55.984 6.61623L56.2819 6.58057ZM56.3981 7.45752L56.1012 7.50071L56.2585 8.58225L56.6754 7.57194L56.3981 7.45752ZM57.2076 4.85889L56.9154 4.79105L56.9149 4.79343L57.2076 4.85889ZM57.233 4.74951L57.299 4.45684L57.0082 4.39136L56.9408 4.68167L57.233 4.74951ZM57.3414 4.77393L57.4086 4.48154L57.4073 4.48126L57.3414 4.77393ZM58.7438 5.09619L58.8135 4.80439L58.811 4.80381L58.7438 5.09619ZM58.8541 5.12256L59.1449 5.19652L59.2199 4.90151L58.9238 4.83077L58.8541 5.12256ZM58.8258 5.23389L59.1165 5.30805L59.1165 5.30785L58.8258 5.23389ZM56.985 9.85498L56.773 10.0672L57.047 10.341L57.2435 10.0072L56.985 9.85498ZM56.984 9.854L57.196 9.64177L56.9207 9.36665L56.7248 9.70303L56.984 9.854ZM56.9098 9.97608L56.6521 9.82254L56.5859 9.93366L56.6212 10.0581L56.9098 9.97608ZM56.9293 10.0483L56.6413 10.1323L56.6422 10.1353L56.9293 10.0483ZM57.3903 11.1782L57.1356 11.3368L57.1357 11.3369L57.3903 11.1782ZM57.7838 11.5112L57.7838 11.8112L57.862 11.8112L57.9304 11.773L57.7838 11.5112ZM57.8365 11.4351L58.1074 11.564L58.1077 11.5635L57.8365 11.4351ZM57.941 11.0415L58.237 11.0906L58.241 11.0662V11.0415H57.941ZM57.941 11.0396L57.6463 10.9837L57.641 11.0114V11.0396H57.941ZM58.0866 9.18994L57.7867 9.18054L57.7867 9.18071L58.0866 9.18994ZM58.0944 8.94092L58.3011 8.72354L57.8155 8.2617L57.7945 8.93151L58.0944 8.94092ZM58.274 9.11182L58.0673 9.3292L58.0675 9.32941L58.274 9.11182ZM58.816 9.52686L58.6563 9.7808L58.6637 9.78542L58.6712 9.7896L58.816 9.52686ZM59.1315 9.70068L58.9865 9.96371L58.9991 9.96988L59.1315 9.70068ZM59.4254 9.82666L59.5315 9.54603L59.5284 9.5449L59.4254 9.82666ZM59.5055 9.85693L59.8039 9.88745L59.8274 9.65791L59.6116 9.57632L59.5055 9.85693ZM59.4967 9.94287L59.1983 9.91236L59.1982 9.91317L59.4967 9.94287ZM59.1725 11.8315L59.459 11.9207L59.4595 11.9189L59.1725 11.8315ZM58.6022 12.7827L58.4188 12.545L58.4096 12.5527L58.6022 12.7827ZM57.6627 13.0776L57.6626 13.3776H57.6627V13.0776ZM55.8317 11.5181L56.1035 11.3913L55.9022 10.9597L55.5999 11.3276L55.8317 11.5181ZM54.233 13.0942L54.4177 13.3306L54.4181 13.3304L54.233 13.0942ZM54.1393 13.1675L53.8912 13.3362L54.0714 13.6012L54.324 13.4039L54.1393 13.1675ZM54.0729 13.0698L54.321 12.9011L54.3205 12.9004L54.0729 13.0698ZM53.6149 12.5181L53.3936 12.7206L53.3939 12.721L53.6149 12.5181ZM53.0914 12.0054L53.2828 11.7743L53.2827 11.7743L53.0914 12.0054ZM52.9781 11.9116L52.8058 11.666L52.4838 11.892L52.7869 12.1427L52.9781 11.9116ZM53.0992 11.8267L53.2715 12.0722L53.2718 12.0721L53.0992 11.8267ZM55.1998 9.68115L55.446 9.85264L55.525 9.73923L55.4901 9.60547L55.1998 9.68115ZM54.6686 6.76318L54.3707 6.7988L54.3707 6.79898L54.6686 6.76318ZM54.4342 4.12256L54.7336 4.10397L54.7162 3.82256H54.4342V4.12256ZM51.6852 4.12256V3.82256H51.3852V4.12256H51.6852ZM51.6852 5.51025H51.3852V5.81025H51.6852V5.51025ZM54.3317 5.51025L54.6316 5.51534L54.6368 5.21025H54.3317V5.51025ZM54.3297 5.62549L54.6296 5.6341L54.6297 5.63058L54.3297 5.62549ZM54.3151 6.13525L54.0151 6.12664L54.0151 6.1318L54.3151 6.13525ZM54.2213 9.40186L54.5206 9.42313L54.5206 9.4231L54.2213 9.40186ZM54.1227 10.1938L54.4164 10.255L54.4164 10.2549L54.1227 10.1938ZM53.9498 10.6782L54.162 10.8904L54.1833 10.869L54.2 10.8438L53.9498 10.6782ZM53.9489 10.6792L53.7367 10.4671L53.717 10.4868L53.7013 10.5098L53.9489 10.6792ZM53.5787 11.0356L53.6735 11.3203L53.7022 11.3107L53.7283 11.2957L53.5787 11.0356ZM53.5758 11.0366L53.481 10.752L53.4561 10.7603L53.4331 10.7728L53.5758 11.0366ZM53.1276 11.1831L53.0779 10.8872L53.0663 10.8892L53.0548 10.8921L53.1276 11.1831ZM53.1237 11.1841L53.164 11.4814L53.1804 11.4791L53.1964 11.4751L53.1237 11.1841ZM51.8483 11.2114L51.8641 10.9118L51.8627 10.9118L51.8483 11.2114ZM51.7467 11.2065L51.4469 11.2181L51.4575 11.493L51.7323 11.5062L51.7467 11.2065ZM51.7428 11.105L52.0426 11.0935L52.0425 11.0914L51.7428 11.105ZM51.6276 10.4888L51.3334 10.5476L51.3363 10.5623L51.3407 10.5765L51.6276 10.4888ZM51.6266 10.4839L51.9208 10.425L51.9189 10.4156L51.9164 10.4062L51.6266 10.4839ZM51.4547 10.0396L51.7187 9.89708L51.2804 9.08475L51.1574 9.99959L51.4547 10.0396ZM51.4293 10.2437L51.1323 10.2011L51.1321 10.203L51.4293 10.2437ZM50.5221 13.2349L50.7849 13.3796L50.7852 13.379L50.5221 13.2349ZM50.4479 13.3696L50.2292 13.575L50.5116 13.8757L50.7107 13.5143L50.4479 13.3696ZM50.3424 13.2573L50.1226 13.4615L50.1237 13.4627L50.3424 13.2573ZM49.7848 12.7886L49.5723 13.0003L49.589 13.0171L49.6082 13.0311L49.7848 12.7886ZM49.7838 12.7876L49.9963 12.5759L49.9814 12.5608L49.9644 12.548L49.7838 12.7876ZM49.1969 12.394L49.0542 12.6579L49.0559 12.6589L49.1969 12.394ZM49.1012 12.3423L48.8323 12.2092L48.704 12.4685L48.9585 12.6062L49.1012 12.3423ZM49.1491 12.2456L49.4179 12.3787L49.4183 12.3779L49.1491 12.2456ZM49.8326 9.771L49.5348 9.735L49.5345 9.7374L49.8326 9.771ZM50.0055 6.57568L50.3055 6.57569V6.57568H50.0055ZM50.0055 2.61084V2.31084H49.7055V2.61084H50.0055ZM54.36 2.61084V2.91084H54.6707L54.6598 2.60032L54.36 2.61084ZM54.3199 0.588379H54.0199L54.02 0.589572L54.3199 0.588379ZM54.3199 0.476074V0.176074H54.0199V0.476074H54.3199ZM55.9996 0.476074L56.2996 0.478652L56.3022 0.176074H55.9996V0.476074ZM55.9987 0.589355L56.2986 0.593614L56.2986 0.591933L55.9987 0.589355ZM55.9938 1.31396L55.6938 1.31375L55.6933 2.02112L56.2022 1.52978L55.9938 1.31396ZM56.0504 1.25928L56.2588 1.4751L56.2597 1.47418L56.0504 1.25928ZM56.8785 0.452637L56.6696 0.237313L56.6692 0.237735L56.8785 0.452637ZM56.944 0.38916L57.1177 0.144607L56.9142 2.0951e-05L56.7351 0.173837L56.944 0.38916ZM32.4472 12.6278V12.9278H32.8612L32.7323 12.5344L32.4472 12.6278ZM30.5004 12.6278L30.2123 12.7115L30.2751 12.9278H30.5004V12.6278ZM29.8159 10.2732L29.5276 10.356L29.5278 10.3569L29.8159 10.2732ZM29.5274 9.26838L29.8157 9.18559L29.7534 8.96838H29.5274V9.26838ZM26.4192 9.26838V8.96838H26.1952L26.1316 9.18318L26.4192 9.26838ZM26.1216 10.2732L25.8339 10.188L25.833 10.1911L26.1216 10.2732ZM25.4517 12.6278V12.9278H25.6783L25.7403 12.7099L25.4517 12.6278ZM23.5058 12.6278L23.2206 12.5347L23.0924 12.9278H23.5058V12.6278ZM27.1701 1.39372V1.09372H26.9524L26.8849 1.30069L27.1701 1.39372ZM28.7665 1.39372L29.0516 1.30031L28.9839 1.09372H28.7665V1.39372ZM35.3897 12.6278V12.9278H35.6897V12.6278H35.3897ZM33.5348 12.6278H33.2348V12.9278H33.5348V12.6278ZM33.5348 1.39372V1.09372H33.2348V1.39372H33.5348ZM35.3897 1.39372H35.6897V1.09372H35.3897V1.39372ZM54.1647 13.0054L53.9171 13.1748L54.0978 13.439L54.3498 13.2415L54.1647 13.0054ZM53.9742 12.7573L54.2052 12.5659L53.743 12.9485L53.9742 12.7573ZM54.1647 13.0073L53.917 13.1767L54.0978 13.4409L54.3497 13.2434L54.1647 13.0073ZM54.527 12.7056L54.7238 12.932L54.3306 12.4788L54.527 12.7056ZM57.526 12.9595L57.4963 13.258L57.4964 13.258L57.526 12.9595ZM57.6627 12.9663L57.6625 13.2663L57.6629 12.6663L57.6627 12.9663ZM57.3932 12.939L57.4525 12.6449L57.3338 13.233L57.3932 12.939ZM13.6611 0.397949L13.7426 0.109228L13.741 0.108776L13.6611 0.397949ZM15.0898 0.80127L15.1729 0.512993L15.1713 0.512553L15.0898 0.80127ZM15.2051 0.834473L15.4872 0.936605L15.5964 0.635008L15.2881 0.5462L15.2051 0.834473ZM15.1641 0.947754L15.446 1.05042L15.4461 1.04989L15.1641 0.947754ZM14.626 2.24658L14.3538 2.12032L14.1561 2.54658H14.626V2.24658ZM20.252 2.24658L20.5516 2.26144L20.5672 1.94658H20.252V2.24658ZM20.2461 2.36475L19.9465 2.34989L19.9464 2.3506L20.2461 2.36475ZM20.2197 2.92334L19.9201 2.90919L19.9138 3.04173L20.0076 3.13552L20.2197 2.92334ZM20.2207 2.92432L20.5207 2.92913L20.5227 2.80201L20.4328 2.71213L20.2207 2.92432ZM20.0596 7.64404L19.7605 7.62094L19.7603 7.62359L20.0596 7.64404ZM19.9316 8.77393L20.2266 8.82854L20.2266 8.8285L19.9316 8.77393ZM19.7217 9.42725L19.9757 9.5869L19.976 9.58632L19.7217 9.42725ZM19.3408 9.8374L19.5036 10.0894L19.5038 10.0893L19.3408 9.8374ZM18.8438 10.0142L18.7989 9.71754L18.2114 9.80646L18.6317 10.2264L18.8438 10.0142ZM18.8447 10.0151L18.8942 10.311L19.4691 10.2148L19.0568 9.80291L18.8447 10.0151ZM17.5918 10.0425L17.6064 9.74283L17.6039 9.74273L17.5918 10.0425ZM17.4951 10.0386L17.1963 10.0655L17.2199 10.3277L17.483 10.3383L17.4951 10.0386ZM17.4863 9.94092L17.7851 9.91403L17.7851 9.91378L17.4863 9.94092ZM17.3574 9.31885L17.0664 9.39164L17.0683 9.3992L17.0706 9.40666L17.3574 9.31885ZM17.3564 9.31494L17.6475 9.24215L17.6469 9.23999L17.3564 9.31494ZM17.2725 9.04932L17.5532 8.94353L17.48 8.74932H17.2725V9.04932ZM14.0625 9.04932V8.74932H13.7625V9.04932H14.0625ZM14.1436 11.1812L13.8739 11.3127L13.8846 11.3345L13.8986 11.3543L14.1436 11.1812ZM14.1836 11.2378L13.9386 11.411L13.9487 11.4253L13.9604 11.4383L14.1836 11.2378ZM14.4209 11.3667V11.6667L14.4977 11.0767L14.4209 11.3667ZM14.4189 11.3667V11.0667L14.3459 11.6577L14.4189 11.3667ZM15.2334 11.4302L15.2334 11.7302H15.2334V11.4302ZM19.1064 11.3247L19.254 11.5859L19.2897 11.5658L19.3186 11.5368L19.1064 11.3247ZM19.1084 11.3228L18.9673 11.058L18.9278 11.079L18.8962 11.1107L19.1084 11.3228ZM19.374 10.9478L19.6621 11.0315L19.6657 11.0192L19.6682 11.0066L19.374 10.9478ZM19.375 10.9429L19.0902 10.8485L19.0844 10.866L19.0808 10.884L19.375 10.9429ZM19.543 9.93408L19.2443 9.90549L19.2443 9.90605L19.543 9.93408ZM19.5605 9.75049L19.7233 9.49845L19.3089 9.23096L19.2619 9.72189L19.5605 9.75049ZM19.7148 9.8501L19.8784 9.59861L19.8776 9.59806L19.7148 9.8501ZM20.3027 10.1206L20.2043 10.404L20.2074 10.4051L20.3027 10.1206ZM20.9951 10.3052L20.9434 10.6007L20.9458 10.6011L20.9951 10.3052ZM21.1006 10.3228L21.3981 10.3613L21.4353 10.0744L21.1499 10.0268L21.1006 10.3228ZM21.0869 10.4282L20.7894 10.3897L20.7893 10.3907L21.0869 10.4282ZM20.7158 11.9097L20.4456 11.7794L20.3532 11.9711L20.5035 12.1216L20.7158 11.9097ZM20.7168 11.9106L20.9896 12.0354L21.0762 11.846L20.9291 11.6987L20.7168 11.9106ZM19.9668 12.6636L19.8476 12.3882L19.8416 12.3909L19.9668 12.6636ZM18.5996 12.8901V13.1901H18.5996L18.5996 12.8901ZM15.2061 12.8901L15.206 13.1901H15.2061V12.8901ZM13.5576 12.6958L13.6527 12.4112L13.6487 12.41L13.5576 12.6958ZM12.7158 12.0083L12.9844 11.8747L12.9831 11.8721L12.7158 12.0083ZM12.4785 10.6567H12.1785V10.6568L12.4785 10.6567ZM12.4785 5.68018H12.7785V4.85747L12.2489 5.48706L12.4785 5.68018ZM12.041 6.16943L12.2583 6.37633L12.2583 6.3763L12.041 6.16943ZM11.9629 6.25146L11.7495 6.46231L11.9668 6.68232L12.1801 6.45836L11.9629 6.25146ZM11.8828 6.17041L12.0962 5.95957L12.0955 5.95882L11.8828 6.17041ZM11.3271 5.65088L11.5265 5.4267L11.5265 5.42669L11.3271 5.65088ZM10.7646 5.20557L10.6006 5.45677L10.6011 5.45705L10.7646 5.20557ZM10.6465 5.12842L10.4395 4.91123L10.1653 5.17253L10.4825 5.37962L10.6465 5.12842ZM10.75 5.02979L10.5441 4.81157L10.5431 4.81259L10.75 5.02979ZM12.3477 3.01123L12.6035 3.16787L12.6035 3.16785L12.3477 3.01123ZM13.5244 0.471191L13.2401 0.375502L13.2394 0.377612L13.5244 0.471191ZM13.5586 0.369629L13.6385 0.0804554L13.3648 0.00487688L13.2743 0.273942L13.5586 0.369629ZM19.0029 12.7642L18.9728 12.4657L19.0242 13.0634L19.0029 12.7642ZM19.2734 12.7368L19.3036 13.0355L19.3142 13.034L19.2734 12.7368ZM19.3311 12.7261L19.3771 13.0225L19.2853 12.4296L19.3311 12.7261ZM44.528 2.98682H44.228V3.28682H44.528V2.98682ZM48.0944 2.98682H48.3944V2.68682H48.0944V2.98682ZM48.0944 4.48584V4.78584H48.3944V4.48584H48.0944ZM44.528 4.48584V4.18584H44.228V4.48584H44.528ZM44.528 6.93311H44.228V7.23311H44.528V6.93311ZM47.6803 6.93311H47.9803V6.63311H47.6803V6.93311ZM47.6803 8.41943V8.71943H47.9803V8.41943H47.6803ZM44.528 8.41943V8.11943H44.228V8.41943H44.528ZM44.528 11.2563H44.228V11.5563H44.528V11.2563ZM48.6559 11.2563H48.9559V10.9563H48.6559V11.2563ZM48.6559 12.7554V13.0554H48.9559V12.7554H48.6559ZM38.7623 12.7554H38.4623V13.0554H38.7623V12.7554ZM38.7623 11.2563V10.9563H38.4623V11.2563H38.7623ZM42.8629 11.2563V11.5563H43.1629V11.2563H42.8629ZM42.8629 8.41943H43.1629V8.11943H42.8629V8.41943ZM40.0045 8.41943H39.7045V8.71943H40.0045V8.41943ZM40.0045 6.93311V6.63311H39.7045V6.93311H40.0045ZM42.8629 6.93311V7.23311H43.1629V6.93311H42.8629ZM42.8629 4.48584H43.1629V4.18584H42.8629V4.48584ZM40.9742 4.48584V4.18584H40.7724L40.6964 4.37281L40.9742 4.48584ZM39.942 6.52881L40.1934 6.69247L40.1936 6.69218L39.942 6.52881ZM39.8746 6.63232L39.6864 6.86589L39.9449 7.0743L40.1261 6.79599L39.8746 6.63232ZM39.7789 6.55518L39.9672 6.32161L39.9669 6.32136L39.7789 6.55518ZM39.2018 6.16065L38.9897 6.37283L39.0139 6.39704L39.043 6.41516L39.2018 6.16065ZM39.1998 6.15869L39.4119 5.94651L39.3903 5.92493L39.3648 5.90814L39.1998 6.15869ZM38.5563 5.77588L38.4212 6.04375L38.4215 6.04392L38.5563 5.77588ZM38.4401 5.71729L38.1961 5.5427L37.9923 5.82749L38.305 5.98516L38.4401 5.71729ZM38.5162 5.61084L38.7602 5.78542L38.7603 5.78533L38.5162 5.61084ZM39.611 3.4751L39.8914 3.58155L39.8914 3.58153L39.611 3.4751ZM40.3805 0.754395L40.6749 0.811899L40.6751 0.811244L40.3805 0.754395ZM40.402 0.643066L40.4618 0.349094L40.1648 0.288647L40.1074 0.586217L40.402 0.643066ZM40.5123 0.665527L40.5724 0.371608L40.5722 0.371555L40.5123 0.665527ZM41.9547 0.960449L42.017 0.666986L42.0148 0.66653L41.9547 0.960449ZM42.0651 0.983887L42.3586 1.0457L42.4203 0.752649L42.1274 0.690432L42.0651 0.983887ZM42.0416 1.09521L42.3345 1.16052L42.3352 1.15702L42.0416 1.09521ZM41.5231 2.98682L41.2376 2.89449L41.1107 3.28682H41.5231V2.98682ZM42.8629 2.98682V3.28682H43.1629V2.98682H42.8629ZM42.8629 0.462402V0.162402H42.5629V0.462402H42.8629ZM44.528 0.462402H44.828V0.162402H44.528V0.462402ZM9.01758 8.29834V8.59834H9.31758V8.29834H9.01758ZM7.07715 8.29834V7.99834L7.01221 8.59123L7.07715 8.29834ZM8.38086 8.5874L8.31592 8.88029L8.31602 8.88031L8.38086 8.5874ZM8.50879 8.61572L8.78885 8.72327L8.91371 8.3981L8.57363 8.32281L8.50879 8.61572ZM8.46192 8.73779L8.74165 8.8462L8.74198 8.84534L8.46192 8.73779ZM7.41211 11.271L7.13877 11.1474L6.94715 11.571H7.41211V11.271ZM10.2051 11.271H10.5051V10.971H10.2051V11.271ZM10.2051 12.7163V13.0163H10.5051V12.7163H10.2051ZM0.299805 12.7163H-0.000195324V13.0163H0.299805V12.7163ZM0.299805 11.271V10.971H-0.000195324V11.271H0.299805ZM2.72363 11.271V11.571H3.06108L3.02157 11.2359L2.72363 11.271ZM2.50586 10.0913L2.79817 10.0238L2.79816 10.0238L2.50586 10.0913ZM2.12109 8.70557L1.83576 8.79824L1.83634 8.79998L2.12109 8.70557ZM2.08398 8.59131L2.01065 8.30041L1.69955 8.37884L1.79866 8.68398L2.08398 8.59131ZM2.2002 8.56201L2.27353 8.85292L2.27572 8.85235L2.2002 8.56201ZM3.21387 8.29834L3.28939 8.58868L3.21387 7.99834V8.29834ZM1.43457 8.29834H1.13457V8.59834H1.43457V8.29834ZM1.43457 3.5376V3.2376H1.13457V3.5376H1.43457ZM9.01758 3.5376H9.31758V3.2376H9.01758V3.5376ZM49.2487 12.2944L48.9766 12.168L49.5179 12.4267L49.2487 12.2944ZM49.3776 12.0171L49.6497 12.1436L49.653 12.1359L49.3776 12.0171ZM49.4196 11.9116L49.6971 12.0256L49.1421 11.7976L49.4196 11.9116ZM14.3926 11.4761L14.4478 11.1812L14.3196 11.7671L14.3926 11.4761ZM14.5439 11.5044L14.5004 11.8012L14.5991 11.2095L14.5439 11.5044ZM5.86133 11.3823L5.58232 11.2721L6.14033 11.4926L5.86133 11.3823ZM5.99316 11.0356L6.27529 11.1377L6.27651 11.1342L5.99316 11.0356ZM6.00098 11.0132L6.28433 11.1117L5.71901 10.9107L6.00098 11.0132ZM3.62793 8.29834V7.99834H3.19598L3.34681 8.4031L3.62793 8.29834ZM4.05762 9.67432L4.34826 9.59997L4.3481 9.59937L4.05762 9.67432ZM4.22949 10.3462L4.52198 10.2791L4.52013 10.2718L4.22949 10.3462ZM4.33984 10.9077L4.04367 10.9555L4.04401 10.9575L4.33984 10.9077ZM4.35645 11.0063L4.43886 11.2948L4.69681 11.2211L4.65228 10.9566L4.35645 11.0063ZM4.26074 11.0337L4.34171 11.3226L4.34316 11.3221L4.26074 11.0337ZM3.41406 11.271L3.3331 10.9821L3.41406 11.571V11.271ZM5.78613 11.271V11.571H5.9916L6.06586 11.3794L5.78613 11.271ZM6.18164 10.1147L5.89536 10.025L5.89461 10.0275L6.18164 10.1147ZM6.67383 8.32275L6.96641 8.38957L6.968 8.38159L6.67383 8.32275ZM6.67871 8.29834L6.97289 8.35718L7.04465 7.99834H6.67871V8.29834ZM59.3864 9.93115L59.5984 9.71892L59.1505 9.27146L59.0878 9.90145L59.3864 9.93115ZM59.2574 10.9312L58.9614 10.8824L59.5535 10.9799L59.2574 10.9312ZM59.3219 10.5015L59.6194 10.5404L59.6199 10.5357L59.3219 10.5015ZM59.3873 9.93213L59.6854 9.96638L59.7019 9.82236L59.5994 9.7199L59.3873 9.93213ZM19.6543 9.9458H19.3543V10.1086L19.4908 10.1973L19.6543 9.9458ZM19.7783 10.0171L19.636 10.2812L19.9218 9.75362L19.7783 10.0171ZM19.6543 9.94385L19.8179 9.69236L19.3543 9.39084V9.94385H19.6543ZM51.6783 6.94189V6.64189H51.3822L51.3784 6.93802L51.6783 6.94189ZM51.4899 9.75342L51.1921 9.71689L51.1571 10.0021L51.4406 10.0493L51.4899 9.75342ZM51.4957 9.75439L51.4464 10.0504L51.4531 10.0514L51.4957 9.75439ZM52.361 9.81982L52.361 10.1198H52.361L52.361 9.81982ZM52.4996 9.80225L52.5972 10.0859L52.6189 10.0785L52.6392 10.0678L52.4996 9.80225ZM52.5846 9.71436L52.8453 9.8628L52.8491 9.85609L52.8526 9.8492L52.5846 9.71436ZM52.651 9.41357L52.9485 9.45256L52.9485 9.45248L52.651 9.41357ZM52.7047 8.74463L53.0044 8.75883L53.0044 8.7586L52.7047 8.74463ZM52.7448 6.94189L53.0447 6.94563L53.0485 6.64189H52.7448V6.94189ZM13.7793 3.83936L14.036 3.99459L14.0361 3.99452L13.7793 3.83936ZM13.248 4.66357L13.0009 4.49357L12.6776 4.96357H13.248V4.66357ZM17.2813 4.66357H17.5813V4.36357H17.2813V4.66357ZM17.2813 8.58936H16.9813V8.8561L17.2462 8.8873L17.2813 8.58936ZM18.0557 8.62549L18.0307 8.32652L18.0284 8.32673L18.0557 8.62549ZM18.0674 8.62451L18.0923 8.32555L18.0674 8.32347L18.0425 8.32555L18.0674 8.62451ZM18.0791 8.62549L18.1164 8.32755L18.104 8.32653L18.0791 8.62549ZM18.1816 8.61377L18.3364 8.87079L18.3464 8.86473L18.356 8.85789L18.1816 8.61377ZM18.1885 8.60889L18.3629 8.85309L18.3692 8.84835L18.1885 8.60889ZM18.2402 8.56983L18.421 8.80928L18.4381 8.79636L18.4532 8.78113L18.2402 8.56983ZM18.3027 8.48975L18.5518 8.65704L18.5634 8.63966L18.5726 8.62082L18.3027 8.48975ZM18.4053 8.02002L18.7028 8.05862L18.7028 8.05859L18.4053 8.02002ZM18.4883 6.99854L18.1888 6.98011L18.1887 6.98301L18.4883 6.99854ZM18.5996 3.70654L18.8995 3.71291L18.906 3.40654H18.5996V3.70654ZM13.8574 3.70654V3.40654H13.6864L13.5993 3.55371L13.8574 3.70654ZM26.8889 7.66196L26.6008 7.57822L26.4892 7.96196H26.8889V7.66196ZM29.055 7.66196V7.96196H29.4571L29.3426 7.57652L29.055 7.66196ZM27.9601 3.97674L28.2477 3.8913L27.957 2.91281L27.672 3.893L27.9601 3.97674ZM14.0625 7.65772H13.7625V7.95772H14.0625V7.65772ZM15.71 7.65772V7.95772H16.01V7.65772H15.71ZM15.71 6.05518H16.01V5.75518H15.71V6.05518ZM14.0625 6.05518V5.75518H13.7625V6.05518H14.0625ZM3.09961 6.85303H2.79961V7.15303H3.09961V6.85303ZM7.27148 6.85303V7.15303H7.57148V6.85303H7.27148ZM7.27148 4.99561H7.57148V4.69561H7.27148V4.99561ZM3.09961 4.99561V4.69561H2.79961V4.99561H3.09961ZM55.899 2.66553L55.5991 2.67325L55.5992 2.67587L55.899 2.66553ZM55.901 2.72217L55.6012 2.73251L56.2009 2.71411L55.901 2.72217ZM55.8834 1.71143L56.1834 1.70907L55.5834 1.71349L55.8834 1.71143ZM57.6315 2.72217L57.4038 2.91751L57.8636 2.5321L57.6315 2.72217ZM57.484 2.55029L57.7118 2.35487L57.7058 2.34833L57.484 2.55029ZM57.4088 2.47314L57.6265 2.26668L57.1911 2.67959L57.4088 2.47314ZM56.0084 2.61084L55.7085 2.61824L55.7157 2.91084H56.0084V2.61084ZM57.3864 2.61084V2.91084H58.0693L57.6073 2.40789L57.3864 2.61084ZM56.9869 2.21436L57.1902 1.99374L57.1902 1.99373L56.9869 2.21436ZM56.0602 1.42822L55.8736 1.66319L55.8773 1.66606L56.0602 1.42822ZM55.9938 1.37549L56.1803 1.14055L55.6935 0.753942L55.6938 1.37563L55.9938 1.37549ZM9.89844 2.53857V2.83857H10.1984V2.53857H9.89844ZM0.552734 2.53857H0.252734V2.83857H0.552734V2.53857ZM0.552734 1.10693V0.806934H0.252734V1.10693H0.552734ZM9.89844 1.10693H10.1984V0.806934H9.89844V1.10693ZM57.0182 0.441895L56.8479 0.688894C57.1528 0.899049 57.468 1.14444 57.7921 1.42613L57.9889 1.19971L58.1857 0.97328C57.8466 0.678541 57.5137 0.419116 57.1885 0.194895L57.0182 0.441895ZM57.9889 1.19971L57.7918 1.42589L58.0272 1.63096L58.2242 1.40479L58.4213 1.17861L58.186 0.973527L57.9889 1.19971ZM58.2242 1.40479L58.0238 1.62801C58.2388 1.82107 58.4082 1.9922 58.5333 2.14315L58.7643 1.95166L58.9952 1.76017C58.8447 1.57866 58.6522 1.38589 58.4247 1.18156L58.2242 1.40479ZM58.7643 1.95166L58.5331 2.14287L58.5985 2.22198L58.8297 2.03076L59.0609 1.83955L58.9954 1.76045L58.7643 1.95166ZM58.8297 2.03076L58.617 1.81917L58.0399 2.39925L58.2526 2.61084L58.4652 2.82243L59.0424 2.24236L58.8297 2.03076ZM58.2526 2.61084V2.91084H59.3912V2.61084V2.31084H58.2526V2.61084ZM59.3912 2.61084H59.0912V4.12256H59.3912H59.6912V2.61084H59.3912ZM59.3912 4.12256V3.82256H56.0709V4.12256V4.42256H59.3912V4.12256ZM56.0709 4.12256L55.7714 4.13949C55.8068 4.7658 55.853 5.38273 55.913 5.98901L56.2115 5.95947L56.5101 5.92993C56.451 5.33323 56.4055 4.7248 56.3704 4.10562L56.0709 4.12256ZM56.2115 5.95947L55.9135 5.99322L55.9838 6.61431L56.2819 6.58057L56.58 6.54682L56.5096 5.92573L56.2115 5.95947ZM56.2819 6.58057L55.984 6.61623C56.0207 6.92292 56.0601 7.21793 56.1012 7.50071L56.3981 7.45752L56.695 7.41433C56.6545 7.13644 56.6158 6.84645 56.5797 6.5449L56.2819 6.58057ZM56.3981 7.45752L56.6754 7.57194C57.0113 6.75775 57.2878 5.87539 57.5004 4.92434L57.2076 4.85889L56.9149 4.79343C56.7092 5.71354 56.4426 6.56292 56.1208 7.3431L56.3981 7.45752ZM57.2076 4.85889L57.4999 4.92673L57.5253 4.81735L57.233 4.74951L56.9408 4.68167L56.9154 4.79105L57.2076 4.85889ZM57.233 4.74951L57.1671 5.04218L57.2755 5.06659L57.3414 4.77393L57.4073 4.48126L57.299 4.45684L57.233 4.74951ZM57.3414 4.77393L57.2742 5.0663L58.6766 5.38857L58.7438 5.09619L58.811 4.80381L57.4086 4.48155L57.3414 4.77393ZM58.7438 5.09619L58.6741 5.38798L58.7844 5.41435L58.8541 5.12256L58.9238 4.83077L58.8135 4.8044L58.7438 5.09619ZM58.8541 5.12256L58.5634 5.04859L58.5351 5.15992L58.8258 5.23389L59.1165 5.30785L59.1449 5.19652L58.8541 5.12256ZM58.8258 5.23389L58.5351 5.15973C58.0935 6.89083 57.4905 8.40502 56.7265 9.70277L56.985 9.85498L57.2435 10.0072C58.041 8.65265 58.6634 7.08411 59.1165 5.30805L58.8258 5.23389ZM56.985 9.85498L57.197 9.64275L57.196 9.64177L56.984 9.854L56.772 10.0662L56.773 10.0672L56.985 9.85498ZM56.984 9.854L56.7248 9.70303C56.6966 9.75139 56.6891 9.7603 56.6521 9.82254L56.9098 9.97608L57.1675 10.1296C57.1789 10.1105 57.2235 10.0389 57.2433 10.005L56.984 9.854ZM56.9098 9.97608L56.6212 10.0581C56.6236 10.0664 56.6259 10.0751 56.6293 10.0883C56.6324 10.1001 56.6366 10.116 56.6413 10.1323L56.9293 10.0483L57.2173 9.96436C57.2152 9.9571 57.213 9.94879 57.2098 9.9364C57.2068 9.92528 57.2028 9.90971 57.1984 9.89407L56.9098 9.97608ZM56.9293 10.0483L56.6422 10.1353C56.7994 10.6542 56.9625 11.0587 57.1356 11.3368L57.3903 11.1782L57.6449 11.0197C57.5134 10.8083 57.3684 10.463 57.2164 9.96137L56.9293 10.0483ZM57.3903 11.1782L57.1357 11.3369C57.3028 11.605 57.5149 11.8112 57.7838 11.8112L57.7838 11.5112L57.7839 11.2112C57.8162 11.2112 57.8203 11.2249 57.7925 11.203C57.7629 11.1797 57.7119 11.1272 57.6449 11.0195L57.3903 11.1782ZM57.7838 11.5112L57.9304 11.773C58.0198 11.7229 58.0725 11.6374 58.1074 11.564L57.8365 11.4351L57.5657 11.3061C57.5589 11.3202 57.5583 11.3184 57.566 11.3084C57.5701 11.3033 57.5772 11.2948 57.588 11.2849C57.5982 11.2755 57.6145 11.2622 57.6373 11.2495L57.7838 11.5112ZM57.8365 11.4351L58.1077 11.5635C58.1634 11.4459 58.2049 11.2839 58.237 11.0906L57.941 11.0415L57.6451 10.9924C57.616 11.1679 57.5853 11.2648 57.5654 11.3066L57.8365 11.4351ZM57.941 11.0415H58.241V11.0396H57.941H57.641V11.0415H57.941ZM57.941 11.0396L58.2358 11.0954C58.31 10.704 58.3597 10.0679 58.3864 9.19917L58.0866 9.18994L57.7867 9.18071C57.76 10.0469 57.711 10.6422 57.6463 10.9837L57.941 11.0396ZM58.0866 9.18994L58.3864 9.19935L58.3942 8.95032L58.0944 8.94092L57.7945 8.93151L57.7867 9.18054L58.0866 9.18994ZM58.0944 8.94092L57.8876 9.1583L58.0673 9.3292L58.274 9.11182L58.4808 8.89443L58.3011 8.72354L58.0944 8.94092ZM58.274 9.11182L58.0675 9.32941C58.2375 9.49074 58.4345 9.64126 58.6563 9.7808L58.816 9.52686L58.9758 9.27291C58.7827 9.15149 58.618 9.0247 58.4806 8.89422L58.274 9.11182ZM58.816 9.52686L58.6712 9.7896L58.9867 9.96343L59.1315 9.70068L59.2763 9.43794L58.9608 9.26411L58.816 9.52686ZM59.1315 9.70068L58.9991 9.96988C59.11 10.0244 59.2185 10.0704 59.3224 10.1084L59.4254 9.82666L59.5284 9.5449C59.4446 9.51425 59.3557 9.47664 59.2639 9.43148L59.1315 9.70068ZM59.4254 9.82666L59.3193 10.1073L59.3994 10.1376L59.5055 9.85693L59.6116 9.57632L59.5315 9.54605L59.4254 9.82666ZM59.5055 9.85693L59.2071 9.82642L59.1983 9.91236L59.4967 9.94287L59.7952 9.97339L59.8039 9.88745L59.5055 9.85693ZM59.4967 9.94287L59.1982 9.91317C59.1185 10.7143 59.0137 11.3232 58.8855 11.7441L59.1725 11.8315L59.4595 11.9189C59.6047 11.442 59.7142 10.7874 59.7952 9.97258L59.4967 9.94287ZM59.1725 11.8315L58.886 11.7424C58.7585 12.1523 58.5961 12.4085 58.4189 12.5452L58.6022 12.7827L58.7854 13.0202C59.1023 12.7757 59.3146 12.3847 59.459 11.9207L59.1725 11.8315ZM58.6022 12.7827L58.4096 12.5527C58.239 12.6955 57.9968 12.7776 57.6627 12.7776V13.0776V13.3776C58.0941 13.3776 58.4869 13.2704 58.7947 13.0128L58.6022 12.7827ZM57.6627 13.0776L57.6629 12.7776C57.086 12.7773 56.5584 12.3665 56.1035 11.3913L55.8317 11.5181L55.5598 11.6449C56.0482 12.6921 56.7307 13.3771 57.6626 13.3776L57.6627 13.0776ZM55.8317 11.5181L55.5999 11.3276C55.1216 11.9096 54.6058 12.4209 54.048 12.8581L54.233 13.0942L54.4181 13.3304C55.0135 12.8637 55.5602 12.321 56.0634 11.7085L55.8317 11.5181ZM54.233 13.0942L54.0483 12.8578L53.9546 12.9311L54.1393 13.1675L54.324 13.4039L54.4177 13.3306L54.233 13.0942ZM54.1393 13.1675L54.3874 12.9988L54.321 12.9011L54.0729 13.0698L53.8248 13.2385L53.8912 13.3362L54.1393 13.1675ZM54.0729 13.0698L54.3205 12.9004C54.2149 12.7462 54.0511 12.5496 53.8358 12.3152L53.6149 12.5181L53.3939 12.721C53.603 12.9487 53.744 13.1204 53.8253 13.2392L54.0729 13.0698ZM53.6149 12.5181L53.8362 12.3155C53.6283 12.0884 53.443 11.907 53.2828 11.7743L53.0914 12.0054L52.9001 12.2364C53.0314 12.3451 53.1962 12.5049 53.3936 12.7206L53.6149 12.5181ZM53.0914 12.0054L53.2827 11.7743L53.1694 11.6805L52.9781 11.9116L52.7869 12.1427L52.9002 12.2365L53.0914 12.0054ZM52.9781 11.9116L53.1505 12.1572L53.2715 12.0722L53.0992 11.8267L52.9269 11.5811L52.8058 11.666L52.9781 11.9116ZM53.0992 11.8267L53.2718 12.0721C54.0995 11.4902 54.8222 10.748 55.446 9.85264L55.1998 9.68115L54.9537 9.50967C54.3657 10.3537 53.6913 11.0438 52.9267 11.5812L53.0992 11.8267ZM55.1998 9.68115L55.4901 9.60547C55.2722 8.76958 55.0965 7.81008 54.9664 6.72739L54.6686 6.76318L54.3707 6.79898C54.5034 7.90266 54.6834 8.88954 54.9095 9.75683L55.1998 9.68115ZM54.6686 6.76318L54.9665 6.72757C54.8667 5.8932 54.7904 5.01801 54.7336 4.10397L54.4342 4.12256L54.1348 4.14114C54.1921 5.0646 54.2694 5.95131 54.3707 6.7988L54.6686 6.76318ZM54.4342 4.12256V3.82256H51.6852V4.12256V4.42256H54.4342V4.12256ZM51.6852 4.12256H51.3852V5.51025H51.6852H51.9852V4.12256H51.6852ZM51.6852 5.51025V5.81025H54.3317V5.51025V5.21025H51.6852V5.51025ZM54.3317 5.51025L54.0317 5.50517L54.0298 5.6204L54.3297 5.62549L54.6297 5.63058L54.6316 5.51534L54.3317 5.51025ZM54.3297 5.62549L54.0298 5.61687L54.0152 6.12664L54.3151 6.13525L54.6149 6.14387L54.6296 5.6341L54.3297 5.62549ZM54.3151 6.13525L54.0151 6.1318C53.9973 7.67852 53.9661 8.76038 53.9221 9.38061L54.2213 9.40186L54.5206 9.4231C54.566 8.78314 54.5972 7.68517 54.615 6.13871L54.3151 6.13525ZM54.2213 9.40186L53.9221 9.38058C53.9001 9.68959 53.8689 9.94075 53.829 10.1328L54.1227 10.1938L54.4164 10.2549C54.4639 10.0264 54.4976 9.74595 54.5206 9.42313L54.2213 9.40186ZM54.1227 10.1938L53.829 10.1327C53.7882 10.3285 53.7418 10.4489 53.6997 10.5126L53.9498 10.6782L54.2 10.8438C54.3059 10.6838 54.3709 10.4734 54.4164 10.255L54.1227 10.1938ZM53.9498 10.6782L53.7377 10.4661L53.7367 10.4671L53.9489 10.6792L54.161 10.8913L54.162 10.8904L53.9498 10.6782ZM53.9489 10.6792L53.7013 10.5098C53.6158 10.6347 53.524 10.721 53.4292 10.7756L53.5787 11.0356L53.7283 11.2957C53.9167 11.1874 54.0711 11.0318 54.1965 10.8486L53.9489 10.6792ZM53.5787 11.0356L53.4839 10.751L53.481 10.752L53.5758 11.0366L53.6706 11.3213L53.6735 11.3203L53.5787 11.0356ZM53.5758 11.0366L53.4331 10.7728C53.339 10.8236 53.2214 10.8632 53.0779 10.8872L53.1276 11.1831L53.1772 11.479C53.3724 11.4462 53.5555 11.3887 53.7185 11.3005L53.5758 11.0366ZM53.1276 11.1831L53.0548 10.8921L53.0509 10.893L53.1237 11.1841L53.1964 11.4751L53.2003 11.4741L53.1276 11.1831ZM53.1237 11.1841L53.0833 10.8868C52.7703 10.9293 52.3651 10.9383 51.8641 10.9118L51.8483 11.2114L51.8324 11.511C52.3531 11.5385 52.7995 11.5308 53.164 11.4814L53.1237 11.1841ZM51.8483 11.2114L51.8627 10.9118L51.7611 10.9069L51.7467 11.2065L51.7323 11.5062L51.8339 11.5111L51.8483 11.2114ZM51.7467 11.2065L52.0465 11.195L52.0426 11.0935L51.7428 11.105L51.443 11.1165L51.4469 11.2181L51.7467 11.2065ZM51.7428 11.105L52.0425 11.0914C52.0327 10.8759 51.9891 10.645 51.9144 10.401L51.6276 10.4888L51.3407 10.5765C51.4038 10.783 51.4361 10.9635 51.4431 11.1186L51.7428 11.105ZM51.6276 10.4888L51.9217 10.4299L51.9208 10.425L51.6266 10.4839L51.3324 10.5428L51.3334 10.5476L51.6276 10.4888ZM51.6266 10.4839L51.9164 10.4062C51.8656 10.2169 51.7995 10.0468 51.7187 9.89708L51.4547 10.0396L51.1907 10.182C51.2464 10.2852 51.2964 10.4108 51.3368 10.5615L51.6266 10.4839ZM51.4547 10.0396L51.1574 9.99959C51.1445 10.0956 51.1437 10.1222 51.1324 10.2011L51.4293 10.2437L51.7263 10.2862C51.7343 10.2301 51.7467 10.119 51.752 10.0795L51.4547 10.0396ZM51.4293 10.2437L51.1321 10.203C50.974 11.3586 50.6812 12.3198 50.259 13.0908L50.5221 13.2349L50.7852 13.379C51.2515 12.5275 51.5614 11.4915 51.7266 10.2843L51.4293 10.2437ZM50.5221 13.2349L50.2593 13.0901L50.1851 13.2249L50.4479 13.3696L50.7107 13.5143L50.7849 13.3796L50.5221 13.2349ZM50.4479 13.3696L50.6666 13.1643L50.5611 13.052L50.3424 13.2573L50.1237 13.4627L50.2292 13.575L50.4479 13.3696ZM50.3424 13.2573L50.5622 13.0531C50.4255 12.906 50.2231 12.7366 49.9614 12.546L49.7848 12.7886L49.6082 13.0311C49.8577 13.2127 50.0245 13.3559 50.1226 13.4615L50.3424 13.2573ZM49.7848 12.7886L49.9973 12.5768L49.9963 12.5759L49.7838 12.7876L49.5713 12.9993L49.5723 13.0003L49.7848 12.7886ZM49.7838 12.7876L49.9644 12.548C49.7124 12.3581 49.5022 12.2167 49.3379 12.1292L49.1969 12.394L49.0559 12.6589C49.1789 12.7243 49.3599 12.8437 49.6032 13.0271L49.7838 12.7876ZM49.1969 12.394L49.3396 12.1302L49.2439 12.0784L49.1012 12.3423L48.9585 12.6062L49.0542 12.6579L49.1969 12.394ZM49.1012 12.3423L49.3701 12.4754L49.4179 12.3787L49.1491 12.2456L48.8802 12.1125L48.8323 12.2092L49.1012 12.3423ZM49.1491 12.2456L49.4183 12.3779C49.7855 11.6304 50.0219 10.7706 50.1308 9.80459L49.8326 9.771L49.5345 9.7374C49.432 10.6472 49.2115 11.4381 48.8798 12.1133L49.1491 12.2456ZM49.8326 9.771L50.1305 9.80699C50.2473 8.84057 50.3055 7.76281 50.3055 6.57569L50.0055 6.57568L49.7055 6.57568C49.7055 7.74386 49.6482 8.79705 49.5348 9.735L49.8326 9.771ZM50.0055 6.57568H50.3055V2.61084H50.0055H49.7055V6.57568H50.0055ZM50.0055 2.61084V2.91084H54.36V2.61084V2.31084H50.0055V2.61084ZM54.36 2.61084L54.6598 2.60032C54.6369 1.94731 54.6227 1.27596 54.6199 0.587185L54.3199 0.588379L54.02 0.589572C54.0227 1.28504 54.0371 1.96264 54.0602 2.62136L54.36 2.61084ZM54.3199 0.588379H54.6199V0.476074H54.3199H54.0199V0.588379H54.3199ZM54.3199 0.476074V0.776074H55.9996V0.476074V0.176074H54.3199V0.476074ZM55.9996 0.476074L55.6996 0.473496L55.6987 0.586778L55.9987 0.589355L56.2986 0.591933L56.2996 0.478652L55.9996 0.476074ZM55.9987 0.589355L55.6987 0.585097C55.6952 0.829619 55.6939 1.07296 55.6938 1.31375L55.9938 1.31396L56.2938 1.31418C56.2939 1.07514 56.2952 0.834639 56.2986 0.593614L55.9987 0.589355ZM55.9938 1.31396L56.2022 1.52978L56.2588 1.4751L56.0504 1.25928L55.842 1.04346L55.7854 1.09814L55.9938 1.31396ZM56.0504 1.25928L56.2597 1.47418L57.0879 0.667538L56.8785 0.452637L56.6692 0.237735L55.8411 1.04438L56.0504 1.25928ZM56.8785 0.452637L57.0874 0.66796L57.1529 0.604483L56.944 0.38916L56.7351 0.173837L56.6697 0.237313L56.8785 0.452637ZM56.944 0.38916L56.7702 0.633713L56.8444 0.686447L57.0182 0.441895L57.192 0.197342L57.1177 0.144607L56.944 0.38916ZM32.4472 12.6278V12.3278H30.5004V12.6278V12.9278H32.4472V12.6278ZM30.5004 12.6278L30.7884 12.544L30.104 10.1895L29.8159 10.2732L29.5278 10.3569L30.2123 12.7115L30.5004 12.6278ZM29.8159 10.2732L30.1043 10.1904L29.8157 9.18559L29.5274 9.26838L29.239 9.35118L29.5276 10.356L29.8159 10.2732ZM29.5274 9.26838V8.96838H26.4192V9.26838V9.56838H29.5274V9.26838ZM26.4192 9.26838L26.1316 9.18318L25.8339 10.188L26.1216 10.2732L26.4092 10.3584L26.7069 9.35358L26.4192 9.26838ZM26.1216 10.2732L25.833 10.1911L25.1632 12.5457L25.4517 12.6278L25.7403 12.7099L26.4101 10.3553L26.1216 10.2732ZM25.4517 12.6278V12.3278H23.5058V12.6278V12.9278H25.4517V12.6278ZM23.5058 12.6278L23.791 12.7208L27.4553 1.48675L27.1701 1.39372L26.8849 1.30069L23.2206 12.5347L23.5058 12.6278ZM27.1701 1.39372V1.69372H28.7665V1.39372V1.09372H27.1701V1.39372ZM28.7665 1.39372L28.4814 1.48712L32.1621 12.7212L32.4472 12.6278L32.7323 12.5344L29.0516 1.30031L28.7665 1.39372ZM35.3897 12.6278V12.3278H33.5348V12.6278V12.9278H35.3897V12.6278ZM33.5348 12.6278H33.8348V1.39372H33.5348H33.2348V12.6278H33.5348ZM33.5348 1.39372V1.69372H35.3897V1.39372V1.09372H33.5348V1.39372ZM35.3897 1.39372H35.0897V12.6278H35.3897H35.6897V1.39372H35.3897ZM54.1647 13.0054L54.4123 12.836C54.3563 12.7541 54.2863 12.6637 54.2052 12.5659L53.9742 12.7573L53.7433 12.9488C53.8177 13.0386 53.8752 13.1136 53.9171 13.1748L54.1647 13.0054ZM53.9742 12.7573L53.743 12.9485C53.8163 13.0372 53.8742 13.114 53.917 13.1767L54.1647 13.0073L54.4123 12.838C54.3572 12.7574 54.2879 12.6659 54.2055 12.5662L53.9742 12.7573ZM54.1647 13.0073L54.3497 13.2434C54.4787 13.1424 54.6031 13.0369 54.7238 12.932L54.527 12.7056L54.3302 12.4791C54.2127 12.5812 54.097 12.6792 53.9796 12.7712L54.1647 13.0073ZM54.527 12.7056L54.3306 12.4788C54.2143 12.5795 54.0978 12.6766 53.9796 12.7693L54.1647 13.0054L54.3498 13.2415C54.4774 13.1414 54.6016 13.0378 54.7234 12.9323L54.527 12.7056ZM57.526 12.9595L57.4964 13.258C57.551 13.2634 57.6065 13.2663 57.6625 13.2663L57.6627 12.9663L57.6629 12.6663C57.6269 12.6663 57.591 12.6645 57.5556 12.6609L57.526 12.9595ZM57.6627 12.9663L57.6629 12.6663C57.592 12.6663 57.5218 12.6589 57.4525 12.6449L57.3932 12.939L57.3338 13.233C57.4401 13.2545 57.55 13.2662 57.6625 13.2663L57.6627 12.9663ZM57.3932 12.939L57.3338 13.233C57.3848 13.2433 57.4394 13.2523 57.4963 13.258L57.526 12.9595L57.5557 12.6609C57.5233 12.6577 57.489 12.6523 57.4526 12.6449L57.3932 12.939ZM13.6611 0.397949L13.5796 0.686666L15.0083 1.08999L15.0898 0.80127L15.1713 0.512553L13.7426 0.109233L13.6611 0.397949ZM15.0898 0.80127L15.0068 1.08954L15.122 1.12274L15.2051 0.834473L15.2881 0.5462L15.1729 0.512997L15.0898 0.80127ZM15.2051 0.834473L14.923 0.732341L14.882 0.845622L15.1641 0.947754L15.4461 1.04989L15.4872 0.936605L15.2051 0.834473ZM15.1641 0.947754L14.8822 0.84509C14.7244 1.27826 14.5474 1.70307 14.3538 2.12032L14.626 2.24658L14.8981 2.37284C15.0984 1.9412 15.282 1.50065 15.446 1.05042L15.1641 0.947754ZM14.626 2.24658V2.54658H20.252V2.24658V1.94658H14.626V2.24658ZM20.252 2.24658L19.9523 2.23172L19.9465 2.34989L20.2461 2.36475L20.5457 2.3796L20.5516 2.26144L20.252 2.24658ZM20.2461 2.36475L19.9464 2.3506L19.9201 2.90919L20.2197 2.92334L20.5194 2.93749L20.5458 2.37889L20.2461 2.36475ZM20.2197 2.92334L20.0076 3.13552L20.0086 3.1365L20.2207 2.92432L20.4328 2.71213L20.4318 2.71116L20.2197 2.92334ZM20.2207 2.92432L19.9207 2.9195C19.8851 5.13868 19.8312 6.70521 19.7605 7.62094L20.0596 7.64404L20.3587 7.66715C20.431 6.73136 20.4851 5.14858 20.5207 2.92913L20.2207 2.92432ZM20.0596 7.64404L19.7603 7.62359C19.7294 8.07597 19.6881 8.441 19.6366 8.71936L19.9316 8.77393L20.2266 8.8285C20.284 8.51838 20.3272 8.12801 20.3589 7.6645L20.0596 7.64404ZM19.9316 8.77393L19.6367 8.71931C19.5843 9.00223 19.5234 9.17849 19.4673 9.26818L19.7217 9.42725L19.976 9.58632C20.0948 9.39643 20.1714 9.12678 20.2266 8.82854L19.9316 8.77393ZM19.7217 9.42725L19.4677 9.26759C19.3707 9.42192 19.2725 9.52429 19.1778 9.58554L19.3408 9.8374L19.5038 10.0893C19.693 9.96681 19.8478 9.79037 19.9757 9.5869L19.7217 9.42725ZM19.3408 9.8374L19.1781 9.58537C19.081 9.64806 18.9563 9.6937 18.7989 9.71754L18.8438 10.0142L18.8886 10.3108C19.1108 10.2772 19.3204 10.2077 19.5036 10.0894L19.3408 9.8374ZM18.8438 10.0142L18.6317 10.2264L18.6327 10.2274L18.8447 10.0151L19.0568 9.80291L19.0558 9.80193L18.8438 10.0142ZM18.8447 10.0151L18.7952 9.71925C18.5493 9.76039 18.1561 9.76957 17.6064 9.74284L17.5918 10.0425L17.5772 10.3421C18.1341 10.3692 18.5813 10.3634 18.8942 10.311L18.8447 10.0151ZM17.5918 10.0425L17.6039 9.74273L17.5072 9.73882L17.4951 10.0386L17.483 10.3383L17.5797 10.3422L17.5918 10.0425ZM17.4951 10.0386L17.7939 10.0117L17.7851 9.91403L17.4863 9.94092L17.1875 9.96781L17.1963 10.0655L17.4951 10.0386ZM17.4863 9.94092L17.7851 9.91378C17.7659 9.70202 17.7185 9.47342 17.6443 9.23104L17.3574 9.31885L17.0706 9.40666C17.1351 9.61744 17.1727 9.80496 17.1876 9.96806L17.4863 9.94092ZM17.3574 9.31885L17.6485 9.24606L17.6475 9.24215L17.3564 9.31494L17.0654 9.38773L17.0664 9.39164L17.3574 9.31885ZM17.3564 9.31494L17.6469 9.23999C17.6191 9.13201 17.587 9.03319 17.5532 8.94353L17.2725 9.04932L16.9917 9.1551C17.0184 9.22591 17.0438 9.30414 17.066 9.3899L17.3564 9.31494ZM17.2725 9.04932V8.74932H14.0625V9.04932V9.34932H17.2725V9.04932ZM14.0625 9.04932H13.7625V10.6421H14.0625H14.3625V9.04932H14.0625ZM14.0625 10.6421H13.7625C13.7625 10.9162 13.7936 11.148 13.8739 11.3127L14.1436 11.1812L14.4132 11.0496C14.3944 11.011 14.3625 10.8919 14.3625 10.6421H14.0625ZM14.1436 11.1812L13.8986 11.3543L13.9386 11.411L14.1836 11.2378L14.4286 11.0646L14.3885 11.008L14.1436 11.1812ZM14.1836 11.2378L13.9604 11.4383C14.0597 11.5488 14.194 11.617 14.3441 11.6567L14.4209 11.3667L14.4977 11.0767C14.4608 11.0669 14.4376 11.0567 14.4239 11.0491C14.4171 11.0454 14.4128 11.0424 14.4103 11.0404C14.4078 11.0385 14.4068 11.0374 14.4068 11.0373L14.1836 11.2378ZM14.4209 11.3667V11.0667H14.4189V11.3667V11.6667H14.4209V11.3667ZM14.4189 11.3667L14.3459 11.6577C14.548 11.7084 14.8486 11.7302 15.2334 11.7302L15.2334 11.4302L15.2334 11.1302C14.856 11.1302 14.6181 11.1074 14.492 11.0757L14.4189 11.3667ZM15.2334 11.4302V11.7302H18.4922V11.4302V11.1302H15.2334V11.4302ZM18.4922 11.4302V11.7302C18.8025 11.7302 19.0674 11.6914 19.254 11.5859L19.1064 11.3247L18.9589 11.0635C18.9116 11.0902 18.7764 11.1302 18.4922 11.1302V11.4302ZM19.1064 11.3247L19.3186 11.5368L19.3206 11.5348L19.1084 11.3228L18.8962 11.1107L18.8943 11.1126L19.1064 11.3247ZM19.1084 11.3228L19.2495 11.5875C19.4577 11.4765 19.59 11.2794 19.6621 11.0315L19.374 10.9478L19.0859 10.864C19.0449 11.0051 18.9936 11.044 18.9673 11.058L19.1084 11.3228ZM19.374 10.9478L19.6682 11.0066L19.6692 11.0017L19.375 10.9429L19.0808 10.884L19.0799 10.8889L19.374 10.9478ZM19.375 10.9429L19.6598 11.0372C19.7381 10.8009 19.797 10.4379 19.8417 9.96212L19.543 9.93408L19.2443 9.90605C19.2002 10.3755 19.1458 10.6809 19.0902 10.8485L19.375 10.9429ZM19.543 9.93408L19.8416 9.96268L19.8592 9.77908L19.5605 9.75049L19.2619 9.72189L19.2443 9.90549L19.543 9.93408ZM19.5605 9.75049L19.3978 10.0025L19.5521 10.1021L19.7148 9.8501L19.8776 9.59806L19.7233 9.49845L19.5605 9.75049ZM19.7148 9.8501L19.5513 10.1016C19.719 10.2107 19.9383 10.3116 20.2043 10.404L20.3027 10.1206L20.4011 9.8372C20.1624 9.7543 19.9918 9.67235 19.8784 9.59861L19.7148 9.8501ZM20.3027 10.1206L20.2074 10.4051C20.4799 10.4964 20.7265 10.5627 20.9434 10.6007L20.9951 10.3052L21.0469 10.0097C20.8684 9.97843 20.6521 9.92128 20.398 9.83615L20.3027 10.1206ZM20.9951 10.3052L20.9458 10.6011L21.0513 10.6187L21.1006 10.3228L21.1499 10.0268L21.0444 10.0093L20.9951 10.3052ZM21.1006 10.3228L20.8031 10.2842L20.7894 10.3897L21.0869 10.4282L21.3844 10.4668L21.3981 10.3613L21.1006 10.3228ZM21.0869 10.4282L20.7893 10.3907C20.7105 11.0158 20.5923 11.4748 20.4456 11.7794L20.7158 11.9097L20.9861 12.0399C21.1739 11.65 21.3025 11.1168 21.3846 10.4658L21.0869 10.4282ZM20.7158 11.9097L20.5035 12.1216L20.5045 12.1226L20.7168 11.9106L20.9291 11.6987L20.9282 11.6977L20.7158 11.9097ZM20.7168 11.9106L20.4439 11.7859C20.3108 12.0773 20.1123 12.2737 19.8477 12.3882L19.9668 12.6636L20.0859 12.9389C20.4968 12.7611 20.7995 12.4514 20.9896 12.0354L20.7168 11.9106ZM19.9668 12.6636L19.8416 12.3909C19.5654 12.5178 19.1564 12.5901 18.5996 12.5901L18.5996 12.8901L18.5996 13.1901C19.195 13.1901 19.703 13.1148 20.092 12.9362L19.9668 12.6636ZM18.5996 12.8901V12.5901H15.2061V12.8901V13.1901H18.5996V12.8901ZM15.2061 12.8901L15.2061 12.5901C14.5118 12.5901 13.998 12.5266 13.6527 12.4113L13.5576 12.6958L13.4626 12.9803C13.8986 13.126 14.4881 13.1901 15.206 13.1901L15.2061 12.8901ZM13.5576 12.6958L13.6487 12.41C13.3251 12.3068 13.1099 12.127 12.9844 11.8747L12.7158 12.0083L12.4472 12.1419C12.655 12.5596 13.011 12.8364 13.4665 12.9816L13.5576 12.6958ZM12.7158 12.0083L12.9831 11.8721C12.8527 11.6161 12.7785 11.2171 12.7785 10.6567L12.4785 10.6567L12.1785 10.6568C12.1786 11.2516 12.2542 11.7632 12.4485 12.1445L12.7158 12.0083ZM12.4785 10.6567H12.7785V5.68018H12.4785H12.1785V10.6567H12.4785ZM12.4785 5.68018L12.2489 5.48706C12.1087 5.65381 11.9664 5.81275 11.8237 5.96256L12.041 6.16943L12.2583 6.3763C12.4096 6.21735 12.5601 6.04923 12.7081 5.87329L12.4785 5.68018ZM12.041 6.16943L11.8238 5.96254L11.7457 6.04457L11.9629 6.25146L12.1801 6.45836L12.2583 6.37633L12.041 6.16943ZM11.9629 6.25146L12.1763 6.04062L12.0962 5.95957L11.8828 6.17041L11.6694 6.38125L11.7495 6.46231L11.9629 6.25146ZM11.8828 6.17041L12.0955 5.95882C11.9497 5.81226 11.7598 5.63416 11.5265 5.4267L11.3271 5.65088L11.1278 5.87506C11.3553 6.07733 11.5356 6.24675 11.6701 6.382L11.8828 6.17041ZM11.3271 5.65088L11.5265 5.42669C11.291 5.21726 11.0902 5.05943 10.9282 4.95408L10.7646 5.20557L10.6011 5.45705C10.7281 5.53967 10.9039 5.67599 11.1278 5.87507L11.3271 5.65088ZM10.7646 5.20557L10.9287 4.95437L10.8105 4.87722L10.6465 5.12842L10.4825 5.37962L10.6006 5.45677L10.7646 5.20557ZM10.6465 5.12842L10.8534 5.34561L10.9569 5.24698L10.75 5.02979L10.5431 4.81259L10.4395 4.91123L10.6465 5.12842ZM10.75 5.02979L10.9559 5.248C11.5489 4.68855 12.098 3.99364 12.6035 3.16787L12.3477 3.01123L12.0918 2.85459C11.6086 3.64393 11.0916 4.29507 10.5441 4.81157L10.75 5.02979ZM12.3477 3.01123L12.6035 3.16785C13.1094 2.34133 13.5112 1.47331 13.8094 0.564771L13.5244 0.471191L13.2394 0.377612C12.9557 1.24163 12.5736 2.06738 12.0918 2.85462L12.3477 3.01123ZM13.5244 0.471191L13.8087 0.566878L13.8429 0.465316L13.5586 0.369629L13.2743 0.273942L13.2401 0.375504L13.5244 0.471191ZM13.5586 0.369629L13.4787 0.658802L13.5813 0.687123L13.6611 0.397949L13.741 0.108776L13.6385 0.0804554L13.5586 0.369629ZM19.0029 12.7642L19.0331 13.0626L19.3036 13.0353L19.2734 12.7368L19.2433 12.4383L18.9728 12.4657L19.0029 12.7642ZM19.2734 12.7368L19.3142 13.034C19.3351 13.0312 19.3539 13.0273 19.3631 13.0253C19.3689 13.0241 19.3717 13.0236 19.3746 13.023C19.3771 13.0225 19.3776 13.0224 19.3771 13.0225L19.3311 12.7261L19.285 12.4296C19.2665 12.4325 19.2485 12.4363 19.2417 12.4378C19.2318 12.4398 19.2312 12.4398 19.2327 12.4396L19.2734 12.7368ZM19.3311 12.7261L19.2853 12.4296C19.188 12.4446 19.0874 12.4574 18.9817 12.4649L19.0029 12.7642L19.0242 13.0634C19.1511 13.0544 19.2689 13.0392 19.3768 13.0226L19.3311 12.7261ZM44.528 2.98682V3.28682H48.0944V2.98682V2.68682H44.528V2.98682ZM48.0944 2.98682H47.7944V4.48584H48.0944H48.3944V2.98682H48.0944ZM48.0944 4.48584V4.18584H44.528V4.48584V4.78584H48.0944V4.48584ZM44.528 4.48584H44.228V6.93311H44.528H44.828V4.48584H44.528ZM44.528 6.93311V7.23311H47.6803V6.93311V6.63311H44.528V6.93311ZM47.6803 6.93311H47.3803V8.41943H47.6803H47.9803V6.93311H47.6803ZM47.6803 8.41943V8.11943H44.528V8.41943V8.71943H47.6803V8.41943ZM44.528 8.41943H44.228V11.2563H44.528H44.828V8.41943H44.528ZM44.528 11.2563V11.5563H48.6559V11.2563V10.9563H44.528V11.2563ZM48.6559 11.2563H48.3559V12.7554H48.6559H48.9559V11.2563H48.6559ZM48.6559 12.7554V12.4554H38.7623V12.7554V13.0554H48.6559V12.7554ZM38.7623 12.7554H39.0623V11.2563H38.7623H38.4623V12.7554H38.7623ZM38.7623 11.2563V11.5563H42.8629V11.2563V10.9563H38.7623V11.2563ZM42.8629 11.2563H43.1629V8.41943H42.8629H42.5629V11.2563H42.8629ZM42.8629 8.41943V8.11943H40.0045V8.41943V8.71943H42.8629V8.41943ZM40.0045 8.41943H40.3045V6.93311H40.0045H39.7045V8.41943H40.0045ZM40.0045 6.93311V7.23311H42.8629V6.93311V6.63311H40.0045V6.93311ZM42.8629 6.93311H43.1629V4.48584H42.8629H42.5629V6.93311H42.8629ZM42.8629 4.48584V4.18584H40.9742V4.48584V4.78584H42.8629V4.48584ZM40.9742 4.48584L40.6964 4.37281C40.3774 5.15692 40.0436 5.82141 39.6904 6.36544L39.942 6.52881L40.1936 6.69218C40.5732 6.10754 40.9235 5.40686 41.2521 4.59887L40.9742 4.48584ZM39.942 6.52881L39.6906 6.36515L39.6232 6.46866L39.8746 6.63232L40.1261 6.79599L40.1934 6.69247L39.942 6.52881ZM39.8746 6.63232L40.0629 6.39876L39.9672 6.32161L39.7789 6.55518L39.5907 6.78874L39.6864 6.86589L39.8746 6.63232ZM39.7789 6.55518L39.9669 6.32136C39.8244 6.20682 39.6203 6.06815 39.3606 5.90613L39.2018 6.16065L39.043 6.41516C39.2965 6.57334 39.4766 6.69707 39.591 6.78899L39.7789 6.55518ZM39.2018 6.16065L39.4139 5.94846L39.4119 5.94651L39.1998 6.15869L38.9877 6.37087L38.9897 6.37283L39.2018 6.16065ZM39.1998 6.15869L39.3648 5.90814C39.1034 5.73599 38.878 5.60183 38.691 5.50784L38.5563 5.77588L38.4215 6.04392C38.5799 6.12351 38.7839 6.24399 39.0348 6.40924L39.1998 6.15869ZM38.5563 5.77588L38.6913 5.508L38.5751 5.44941L38.4401 5.71729L38.305 5.98516L38.4212 6.04375L38.5563 5.77588ZM38.4401 5.71729L38.684 5.89187L38.7602 5.78542L38.5162 5.61084L38.2723 5.43626L38.1961 5.5427L38.4401 5.71729ZM38.5162 5.61084L38.7603 5.78533C39.1816 5.1961 39.5581 4.45988 39.8914 3.58155L39.611 3.4751L39.3305 3.36864C39.01 4.21311 38.6556 4.90009 38.2722 5.43635L38.5162 5.61084ZM39.611 3.4751L39.8914 3.58153C40.2248 2.70318 40.486 1.77916 40.6749 0.811899L40.3805 0.754395L40.0861 0.69689C39.9033 1.63249 39.6511 2.52365 39.3305 3.36866L39.611 3.4751ZM40.3805 0.754395L40.6751 0.811244L40.6965 0.699916L40.402 0.643066L40.1074 0.586217L40.0859 0.697545L40.3805 0.754395ZM40.402 0.643066L40.3421 0.937039L40.4525 0.9595L40.5123 0.665527L40.5722 0.371555L40.4618 0.349094L40.402 0.643066ZM40.5123 0.665527L40.4522 0.959446L41.8946 1.25437L41.9547 0.960449L42.0148 0.66653L40.5724 0.371608L40.5123 0.665527ZM41.9547 0.960449L41.8924 1.2539L42.0027 1.27734L42.0651 0.983887L42.1274 0.690432L42.017 0.666995L41.9547 0.960449ZM42.0651 0.983887L41.7715 0.922077L41.7481 1.03341L42.0416 1.09521L42.3352 1.15702L42.3586 1.0457L42.0651 0.983887ZM42.0416 1.09521L41.7488 1.02992C41.607 1.66593 41.4341 2.28719 41.2376 2.89449L41.5231 2.98682L41.8085 3.07915C42.0101 2.45596 42.1881 1.81661 42.3344 1.16051L42.0416 1.09521ZM41.5231 2.98682V3.28682H42.8629V2.98682V2.68682H41.5231V2.98682ZM42.8629 2.98682H43.1629V0.462402H42.8629H42.5629V2.98682H42.8629ZM42.8629 0.462402V0.762402H44.528V0.462402V0.162402H42.8629V0.462402ZM44.528 0.462402H44.228V2.98682H44.528H44.828V0.462402H44.528ZM9.01758 8.29834V7.99834H7.07715V8.29834V8.59834H9.01758V8.29834ZM7.07715 8.29834L7.01221 8.59123L8.31592 8.88029L8.38086 8.5874L8.4458 8.29452L7.14209 8.00545L7.07715 8.29834ZM8.38086 8.5874L8.31602 8.88031L8.44395 8.90863L8.50879 8.61572L8.57363 8.32281L8.4457 8.29449L8.38086 8.5874ZM8.50879 8.61572L8.22873 8.50818L8.18185 8.63025L8.46192 8.73779L8.74198 8.84534L8.78885 8.72327L8.50879 8.61572ZM8.46192 8.73779L8.18218 8.62939C7.78845 9.64541 7.4386 10.4845 7.13877 11.1474L7.41211 11.271L7.68545 11.3946C7.991 10.7191 8.34512 9.8694 8.74164 8.8462L8.46192 8.73779ZM7.41211 11.271V11.571H10.2051V11.271V10.971H7.41211V11.271ZM10.2051 11.271H9.90508V12.7163H10.2051H10.5051V11.271H10.2051ZM10.2051 12.7163V12.4163H0.299805V12.7163V13.0163H10.2051V12.7163ZM0.299805 12.7163H0.599805V11.271H0.299805H-0.000195324V12.7163H0.299805ZM0.299805 11.271V11.571H2.72363V11.271V10.971H0.299805V11.271ZM2.72363 11.271L3.02157 11.2359C2.98265 10.9058 2.90823 10.5005 2.79817 10.0238L2.50586 10.0913L2.21355 10.1588C2.32064 10.6226 2.39019 11.005 2.4257 11.3061L2.72363 11.271ZM2.50586 10.0913L2.79816 10.0238C2.68132 9.51792 2.5502 9.04653 2.40585 8.61116L2.12109 8.70557L1.83634 8.79998C1.97419 9.21576 2.10043 9.66904 2.21356 10.1588L2.50586 10.0913ZM2.12109 8.70557L2.40642 8.6129L2.36931 8.49864L2.08398 8.59131L1.79866 8.68398L1.83577 8.79824L2.12109 8.70557ZM2.08398 8.59131L2.15732 8.88221L2.27353 8.85291L2.2002 8.56201L2.12686 8.27111L2.01065 8.30041L2.08398 8.59131ZM2.2002 8.56201L2.27572 8.85235L3.28939 8.58868L3.21387 8.29834L3.13835 8.008L2.12467 8.27167L2.2002 8.56201ZM3.21387 8.29834V7.99834H1.43457V8.29834V8.59834H3.21387V8.29834ZM1.43457 8.29834H1.73457V3.5376H1.43457H1.13457V8.29834H1.43457ZM1.43457 3.5376V3.8376H9.01758V3.5376V3.2376H1.43457V3.5376ZM9.01758 3.5376H8.71758V8.29834H9.01758H9.31758V3.5376H9.01758ZM49.2487 12.2944L49.5207 12.4209L49.6496 12.1435L49.3776 12.0171L49.1055 11.8906L48.9766 12.168L49.2487 12.2944ZM49.3776 12.0171L49.653 12.1359C49.6655 12.107 49.6939 12.0332 49.6971 12.0256L49.4196 11.9116L49.1421 11.7976C49.1164 11.86 49.1194 11.8581 49.1021 11.8982L49.3776 12.0171ZM49.4196 11.9116L49.1421 11.7976C49.0902 11.9239 49.0365 12.0458 48.9794 12.1622L49.2487 12.2944L49.5179 12.4267C49.5826 12.2951 49.6417 12.1604 49.697 12.0256L49.4196 11.9116ZM14.3926 11.4761L14.3196 11.7671C14.3779 11.7817 14.4397 11.7923 14.5004 11.8012L14.5439 11.5044L14.5875 11.2076C14.5348 11.1998 14.4955 11.1926 14.4655 11.1851L14.3926 11.4761ZM14.5439 11.5044L14.5991 11.2095L14.4478 11.1812L14.3926 11.4761L14.3374 11.771L14.4888 11.7993L14.5439 11.5044ZM5.86133 11.3823L6.14033 11.4926C6.18461 11.3806 6.23029 11.262 6.27527 11.1377L5.99316 11.0356L5.71106 10.9336C5.66875 11.0505 5.62534 11.1632 5.58233 11.2721L5.86133 11.3823ZM5.99316 11.0356L6.27651 11.1342L6.28433 11.1117L6.00098 11.0132L5.71763 10.9146L5.70982 10.9371L5.99316 11.0356ZM6.00098 11.0132L5.71901 10.9107C5.67318 11.0369 5.62746 11.1578 5.58232 11.2721L5.86133 11.3823L6.14033 11.4926C6.18775 11.3726 6.23544 11.2464 6.28295 11.1156L6.00098 11.0132ZM3.62793 8.29834L3.34681 8.4031C3.50391 8.82466 3.64447 9.27389 3.76713 9.74927L4.05762 9.67432L4.3481 9.59937C4.22061 9.10524 4.07392 8.63601 3.90904 8.19358L3.62793 8.29834ZM4.05762 9.67432L3.76698 9.74867L3.93885 10.4205L4.22949 10.3462L4.52013 10.2718L4.34826 9.59997L4.05762 9.67432ZM4.22949 10.3462L3.9371 10.4133C3.9828 10.6124 4.01759 10.7938 4.04368 10.9555L4.33984 10.9077L4.63601 10.8599C4.60782 10.6852 4.57051 10.4909 4.52189 10.2791L4.22949 10.3462ZM4.33984 10.9077L4.04401 10.9575L4.06061 11.0561L4.35645 11.0063L4.65228 10.9566L4.63568 10.8579L4.33984 10.9077ZM4.35645 11.0063L4.27403 10.7179L4.17833 10.7452L4.26074 11.0337L4.34316 11.3221L4.43886 11.2948L4.35645 11.0063ZM4.26074 11.0337L4.17978 10.7448L3.3331 10.9821L3.41406 11.271L3.49503 11.5599L4.34171 11.3226L4.26074 11.0337ZM3.41406 11.271V11.571H5.78613V11.271V10.971H3.41406V11.271ZM5.78613 11.271L6.06586 11.3794C6.1998 11.0338 6.33513 10.6413 6.46867 10.202L6.18164 10.1147L5.89461 10.0275C5.76487 10.4542 5.63434 10.8325 5.50641 11.1626L5.78613 11.271ZM6.18164 10.1147L6.46791 10.2045C6.67382 9.54751 6.84035 8.94112 6.9663 8.38954L6.67383 8.32275L6.38136 8.25597C6.25959 8.78921 6.09752 9.38006 5.89537 10.025L6.18164 10.1147ZM6.67383 8.32275L6.968 8.38159L6.97289 8.35718L6.67871 8.29834L6.38454 8.23951L6.37965 8.26392L6.67383 8.32275ZM6.67871 8.29834V7.99834H3.62793V8.29834V8.59834H6.67871V8.29834ZM59.3864 9.93115L59.0878 9.90145C59.0513 10.2686 59.0087 10.5958 58.9614 10.8824L59.2574 10.9312L59.5535 10.9799C59.6031 10.6786 59.6473 10.3385 59.6849 9.96085L59.3864 9.93115ZM59.2574 10.9312L59.5535 10.9799C59.576 10.8433 59.5989 10.6964 59.6194 10.5404L59.3219 10.5015L59.0244 10.4625C59.0052 10.6094 58.9834 10.7491 58.9614 10.8824L59.2574 10.9312ZM59.3219 10.5015L59.6199 10.5357L59.6854 9.96638L59.3873 9.93213L59.0893 9.89788L59.0239 10.4672L59.3219 10.5015ZM59.3873 9.93213L59.5994 9.7199L59.5984 9.71892L59.3864 9.93115L59.1743 10.1434L59.1753 10.1444L59.3873 9.93213ZM19.6543 9.9458L19.4908 10.1973C19.5404 10.2295 19.5928 10.2579 19.636 10.2812L19.7783 10.0171L19.9207 9.75301C19.8751 9.72843 19.8437 9.71108 19.8178 9.69426L19.6543 9.9458ZM19.7783 10.0171L19.9218 9.75362C19.8821 9.732 19.8476 9.71169 19.8179 9.69236L19.6543 9.94385L19.4907 10.1953C19.5368 10.2253 19.5853 10.2536 19.6349 10.2806L19.7783 10.0171ZM19.6543 9.94385H19.3543V9.9458H19.6543H19.9543V9.94385H19.6543ZM51.6783 6.94189L51.3784 6.93802C51.3662 7.88277 51.3035 8.80916 51.1921 9.71689L51.4899 9.75342L51.7876 9.78995C51.9017 8.86022 51.9658 7.91202 51.9783 6.94577L51.6783 6.94189ZM51.4899 9.75342L51.4406 10.0493L51.4464 10.0503L51.4957 9.75439L51.545 9.45847L51.5392 9.4575L51.4899 9.75342ZM51.4957 9.75439L51.4531 10.0514C51.7726 10.0972 52.0753 10.1198 52.361 10.1198L52.361 9.81982L52.361 9.51982C52.1068 9.51982 51.8327 9.49968 51.5383 9.45744L51.4957 9.75439ZM52.361 9.81982L52.361 10.1198C52.4518 10.1198 52.5307 10.1088 52.5972 10.0859L52.4996 9.80225L52.4021 9.51855C52.4097 9.51594 52.4109 9.51641 52.4036 9.51745C52.3965 9.51846 52.3827 9.51982 52.361 9.51982L52.361 9.81982ZM52.4996 9.80225L52.6392 10.0678C52.7251 10.0227 52.7943 9.95241 52.8453 9.8628L52.5846 9.71436L52.3239 9.56591C52.3226 9.56814 52.3245 9.56424 52.3312 9.55758C52.3381 9.55066 52.3478 9.54312 52.3601 9.53669L52.4996 9.80225ZM52.5846 9.71436L52.8526 9.8492C52.898 9.75901 52.9268 9.61768 52.9485 9.45256L52.651 9.41357L52.3535 9.37459C52.3435 9.45147 52.3334 9.50684 52.3247 9.54431C52.315 9.58675 52.3102 9.59226 52.3166 9.57951L52.5846 9.71436ZM52.651 9.41357L52.9485 9.45248C52.9715 9.27597 52.9909 9.04391 53.0044 8.75883L52.7047 8.74463L52.405 8.73043C52.392 9.00564 52.3738 9.22007 52.3535 9.37467L52.651 9.41357ZM52.7047 8.74463L53.0044 8.7586C53.0234 8.35149 53.0348 7.74554 53.0447 6.94563L52.7448 6.94189L52.4448 6.93816C52.4348 7.73929 52.4235 8.33532 52.405 8.73066L52.7047 8.74463ZM52.7448 6.94189V6.64189H51.6783V6.94189V7.24189H52.7448V6.94189ZM13.7793 3.83936L13.5226 3.68412C13.351 3.9678 13.1766 4.23806 13.0009 4.49357L13.248 4.66357L13.4952 4.83358C13.6778 4.56809 13.8586 4.28796 14.036 3.99459L13.7793 3.83936ZM13.248 4.66357V4.96357H17.2813V4.66357V4.36357H13.248V4.66357ZM17.2813 4.66357H16.9813V8.58936H17.2813H17.5813V4.66357H17.2813ZM17.2813 8.58936L17.2462 8.8873C17.592 8.92802 17.8744 8.9433 18.083 8.92424L18.0557 8.62549L18.0284 8.32673C17.884 8.33993 17.652 8.33094 17.3163 8.29142L17.2813 8.58936ZM18.0557 8.62549L18.0806 8.92445L18.0923 8.92347L18.0674 8.62451L18.0425 8.32555L18.0307 8.32653L18.0557 8.62549ZM18.0674 8.62451L18.0425 8.92347L18.0542 8.92445L18.0791 8.62549L18.104 8.32653L18.0923 8.32555L18.0674 8.62451ZM18.0791 8.62549L18.0419 8.92317C18.1392 8.93533 18.244 8.92641 18.3364 8.87079L18.1816 8.61377L18.0269 8.35675C18.0867 8.32077 18.1304 8.32956 18.1163 8.32781L18.0791 8.62549ZM18.1816 8.61377L18.356 8.85789L18.3628 8.85301L18.1885 8.60889L18.0141 8.36476L18.0073 8.36965L18.1816 8.61377ZM18.1885 8.60889L18.3692 8.84835L18.421 8.80928L18.2402 8.56983L18.0595 8.33037L18.0078 8.36943L18.1885 8.60889ZM18.2402 8.56983L18.4532 8.78113C18.4918 8.74227 18.5245 8.69761 18.5518 8.65704L18.3027 8.48975L18.0537 8.32245C18.0449 8.33561 18.0381 8.34494 18.0331 8.35138C18.028 8.35797 18.0261 8.35972 18.0273 8.35852L18.2402 8.56983ZM18.3027 8.48975L18.5726 8.62082C18.6295 8.5037 18.6704 8.30808 18.7028 8.05862L18.4053 8.02002L18.1078 7.98142C18.0923 8.10096 18.0763 8.19181 18.0615 8.25775C18.0541 8.29064 18.0474 8.31552 18.0418 8.33356C18.0359 8.35244 18.0325 8.3595 18.0329 8.35867L18.3027 8.48975ZM18.4053 8.02002L18.7028 8.05859C18.737 7.79463 18.7655 7.44574 18.7879 7.01406L18.4883 6.99854L18.1887 6.98301C18.1667 7.40732 18.1392 7.73911 18.1078 7.98145L18.4053 8.02002ZM18.4883 6.99854L18.7877 7.01696C18.8314 6.30714 18.8679 5.20401 18.8995 3.71291L18.5996 3.70654L18.2997 3.70018C18.268 5.19056 18.2317 6.28329 18.1888 6.98011L18.4883 6.99854ZM18.5996 3.70654V3.40654H13.8574V3.70654V4.00654H18.5996V3.70654ZM13.8574 3.70654L13.5993 3.55371C13.5686 3.60544 13.5491 3.64024 13.5225 3.68419L13.7793 3.83936L14.0361 3.99452C14.0626 3.95065 14.094 3.89588 14.1156 3.85938L13.8574 3.70654ZM26.8889 7.66196V7.96196H29.055V7.66196V7.36196H26.8889V7.66196ZM29.055 7.66196L29.3426 7.57652L28.2477 3.8913L27.9601 3.97674L27.6725 4.06218L28.7674 7.7474L29.055 7.66196ZM27.9601 3.97674L27.672 3.893L26.6008 7.57822L26.8889 7.66196L27.1769 7.7457L28.2482 4.06048L27.9601 3.97674ZM14.0625 7.65772V7.95772H15.71V7.65772V7.35772H14.0625V7.65772ZM15.71 7.65772H16.01V6.05518H15.71H15.41V7.65772H15.71ZM15.71 6.05518V5.75518H14.0625V6.05518V6.35518H15.71V6.05518ZM14.0625 6.05518H13.7625V7.65772H14.0625H14.3625V6.05518H14.0625ZM3.09961 6.85303V7.15303H7.27148V6.85303V6.55303H3.09961V6.85303ZM7.27148 6.85303H7.57148V4.99561H7.27148H6.97148V6.85303H7.27148ZM7.27148 4.99561V4.69561H3.09961V4.99561V5.29561H7.27148V4.99561ZM3.09961 4.99561H2.79961V6.85303H3.09961H3.39961V4.99561H3.09961ZM55.899 2.66553L55.5992 2.67587L55.6012 2.73251L55.901 2.72217L56.2008 2.71182L56.1989 2.65518L55.899 2.66553ZM55.901 2.72217L56.2009 2.71411C56.192 2.3821 56.1861 2.04681 56.1834 1.70907L55.8834 1.71143L55.5834 1.71378C55.5861 2.05539 55.5921 2.39448 55.6011 2.73023L55.901 2.72217ZM55.8834 1.71143L55.5834 1.71349C55.5857 2.03593 55.591 2.35604 55.5991 2.67325L55.899 2.66553L56.1989 2.65781C56.1909 2.34427 56.1856 2.02792 56.1834 1.70936L55.8834 1.71143ZM57.6315 2.72217L57.8592 2.52683L57.7117 2.35495L57.484 2.55029L57.2563 2.74564L57.4038 2.91751L57.6315 2.72217ZM57.484 2.55029L57.7058 2.34833C57.6889 2.32976 57.6721 2.31285 57.6593 2.30002C57.6452 2.28583 57.6358 2.27649 57.6265 2.2667L57.4088 2.47314L57.1911 2.67959C57.2071 2.69639 57.2234 2.71263 57.2347 2.72387C57.2472 2.73647 57.2554 2.74483 57.2622 2.75225L57.484 2.55029ZM57.4088 2.47314L57.1912 2.67961C57.2711 2.76383 57.3405 2.84031 57.3994 2.91224L57.6315 2.72217L57.8636 2.5321C57.7914 2.44394 57.7107 2.35549 57.6265 2.26668L57.4088 2.47314ZM56.0084 2.61084V2.91084H57.3864V2.61084V2.31084H56.0084V2.61084ZM57.3864 2.61084L57.6073 2.40789C57.4865 2.27636 57.3469 2.1381 57.1902 1.99374L56.9869 2.21436L56.7836 2.43497C56.9309 2.57067 57.0582 2.69708 57.1654 2.81379L57.3864 2.61084ZM56.9869 2.21436L57.1902 1.99373C56.8665 1.69546 56.5509 1.42706 56.243 1.19038L56.0602 1.42822L55.8773 1.66606C56.1688 1.89011 56.4708 2.14666 56.7837 2.43498L56.9869 2.21436ZM56.0602 1.42822L56.2467 1.19329L56.1803 1.14055L55.9938 1.37549L55.8072 1.61042L55.8736 1.66316L56.0602 1.42822ZM55.9938 1.37549L55.6938 1.37563C55.694 1.7934 55.6984 2.20828 55.7085 2.61824L56.0084 2.61084L56.3083 2.60344C56.2984 2.19909 56.294 1.78912 56.2938 1.37535L55.9938 1.37549ZM9.89844 2.53857V2.23857H0.552734V2.53857V2.83857H9.89844V2.53857ZM0.552734 2.53857H0.852734V1.10693H0.552734H0.252734V2.53857H0.552734ZM0.552734 1.10693V1.40693H9.89844V1.10693V0.806934H0.552734V1.10693ZM9.89844 1.10693H9.59844V2.53857H9.89844H10.1984V1.10693H9.89844Z" fill="black" fill-opacity="0.2" mask="url(#path-1-outside-1_266_2481)"/>
+</svg></div>
+</body>
+</html>
