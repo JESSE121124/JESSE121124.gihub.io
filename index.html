@@ -345,7 +345,7 @@ if(location.protocol==='http:'){
 <div class="hero" id="top">
   <div class="hero-bg"></div>
   <div class="wrap hero-inner">
-    <span class="hero-tag">2026 赛季 · 冬季休赛期</span>
+    <span class="hero-tag">2027 赛季 · 备战期</span>
     <h1>我爱吃饼<br>我爱吐饼</h1>
     <p>哈尔滨专业大饼批发 FC 官方网站：查看最新赛程赛果、球队阵容、比赛图集与精彩集锦，和我们一起战斗到底。</p>
     <div class="btn-row">
@@ -810,7 +810,8 @@ if(location.protocol==='http:'){
   /* ===== 球队公告（最新在最上） ===== */
   const BASE = "https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/";
   const announcements = [
-    {date:"01/01", tag:"阵容公告", title:"2027 赛季阵容大名单公布", body:"经教练组统筹，哈尔滨专业大饼批发 FC 2027 赛季阵容大名单正式公布。新赛季教练为何冠霖，张翀担任队长，张峻硕、张越然、高志铭出任门将，其余队员按后卫、中场、前锋及替补序列备战，后勤摄影由陈禹豪负责，完整名单见球队阵容页面。"},
+    {date:"01/01", tag:"阵容公告", title:"2027 赛季阵容大名单公布", type:"image", body:"经教练组统筹，哈尔滨专业大饼批发 FC 2027 赛季阵容大名单正式公布。新赛季教练为何冠霖，张翀担任队长，张峻硕、张越然、高志铭出任门将，其余队员按后卫、中场、前锋及替补序列备战，后勤摄影由陈禹豪负责，完整名单见球队阵容页面。",
+     image:{src:BASE+"DoIwbObVDopxIzxLf4ScHe1bnMd", thumb:BASE+"XqIrbtxWpoMCGxxq3mscihfSn4c", alt:"2027 赛季阵容大名单公告海报，含教练、队员与后勤摄影陈禹豪"}},
     {date:"12/31", tag:"官网公告", title:"官网访问已恢复正常 · 致歉说明", body:"今日官方网站短暂出现无法访问的情况，目前已完成排查与修复，dbfc2024.vip 已恢复正常，赛程赛果、球队阵容、比赛图集、精彩集锦及大饼冠军杯等内容均可正常浏览。由此给各位球迷带来的不便，我们深表歉意，感谢大家的理解与支持。"},
     {date:"12/31", tag:"官方小程序", title:"官方微信小程序即将上线 · 备案审核中", body:"哈尔滨专业大饼批发 FC 官方微信小程序目前正在微信备案流程中，现已进入主管部门审核阶段。小程序正式上线后，大家将可以在微信内直接查看最新赛程赛果、球队阵容、比赛图集与精彩集锦，随时随地跟进球队动态。备案审核通过、正式发布后，我们将第一时间在官方网站与球队社交渠道同步通知；在此之前，大家仍可通过官方网站浏览完整赛程、阵容与图集内容，敬请期待。"},
     {date:"12/28", tag:"新装备", title:"新一批球衣到货 · 一路走到现在", type:"image", body:"今天又一批新球衣到货，黑白两款整齐平铺在桌上，一件件还裹着包装。把上一批球衣到货的照片和今天拼在一起看，号码、名字换了一茬又一茬，身边一起踢球的人也越来越齐。球衣是新的，热爱没变。一件战袍一份心意，穿上它上场，认真约赛、友好交流，和我们继续战斗下去。",
@@ -926,7 +927,7 @@ if(location.protocol==='http:'){
 
   /* 公告：主页最多 2 条，全栏目展示全部 */
   function anItemHTML(a,i){
-    const thumb = (a.type==="image" && a.image) ? `<img class="an-thumb" src="${a.image.src}" alt="${a.image.alt||a.title}" loading="lazy">` : "";
+    const thumb = (a.type==="image" && a.image) ? `<img class="an-thumb" src="${a.image.thumb||a.image.src}" alt="${a.image.alt||a.title}" loading="lazy">` : "";
     return `
       <div class="an-item" onclick="openAnn(${i})">
         <div class="an-top">
